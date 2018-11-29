@@ -4,14 +4,20 @@
 ### Map
 ### 
 
+---
+
 ## Tools
 ### Browser
 ### Text Editor
 ### Text Editor Online
 
+---
+
 ## Code Convention
 ### Naming
 ### Indentation
+
+---
 
 ## Variable
 ### Anatomy
@@ -23,6 +29,8 @@
 ### Scope
 ### Exercise
 ### Further reading
+
+---
 
 ## Operators
 ### Math
@@ -39,6 +47,8 @@
   #### NOT ! 
   #### XOR
 
+---
+
 ## Data Types
 ### Boolean
 ### Null
@@ -47,11 +57,21 @@
   #### Increment
   #### Decrement
 ### String
+  #### Single and Double Quote
+  #### Length
+  #### Concatenate
+  #### Special Characters
 ### Array
 ### Object
 ### Conversion
 ### Exercise
 ### Further reading
+
+---
+
+
+
+---
 
 ## Operator
 ### Add
@@ -60,10 +80,14 @@
 ### Divide
 ### Modulus
 
+---
+
 ## Debugging
 ### Developer Tools
 ### Console Log
 ### Comments
+
+---
 
 ## Conditional
 ### If Statement
@@ -71,19 +95,34 @@
 ### If Else If Statement
 ### Switch Statement
 
+---
+
 ## Loop
 ### For
 ### While
 ### Do While
+### Continue
+### Break
 ### Foreach
 ### Map
 ### Exercise
 ### Further reading
 
+---
+
 ## Function
+### Declare
+### Call
+### Parameter and Argument
 ### Property
+  ### Local Variable
 ### Return
+  #### Stop
 ### Recursive
+### Exercise
+### Further reading
+
+---
 
 ## Certifications
 ### Udacity
