@@ -1,25 +1,29 @@
-# JavaScript
-
-## Introduction
+### INTRODUCTION
 ### Map
-### 
 
 ---
 
-## Tools
-### Browser
-### Text Editor
+### TOOLS
+### **Browser**
+   * [Google Chrome](https://www.google.com/chrome/)
+   * [Mozilla Firefox](https://www.google.com/chrome/)
+   * [Opera](https://www.opera.com/)
+### **Text Editor**
+   * [Atom](https://atom.io/)
+   * [Brackets](http://brackets.io/)
+   * [Sublime Text](https://www.sublimetext.com/)
+   * [Visual Studio Code](https://code.visualstudio.com/)
 ### Text Editor Online
 
 ---
 
-## Code Convention
+### CODE CONVENTION
 ### Naming
 ### Indentation
 
 ---
 
-## Variable
+## VARIABLE
 ### Anatomy
   #### Name
   #### Value
@@ -32,7 +36,7 @@
 
 ---
 
-## Operators
+### OPERATORS
 ### Math
 ### Comparison
   #### Equal To
@@ -49,7 +53,7 @@
 
 ---
 
-## Data Types
+### DATA TYPES
 ### Boolean
 ### Null
 ### Undefined
