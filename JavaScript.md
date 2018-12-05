@@ -120,6 +120,18 @@
 
 ---
 
+## OOP
+### Object
+
+---
+
+## Project To-Do List
+### HTML
+### CSS
+### JavaScript
+
+---
+
 ## Certifications
 ### Udacity
 ### Edx
