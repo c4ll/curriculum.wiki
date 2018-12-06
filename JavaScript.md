@@ -32,6 +32,7 @@
   * [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
   * [Google Style Guide](https://google.github.io/styleguide/jsguide.html)
   * [Idiomatic JS](https://github.com/rwaldron/idiomatic.js/) 
+  * [Javascript.info Coding Style](https://javascript.info/coding-style)
   * [JavaScript Standard Style](https://standardjs.com/)
 
 ---
@@ -136,8 +137,14 @@
 
 ## OOP
 ### Object
+### Create
+### Add
+### Get
+### Edit
+### Delete
 ### Exercise
 ### Further reading
+  #### [JavaScript.info - Object Basisc](https://javascript.info/object-basics)
   #### [Mozilla Developer - Object Oriented JS](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS)
 
 ---
