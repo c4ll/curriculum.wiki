@@ -136,6 +136,9 @@
 
 ## OOP
 ### Object
+### Exercise
+### Further reading
+  #### [Mozilla Developer - Object Oriented JS](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS)
 
 ---
 
