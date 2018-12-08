@@ -7,10 +7,10 @@
 1. Pengantar
 2. Obyektif
 3. Prasyarat
-4. Alat Pendukung
+4. Alat (Tool)
 5. Sintaksis dan Tata Bahasa
 6. Tipografi
-7. Tautan
+7. Tautan (Link)
 8. Grafis dan Video
 9. Tabel
 10. Form
@@ -26,8 +26,15 @@
 ## 1. Pengantar
 1. **Definisi**
 
-> Hypertext Markup Language (HTML) adalah bahasa markup standar untuk membangun halaman dan aplikasi web. 
-2. **Contoh-Contoh Website**
+> Hypertext Markup Language (HTML) adalah bahasa markup standar untuk membangun berbagai halaman dan aplikasi web.
+
+ 
+> HTML bersama dengan Cascading Style Sheets (CSS) and JavaScript membentuk satu kesatuan sebagai batu penjuru teknologi World Wide Web. 
+2. **Contoh Website**
+> www.facebook.com <br>
+> www.google.com <br>
+> www.instagram.com <br>
+> www.youtube.com <br>
 3. **Peta Teknologi**
 
 ---
@@ -42,7 +49,7 @@
 1. **Struktur dan Hierarki**
 2. **Tag**
 3. **Atribut Tag**
-4. **Komentar**
+4. **Comment**
 
 ---
 
