@@ -41,7 +41,7 @@
 
 ## 2. Obyektif
 ## 3. Prasyarat
-## 4. Alat Pendukung
+## 4. Alat (Tool)
 
 ---
 
@@ -54,7 +54,7 @@
 ---
 
 ## 6. Tipografi
-## 7. Tautan
+## 7. Tautan (Link)
 ## 8. Grafis dan Video
 ## 9. Tabel
 ## 10. Form
