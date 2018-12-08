@@ -25,6 +25,8 @@
 
 ## 1. Pengantar
 1. **Definisi**
+
+> Hypertext Markup Language (HTML) adalah bahasa markup standar untuk membangun halaman dan aplikasi web. 
 2. **Contoh-Contoh Website**
 3. **Peta Teknologi**
 
