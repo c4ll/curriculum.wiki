@@ -29,7 +29,7 @@
 > Hypertext Markup Language (HTML) adalah bahasa markup standar untuk membangun berbagai halaman dan aplikasi web.
 
  
-> HTML bersama dengan Cascading Style Sheets (CSS) and JavaScript membentuk satu kesatuan sebagai batu penjuru teknologi World Wide Web. 
+> HTML berserta dengan Cascading Style Sheets (CSS) and JavaScript membentuk satu kesatuan sebagai landasan teknologi World Wide Web. 
 2. **Contoh Website**
 > www.facebook.com <br>
 > www.google.com <br>
@@ -54,8 +54,21 @@
 ---
 
 ## 6. Tipografi
+1. **Heading**
+2. **Paragraf**
+3. **List**
+4. **Blockquote**
+5. **Inline Tag**
+
+---
 ## 7. Tautan (Link)
 ## 8. Grafis dan Video
+1. **Tipe Gambar**
+2. **Tag Gambar**
+3. **Tautan (Link) Gambar**
+4. **Video Embedded**
+
+---
 ## 9. Tabel
 ## 10. Form
 ## 11. Topografi
