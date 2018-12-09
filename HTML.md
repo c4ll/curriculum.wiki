@@ -93,13 +93,51 @@
 </p>
 ```
 3. **Atribut Tag**
+```html
+<!-- These are tags with attributes -->
+<p class="blue">...</p>
+<img src="doraemon.jpg" alt="This is image of Doraemon">
+```
 4. **Comment**
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>This is a title</title>
+    </head>
+    <body>
+        <!-- This is one line comment -->
+        <p>This is first paragraph.</p>
+
+        <!-- 
+        This is multiple line comment 
+        This is multiple line comment 
+        -->
+        <p>This is second paragraph.</p>
+     </body>
+</html>
+```
 
 ---
 
 ## 6. Tipografi
 1. **Heading**
+```html
+<!-- These are headings -->
+<h1>H1 Heading 1</h1>
+<h2>H2 Heading 2</h2>
+<h3>H3 Heading 3</h3>
+<h4>H4 Heading 4</h4>
+<h5>H5 Heading 5</h5>
+<h6>H6 Heading 6</h6>
+```
 2. **Paragraf**
+```html
+<!-- This is a paragraph -->
+ <p>TML was made by the World Wide Web Consortium (W3C). There are 
+    several versions of HTML. As of September 2018,  the current 
+    standard of HTML is dubbed HTML 5 and is specifically at version 5.2.</p>
+```
 3. **List**
 4. **Blockquote**
 5. **Inline Tag**
