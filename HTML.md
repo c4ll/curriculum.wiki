@@ -36,7 +36,6 @@
 > www.instagram.com <br>
 > www.youtube.com <br>
 3. **Peta Teknologi**
-
 ---
 
 ## 2. Obyektif
@@ -47,7 +46,52 @@
 
 ## 5. Sintaksis dan Tata Bahasa
 1. **Struktur dan Hierarki**
+
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Website Pribadi Saya</title>
+    </head>
+    <body>
+        <h4>Full Stack Developer Road Map</h4>
+        <h5>Backend Developer</h5>
+        <h5>Frontend Developer</h5>
+        <h5>Digital Marketing</h5>
+    </body>
+</html>
+```
+> #### Full Stack Developer Road Map <br>
+> ##### Backend Developer <br>
+> ##### Frontend Developer <br>
+> ##### Digital Marketing <br>
+
 2. **Tag**
+
+```html
+<!-- These are example of paired tags -->
+<h1>This is a heading 1</h1>
+<p>This is a paragraph</p>
+```
+
+```html
+<!-- These are example of unpaired tags -->
+<img>
+<br>
+<hr>
+
+<!-- These are example of unpaired tags too -->
+<img />
+<br />
+<hr />
+```
+
+```html
+<!-- These are example of nested tags -->
+<p>
+    <img src="doraemon.jpg">
+</p>
+```
 3. **Atribut Tag**
 4. **Comment**
 
