@@ -89,31 +89,31 @@
 ```html
 <!-- Ini adalah contoh dari Tag Bersarang atau Nested Tag. -->
 <p>
-    <img src="doraemon.jpg">
+    <img src="fotoSaya.jpg">
 </p>
 ```
 3. **Tag dengan Atribut**
 ```html
-<!-- These are tags with attributes -->
-<p class="blue">...</p>
-<img src="doraemon.jpg" alt="This is image of Doraemon">
+<!-- Ini adalah contoh Tag dengan Atribut -->
+<p class="biru">...</p>
+<img src="fotoSaya.jpg" alt="Ini adalah foto saya">
 ```
 4. **Comment**
 ```html
 <!DOCTYPE html>
 <html>
     <head>
-        <title>This is a title</title>
+        <title>Website Pribadi Saya</title>
     </head>
     <body>
-        <!-- This is one line comment -->
-        <p>This is first paragraph.</p>
+        <!-- Ini adalah komentar satu baris -->
+        <p>Ini adalah paragraf pertama.</p>
 
         <!-- 
-        This is multiple line comment 
-        This is multiple line comment 
+        Ini adalah komentar multibaris 
+        Ini adalah komentar multibaris 
         -->
-        <p>This is second paragraph.</p>
+        <p>Ini adalah paragraf kedua.</p>
      </body>
 </html>
 ```
@@ -123,7 +123,7 @@
 ## 6. Tipografi
 1. **Heading**
 ```html
-<!-- These are headings -->
+<!-- Ini adalah tipe-tipe heading -->
 <h1>H1 Heading 1</h1>
 <h2>H2 Heading 2</h2>
 <h3>H3 Heading 3</h3>
@@ -133,10 +133,9 @@
 ```
 2. **Paragraf**
 ```html
-<!-- This is a paragraph -->
- <p>TML was made by the World Wide Web Consortium (W3C). There are 
-    several versions of HTML. As of September 2018,  the current 
-    standard of HTML is dubbed HTML 5 and is specifically at version 5.2.</p>
+<!-- Ini adalah sebuah paragraf -->
+ <p>TML dibangun oleh konsorsium Word Wide Web (W3C). Ada beberapa versi HTML. 
+    Sejak September 2018, standar terbaru HTML adalah HTML 5, terutama versi 5.2.</p>
 ```
 3. **List**
 ```html
