@@ -54,45 +54,45 @@
         <title>Website Pribadi Saya</title>
     </head>
     <body>
-        <h4>Full Stack Developer Road Map</h4>
-        <h5>Backend Developer</h5>
-        <h5>Frontend Developer</h5>
-        <h5>Digital Marketing</h5>
+        <h4>Tentang Saya</h4>
+        <h5>Belajar Coding</h5>
+        <h5>Proyek</h5>
+        <h5>Kontak Saya</h5>
     </body>
 </html>
 ```
-> #### Full Stack Developer Road Map <br>
-> ##### Backend Developer <br>
-> ##### Frontend Developer <br>
-> ##### Digital Marketing <br>
+> #### Tentang Saya <br>
+> ##### Belajar Coding <br>
+> ##### Proyek <br>
+> ##### Kontak Saya <br>
 
 2. **Tag**
-
+> Tag Terhubung (Paired Tag)
 ```html
-<!-- These are example of paired tags -->
-<h1>This is a heading 1</h1>
-<p>This is a paragraph</p>
+<!-- Ini adalah contoh-contoh dari Tag Terhubung atau Paired Tag -->
+<h1>Ini adalah kepala website saya</h1>
+<p>Ini adalah paragraf</p>
 ```
-
+> Tag Tidak Terhubung (Unpaired Tag)
 ```html
-<!-- These are example of unpaired tags -->
+<!-- Ini adalah contoh-contoh dari Tag Tidak Terhubung atau Unpaired Tag -->
 <img>
 <br>
 <hr>
 
-<!-- These are example of unpaired tags too -->
+<!-- Ini adalah contoh-contoh dari Tag Tidak Terhubung atau Unpaired Tag juga -->
 <img />
 <br />
 <hr />
 ```
-
+> Tag Bersarang (Nested Tag)
 ```html
-<!-- These are example of nested tags -->
+<!-- Ini adalah contoh dari Tag Bersarang atau Nested Tag. -->
 <p>
     <img src="doraemon.jpg">
 </p>
 ```
-3. **Atribut Tag**
+3. **Tag dengan Atribut**
 ```html
 <!-- These are tags with attributes -->
 <p class="blue">...</p>
