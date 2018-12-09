@@ -255,11 +255,79 @@ This is link goes to <a href="contact-us.html">Contact Us</a> page
 <!-- This is an embedded video from YouTube -->
 <iframe width="560" height="315" src="https://www.youtube.com/embed/EjKuY7ql4Ug" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 ```
-
-
 ---
 ## 9. Tabel
+1. Tabel Sederhana
+```html
+<!-- One row one column -->
+<table>
+    <tr>
+        <td>1</td>
+    </tr>
+</table>
+```
+
+```html
+<!-- Two rows two columns -->
+<table>
+    <tr> 
+        <td>Harry Potter</td>
+        <td>J. K. Rowling</td>
+    </tr>
+    <tr>
+        <td>Da Vinci Code</td>
+        <td>Dan Brown</td>
+    </tr>
+</table>
+```
+2. Tabel Kompleks
+```html
+<table>
+    <thead>
+        <tr>
+            <th>No</th>
+            <th>Title</th>
+            <th>Author</th>
+        </tr>
+    <thead>
+    <tbody>
+        <tr> 
+            <td>1</td>
+            <td>Harry Potter</td>
+            <td>J. K. Rowling</td>
+        </tr>
+        <tr> 
+            <td>2</td>
+            <td>Da Vinci Code</td>
+            <td>Dan Brown</td>
+        </tr>
+        <tr> 
+            <td>3</td>
+            <td>Chicken Soup for the Soul</td>
+            <td>Some Authors</td>
+        </tr>
+    </tbody>
+    <tfoot>
+        <tr>
+            <td></td>
+            <td>Total</td>
+            <td>3 books</td>
+        </tr>
+    <tfoot> 
+</table>
+```
+---
 ## 10. Form
+1. Form
+2. Label
+3. Input
+4. Radio
+5. Checkbox
+6. Textarea
+7. Select dan Option
+8. Button 
+9. Form Full
+---
 ## 11. Topografi
 ## 12. HTML5
 ## 13. Aksesibilitas
