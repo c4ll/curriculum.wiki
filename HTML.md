@@ -231,34 +231,39 @@ This is link goes to <a href="contact-us.html">Contact Us</a> page
 ```
 ## 8. Graphic and Video
 1. **Image Type**
+> JPG .jpg or .jpeg <br>
+>
+> PNG .png <br>
+>
+> GIF .gif <br>
 2. **Image Tag**
 ```html
-<!-- This is a .jpg image -->
-<img src="doraemon.jpg">
+<!-- Ini adalah contoh .jpg image -->
+<img src="fotoSaya.jpg">
 
-<!-- This is a .png image -->
-<img src="doraemon.png">
+<!-- Ini adalah contoh .png image -->
+<img src="fotoSaya.png">
 
-<!-- This is a .gif image -->
-<img src="doraemon.gif">
+<!-- Ini adalah .gif image -->
+<img src="fotoSaya.gif">
 ```
 3. **Image Link**
 ```html
-<!-- This is a link with image -->
+<!-- Ini adalah Link dengan Image -->
 <a href="http://google.com">
-    <img src="doraemon.jpg">
+    <img src="fotoSaya.jpg">
 </a>
 ```
 4. **Video Embedded**
 ```html
-<!-- This is an embedded video from YouTube -->
+<!-- Ini adalah contoh Embedded Video dari YouTube -->
 <iframe width="560" height="315" src="https://www.youtube.com/embed/EjKuY7ql4Ug" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 ```
 ---
 ## 9. Table
 1. **Simple Table**
 ```html
-<!-- One row one column -->
+<!-- Satu row satu column -->
 <table>
     <tr>
         <td>1</td>
@@ -267,7 +272,7 @@ This is link goes to <a href="contact-us.html">Contact Us</a> page
 ```
 
 ```html
-<!-- Two rows two columns -->
+<!-- Dua rows dua columns -->
 <table>
     <tr> 
         <td>Harry Potter</td>
