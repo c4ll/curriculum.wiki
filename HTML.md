@@ -2,50 +2,50 @@
 
 ---
 
-## Daftar Isi
+## Table of Content
 
-1. Pengantar
-2. Obyektif
-3. Prasyarat
-4. Alat (Tool)
-5. Sintaksis dan Tata Bahasa
-6. Tipografi
-7. Tautan (Link)
-8. Grafis dan Video
-9. Tabel
+1. Introduction
+2. Objective
+3. Prerequisite
+4. Tool
+5. Syntax and Grammar
+6. Typography
+7. Link
+8. Graphic and Video
+9. Table
 10. Form
-11. Topografi
+11. Topographic
 12. HTML5
-13. Aksesibilitas
-14. Proyek
-15. Sertifikasi
-16. Referensi
+13. Accessibility
+14. Project
+15. Certification
+16. Reference
 
 ---
 
-## 1. Pengantar
-1. **Definisi**
+## 1. Introduction
+1. **Definition**
 
 > Hypertext Markup Language (HTML) adalah bahasa markup standar untuk membangun berbagai halaman dan aplikasi web.
 
  
 > HTML berserta dengan Cascading Style Sheets (CSS) and JavaScript membentuk satu kesatuan sebagai landasan teknologi World Wide Web. 
-2. **Contoh Website**
+2. **Real World Example**
 > www.facebook.com <br>
 > www.google.com <br>
 > www.instagram.com <br>
 > www.youtube.com <br>
-3. **Peta Teknologi**
+3. **Map of Technology**
 ---
 
-## 2. Obyektif
-## 3. Prasyarat
-## 4. Alat (Tool)
+## 2. Objective
+## 3. Prerequisite
+## 4. Tool
 
 ---
 
-## 5. Sintaksis dan Tata Bahasa
-1. **Struktur dan Hierarki**
+## 5. Syntax and Grammar
+1. **Structure and Hierarchy**
 
 ```html
 <!DOCTYPE html>
@@ -67,34 +67,34 @@
 > ##### Kontak Saya <br>
 
 2. **Tag**
-> Tag Terhubung (Paired Tag)
+> Paired Tag
 ```html
-<!-- Ini adalah contoh-contoh dari Tag Terhubung atau Paired Tag -->
+<!-- Ini adalah contoh-contoh dari Paired Tag -->
 <h1>Ini adalah kepala website saya</h1>
 <p>Ini adalah paragraf</p>
 ```
-> Tag Tidak Terhubung (Unpaired Tag)
+> Unpaired Tag
 ```html
-<!-- Ini adalah contoh-contoh dari Tag Tidak Terhubung atau Unpaired Tag -->
+<!-- Ini adalah contoh-contoh dari Unpaired Tag -->
 <img>
 <br>
 <hr>
 
-<!-- Ini adalah contoh-contoh dari Tag Tidak Terhubung atau Unpaired Tag juga -->
+<!-- Ini adalah contoh-contoh dari Unpaired Tag juga -->
 <img />
 <br />
 <hr />
 ```
-> Tag Bersarang (Nested Tag)
+> Nested Tag
 ```html
-<!-- Ini adalah contoh dari Tag Bersarang atau Nested Tag. -->
+<!-- Ini adalah contoh dari Nested Tag. -->
 <p>
     <img src="fotoSaya.jpg">
 </p>
 ```
-3. **Tag dengan Atribut**
+3. **Tag's Attribute**
 ```html
-<!-- Ini adalah contoh Tag dengan Atribut -->
+<!-- Ini adalah contoh Tag with Attribute -->
 <p class="biru">...</p>
 <img src="fotoSaya.jpg" alt="Ini adalah foto saya">
 ```
@@ -106,24 +106,23 @@
         <title>Website Pribadi Saya</title>
     </head>
     <body>
-        <!-- Ini adalah komentar satu baris -->
+        <!-- Ini adalah One Line Comment -->
         <p>Ini adalah paragraf pertama.</p>
 
         <!-- 
-        Ini adalah komentar multibaris 
-        Ini adalah komentar multibaris 
+        Ini adalah Multiple Line Comment 
+        Ini adalah Multiple Line Comment 
         -->
         <p>Ini adalah paragraf kedua.</p>
      </body>
 </html>
 ```
-
 ---
 
-## 6. Tipografi
+## 6. Typography
 1. **Heading**
 ```html
-<!-- Ini adalah tipe-tipe heading -->
+<!-- Ini adalah tipe-tipe Heading -->
 <h1>H1 Heading 1</h1>
 <h2>H2 Heading 2</h2>
 <h3>H3 Heading 3</h3>
@@ -131,15 +130,16 @@
 <h5>H5 Heading 5</h5>
 <h6>H6 Heading 6</h6>
 ```
-2. **Paragraf**
+2. **Paragraph**
 ```html
-<!-- Ini adalah sebuah paragraf -->
+<!-- Ini adalah contoh Paragraph -->
  <p>TML dibangun oleh konsorsium Word Wide Web (W3C). Ada beberapa versi HTML. 
     Sejak September 2018, standar terbaru HTML adalah HTML 5, terutama versi 5.2.</p>
 ```
 3. **List**
+> Ordered List
 ```html
-<!-- This is an example of ordered list -->
+<!-- Ini adalah contoh Ordered List -->
 <ol>
     <li>The Solar System</li>
     <li>Sun</li>
@@ -155,9 +155,9 @@
     <li>Comets</li>
 </ol>
 ```
-
+> Unordered List
 ```html
-<!-- This is an example of un-ordered list -->
+<!-- Ini adalah contoh Un-Ordered List -->
 <ul>
     <li>Some of the Programming Languages</li>
     <li>Python</li>
@@ -167,9 +167,9 @@
     <li>Go</li>
 </ul>
 ```
-
+> Nested List
 ```html
-<!-- This is an example of nested list -->
+<!-- Ini adalah contoh Nested List -->
 <ol>
     <li>
         Back-end Programming Language
@@ -191,7 +191,7 @@
 ```
 4. **Blockquote**
 ```html
-<!-- This is an example of blockquote -->
+<!-- Ini adalah Blockquote -->
 <blockquote>
     Education is the most powerful weapon which you can use to change the world.
     ~Nelson Mandela
@@ -199,37 +199,37 @@
 ```
 5. **Inline Tag**
 ```html
-<!-- This is a link -->
+<!-- Ini adalah Link -->
 <a href="https://google.com">This is a link</a>
 
-<!-- This is an italic text -->
+<!-- Ini adalah Italic Text -->
 <em>This is an italic text</em>
 
-<!-- This is a bold text -->
+<!-- Ini adalah Bold Text -->
 <strong>This is a bold text</strong>
 
-<!-- This is a link -->
+<!-- Ini adalah Link -->
 <a href="https://google.com">
     <strong>
         <em>This is a link, italic and bold text</em>
     </strong>
 </a>
 ```
-
 ---
-## 7. Tautan (Link)
+## 7. Link
+> External Link
 ```html
-<!-- These are example of external links -->
+<!-- Ini adalah contoh External Link -->
 This link goes to <a href="https://facebook.com">Facebook</a>
 This link goes to <a href="https://google.com">Google</a>
 ```
-
+> Internal Link
 ```html
-<!-- These are example of internal links -->
+<!-- Ini adalah contoh Internal Links -->
 This is link goes to <a href="about-us.html">About Us</a> page
 This is link goes to <a href="contact-us.html">Contact Us</a> page
 ```
-## 8. Grafis dan Video
+## 8.  Graphic and Video
 1. **Tipe Gambar**
 2. **Tag Gambar**
 ```html
