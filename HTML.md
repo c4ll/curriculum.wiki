@@ -346,69 +346,69 @@
 ---
 ## 10. Form
 1. **Form**
-```html
-<form>
-<!-- Start the form here -->
-...
-<!-- End the form here -->
-</form>
-```
+   ```html
+   <form>
+   <!-- Start the form here -->
+   ...
+   <!-- End the form here -->
+   </form>
+   ```
 2. **Label**
-```html
-<label for="fullname">Full Name</label>
-```
+   ```html
+   <label for="fullname">Full Name</label>
+   ```
 3. **Input**
-```html
-<!-- This is an example of simple input -->
-<input type="text" name="fullname">
+   ```html
+   <!-- This is an example of simple input -->
+   <input type="text" name="fullname">
 
-<!-- This is an example of complex input -->
-<input type="text" name="fullname" id="fullname" placeholder="Name" value="">
-```
+   <!-- This is an example of complex input -->
+   <input type="text" name="fullname" id="fullname" placeholder="Name" value="">
+   ```
 4. **Radio**
-```html
-<input type="radio" name="" value="">
-<input type="radio" name="" value="">
-<input type="radio" name="" value="">
-```
+   ```html
+   <input type="radio" name="" value="">
+   <input type="radio" name="" value="">
+   <input type="radio" name="" value="">
+   ```
 5. **Checkbox**
-```html
-<input type="checkbox" name="" value="">
-<input type="checkbox" name="" value="">
-<input type="checkbox" name="" value="">
-```
+   ```html
+   <input type="checkbox" name="" value="">
+   <input type="checkbox" name="" value="">
+   <input type="checkbox" name="" value="">
+   ```
 6. **Textarea**
-```html
-<!-- This is an example of simple textarea-->
-<textarea name="fullname"></textarea>
+   ```html
+   <!-- This is an example of simple textarea-->
+   <textarea name="fullname"></textarea>
 
-<!-- This is an example of complex textarea-->
-<textarea name="fullname" id="fullname" placeholder="Name" value=""></textarea>
-```
+   <!-- This is an example of complex textarea-->
+   <textarea name="fullname" id="fullname" placeholder="Name" value=""></textarea>
+   ```
 7. **Select and Option**
-```html
-<select name="country">
-    <option value="estonia">Estonia</option>
-    <option value="finland">Finland</option>
-    <option value="iceland">Iceland</option>
-    <option value="others">Others</option>
-</select>
-```
+   ```html
+   <select name="country">
+        <option value="estonia">Estonia</option>
+        <option value="finland">Finland</option>
+        <option value="iceland">Iceland</option>
+        <option value="others">Others</option>
+   </select>
+   ```
 8. **Button**
-```html
-<button type="submit">Submit</button>
-<button type="reset">Reset</button>
-```
+   ```html
+   <button type="submit">Submit</button>
+   <button type="reset">Reset</button>
+   ```
 9. **Form Full**
-```html
-<form>
-   <label for="first-name">First Name</label>
-   <input type="text" name="first-name" id="first-name" placeholder="First name">
+   ```html
+   <form>
+      <label for="first-name">First Name</label>
+      <input type="text" name="first-name" id="first-name" placeholder="First name">
 
-   <label for="last-name">Last Name</label>
-   <input type="text" name="last-name" id="last-name" placeholder="Last name">
-</form>
-```
+      <label for="last-name">Last Name</label>
+      <input type="text" name="last-name" id="last-name" placeholder="Last name">
+   </form>
+   ```
 ---
 ## 11. Topography
 1. **Div**
