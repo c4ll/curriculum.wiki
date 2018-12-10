@@ -26,16 +26,18 @@
 ## 1. Introduction
 1. **Definition**
 
-> Hypertext Markup Language (HTML) adalah bahasa markup standar untuk membangun berbagai halaman dan aplikasi web.
-
- 
-> HTML berserta dengan Cascading Style Sheets (CSS) and JavaScript membentuk satu kesatuan sebagai landasan teknologi World Wide Web. 
+   > Hypertext Markup Language (HTML) adalah bahasa markup standar untuk membangun berbagai halaman dan aplikasi web.
+    
 2. **Real World Example**
-> www.facebook.com <br>
-> www.google.com <br>
-> www.instagram.com <br>
-> www.youtube.com <br>
+   > www.facebook.com <br>
+   > www.google.com <br>
+   > www.instagram.com <br>
+   > www.youtube.com <br>
 3. **Map of Technology**
+   > HTML berserta dengan Cascading Style Sheets (CSS) and JavaScript membentuk satu kesatuan sebagai landasan teknologi World Wide Web. 
+
+
+   ![html-css-javascript](https://raw.githubusercontent.com/c4ll/c4ll.github.io/master/assets/images/html-css-javascript-layer.png)
 ---
 
 ## 2. Objective
