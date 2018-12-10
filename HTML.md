@@ -49,6 +49,8 @@
 
 ## 5. Syntax and Grammar
 1. **Structure and Hierarchy**
+   ##### _**Kode:**_
+
    ```html
    <!DOCTYPE html>
    <html>
@@ -63,13 +65,18 @@
       </body>
    </html> 
    ```
+   ##### _**Hasil:**_
 
    > #### Tentang Saya <br>
    > ##### Belajar Coding <br>
    > ##### Proyek <br>
    > ##### Kontak Saya <br>
-
+   
 2. **Tag**
+   > Tag adalah
+
+   ##### _**Tipe Tag:**_
+
    > Paired Tag 
 
    ```html
