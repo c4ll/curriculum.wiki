@@ -229,9 +229,9 @@ This link goes to <a href="https://google.com">Google</a>
 This is link goes to <a href="about-us.html">About Us</a> page
 This is link goes to <a href="contact-us.html">Contact Us</a> page
 ```
-## 8.  Graphic and Video
-1. **Tipe Gambar**
-2. **Tag Gambar**
+## 8. Graphic and Video
+1. **Image Type**
+2. **Image Tag**
 ```html
 <!-- This is a .jpg image -->
 <img src="doraemon.jpg">
@@ -242,7 +242,7 @@ This is link goes to <a href="contact-us.html">Contact Us</a> page
 <!-- This is a .gif image -->
 <img src="doraemon.gif">
 ```
-3. **Tautan (Link) Gambar**
+3. **Image Link**
 ```html
 <!-- This is a link with image -->
 <a href="http://google.com">
@@ -255,8 +255,8 @@ This is link goes to <a href="contact-us.html">Contact Us</a> page
 <iframe width="560" height="315" src="https://www.youtube.com/embed/EjKuY7ql4Ug" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 ```
 ---
-## 9. Tabel
-1. Tabel Sederhana
+## 9. Table
+1. **Simple Table
 ```html
 <!-- One row one column -->
 <table>
@@ -279,7 +279,7 @@ This is link goes to <a href="contact-us.html">Contact Us</a> page
     </tr>
 </table>
 ```
-2. Tabel Kompleks
+2. **Complex Table**
 ```html
 <table>
     <thead>
@@ -327,10 +327,10 @@ This is link goes to <a href="contact-us.html">Contact Us</a> page
 8. Button 
 9. Form Full
 ---
-## 11. Topografi
+## 11. Topography
 ## 12. HTML5
-## 13. Aksesibilitas
-## 14. Proyek
-## 15. Sertifikasi
-## 16. Referensi
+## 13. Accessibility
+## 14. Project
+## 15. Certification
+## 16. Reference
 
