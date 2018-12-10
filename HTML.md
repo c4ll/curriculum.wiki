@@ -41,14 +41,14 @@
 ---
 
 ## 2. Objective
+---
 ## 3. Prerequisite
+---
 ## 4. Tool
-
 ---
 
 ## 5. Syntax and Grammar
 1. **Structure and Hierarchy**
-
 ```html
 <!DOCTYPE html>
 <html>
@@ -63,6 +63,7 @@
     </body>
 </html>
 ```
+
 > #### Tentang Saya <br>
 > ##### Belajar Coding <br>
 > ##### Proyek <br>
@@ -101,24 +102,23 @@
 <img src="fotoSaya.jpg" alt="Ini adalah foto saya">
 ```
 4. **Comment**
-```html
-<!DOCTYPE html>
-<html>
-    <head>
-        <title>Website Pribadi Saya</title>
-    </head>
-    <body>
-        <!-- Ini adalah One Line Comment -->
-        <p>Ini adalah paragraf pertama.</p>
+   ```html
+   <!DOCTYPE html>
+   <html>
+      <head>
+          <title>Website Pribadi Saya</title>
+      </head>
+      <body>
+          <!-- Ini adalah One Line Comment -->
+          <p>Ini adalah paragraf pertama.</p>
 
-        <!-- 
-        Ini adalah Multiple Line Comment 
-        Ini adalah Multiple Line Comment 
-        -->
-        <p>Ini adalah paragraf kedua.</p>
-     </body>
-</html>
-```
+          <!-- 
+          Ini adalah Multiple Line Comment 
+          Ini adalah Multiple Line Comment 
+          -->
+          <p>Ini adalah paragraf kedua.</p>
+      </body>
+   </html> ```
 ---
 
 ## 6. Typography
@@ -132,6 +132,18 @@
 <h5>H5 Heading 5</h5>
 <h6>H6 Heading 6</h6>
 ```
+> # H1 Heading 1
+>
+> ## H2 Heading 2
+>
+> ### H3 Heading 3
+>
+> #### H4 Heading 4
+>
+> ##### H5 Heading 5
+>
+> ###### H6 Heading 6
+
 2. **Paragraph**
 ```html
 <!-- Ini adalah contoh Paragraph -->
