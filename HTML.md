@@ -217,13 +217,13 @@
 ```
 ---
 ## 7. Link
-> External Link
+1. **External Link**
 ```html
 <!-- Ini adalah contoh External Link -->
 This link goes to <a href="https://facebook.com">Facebook</a>
 This link goes to <a href="https://google.com">Google</a>
 ```
-> Internal Link
+2. **Internal Link**
 ```html
 <!-- Ini adalah contoh Internal Links -->
 This is link goes to <a href="about-us.html">About Us</a> page
@@ -256,7 +256,7 @@ This is link goes to <a href="contact-us.html">Contact Us</a> page
 ```
 ---
 ## 9. Table
-1. **Simple Table
+1. **Simple Table**
 ```html
 <!-- One row one column -->
 <table>
