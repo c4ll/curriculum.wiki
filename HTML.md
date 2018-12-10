@@ -49,58 +49,53 @@
 
 ## 5. Syntax and Grammar
 1. **Structure and Hierarchy**
-```html
-<!DOCTYPE html>
-<html>
-    <head>
-        <title>Website Pribadi Saya</title>
-    </head>
-    <body>
-        <h4>Tentang Saya</h4>
-        <h5>Belajar Coding</h5>
-        <h5>Proyek</h5>
-        <h5>Kontak Saya</h5>
-    </body>
-</html>
-```
+   ```html
+   <!DOCTYPE html>
+   <html>
+      <head>
+          <title>Website Pribadi Saya</title>
+      </head>
+      <body>
+          <h4>Tentang Saya</h4>
+          <h5>Belajar Coding</h5>
+          <h5>Proyek</h5>
+          <h5>Kontak Saya</h5>
+      </body>
+   </html> ```
 
-> #### Tentang Saya <br>
-> ##### Belajar Coding <br>
-> ##### Proyek <br>
-> ##### Kontak Saya <br>
+   > #### Tentang Saya <br>
+   > ##### Belajar Coding <br>
+   > ##### Proyek <br>
+   > ##### Kontak Saya <br>
 
 2. **Tag**
-> Paired Tag
-```html
-<!-- Ini adalah contoh-contoh dari Paired Tag -->
-<h1>Ini adalah kepala website saya</h1>
-<p>Ini adalah paragraf</p>
-```
-> Unpaired Tag
-```html
-<!-- Ini adalah contoh-contoh dari Unpaired Tag -->
-<img>
-<br>
-<hr>
+   > Paired Tag
+   ```html
+   <!-- Ini adalah contoh-contoh dari Paired Tag -->
+   <h1>Ini adalah kepala website saya</h1>
+   <p>Ini adalah paragraf</p> ```
+   > Unpaired Tag
+   ```html
+   <!-- Ini adalah contoh-contoh dari Unpaired Tag -->
+   <img>
+   <br>
+   <hr>
 
-<!-- Ini adalah contoh-contoh dari Unpaired Tag juga -->
-<img />
-<br />
-<hr />
-```
-> Nested Tag
-```html
-<!-- Ini adalah contoh dari Nested Tag. -->
-<p>
-    <img src="fotoSaya.jpg">
-</p>
-```
+   <!-- Ini adalah contoh-contoh dari Unpaired Tag juga -->
+   <img />
+   <br />
+   <hr /> ```
+   > Nested Tag
+   ```html
+   <!-- Ini adalah contoh dari Nested Tag. -->
+   <p>
+      <img src="fotoSaya.jpg">
+   </p> ```
 3. **Tag's Attribute**
-```html
-<!-- Ini adalah contoh Tag with Attribute -->
-<p class="biru">...</p>
-<img src="fotoSaya.jpg" alt="Ini adalah foto saya">
-```
+   ```html
+   <!-- Ini adalah contoh Tag with Attribute -->
+   <p class="biru">...</p>
+   <img src="fotoSaya.jpg" alt="Ini adalah foto saya"> ```
 4. **Comment**
    ```html
    <!DOCTYPE html>
@@ -123,165 +118,153 @@
 
 ## 6. Typography
 1. **Heading**
-```html
-<!-- Ini adalah tipe-tipe Heading -->
-<h1>H1 Heading 1</h1>
-<h2>H2 Heading 2</h2>
-<h3>H3 Heading 3</h3>
-<h4>H4 Heading 4</h4>
-<h5>H5 Heading 5</h5>
-<h6>H6 Heading 6</h6>
-```
-> # H1 Heading 1
->
-> ## H2 Heading 2
->
-> ### H3 Heading 3
->
-> #### H4 Heading 4
->
-> ##### H5 Heading 5
->
-> ###### H6 Heading 6
+   ```html
+   <!-- Ini adalah tipe-tipe Heading -->
+   <h1>H1 Heading 1</h1>
+   <h2>H2 Heading 2</h2>
+   <h3>H3 Heading 3</h3>
+   <h4>H4 Heading 4</h4>
+   <h5>H5 Heading 5</h5>
+   <h6>H6 Heading 6</h6> ```
+   > # H1 Heading 1
+   >
+   > ## H2 Heading 2
+   >
+   > ### H3 Heading 3
+   >
+   > #### H4 Heading 4
+   >
+   > ##### H5 Heading 5
+   >
+   > ###### H6 Heading 6
 
 2. **Paragraph**
-```html
-<!-- Ini adalah contoh Paragraph -->
- <p>TML dibangun oleh konsorsium Word Wide Web (W3C). Ada beberapa versi HTML. 
-    Sejak September 2018, standar terbaru HTML adalah HTML 5, terutama versi 5.2.</p>
-```
+   ```html
+   <!-- Ini adalah contoh Paragraph -->
+   <p>TML dibangun oleh konsorsium Word Wide Web (W3C). Ada beberapa versi HTML. 
+    Sejak September 2018, standar terbaru HTML adalah HTML 5, terutama versi 5.2.</p> ```
 3. **List**
-> Ordered List
-```html
-<!-- Ini adalah contoh Ordered List -->
-<ol>
-    <li>The Solar System</li>
-    <li>Sun</li>
-    <li>Mercury</li>
-    <li>Venus</li>
-    <li>Earth</li>
-    <li>Mars</li>
-    <li>Jupiter</li>
-    <li>Saturn</li>
-    <li>Uranus</li>
-    <li>Neptune</li>
-    <li>Pluto</li>
-    <li>Comets</li>
-</ol>
-```
-> Unordered List
-```html
-<!-- Ini adalah contoh Un-Ordered List -->
-<ul>
-    <li>Some of the Programming Languages</li>
-    <li>Python</li>
-    <li>Ruby</li>
-    <li>JavaScript</li>
-    <li>PHP</li>
-    <li>Go</li>
-</ul>
-```
-> Nested List
-```html
-<!-- Ini adalah contoh Nested List -->
-<ol>
-    <li>
+   > Ordered List
+   ```html
+   <!-- Ini adalah contoh Ordered List -->
+   <ol>
+      <li>The Solar System</li>
+      <li>Sun</li>
+      <li>Mercury</li>
+      <li>Venus</li>
+      <li>Earth</li>
+      <li>Mars</li>
+      <li>Jupiter</li>
+      <li>Saturn</li>
+      <li>Uranus</li>
+      <li>Neptune</li>
+      <li>Pluto</li>
+      <li>Comets</li>
+   </ol> ```
+   > Unordered List
+   ```html
+   <!-- Ini adalah contoh Un-Ordered List -->
+   <ul>
+      <li>Some of the Programming Languages</li>
+      <li>Python</li>
+      <li>Ruby</li>
+      <li>JavaScript</li>
+      <li>PHP</li>
+      <li>Go</li>
+   </ul> ```
+   > Nested List
+   ```html
+   <!-- Ini adalah contoh Nested List -->
+  <ol>
+     <li>
         Back-end Programming Language
         <ul>
-            <li>JAVA</li>
-            <li>PHP</li>
-            <li>Python</li>
-            <li>Ruby</li>
-        </ul>
-    </li>
-    <li>
+           <li>JAVA</li>
+           <li>PHP</li>
+           <li>Python</li>
+           <li>Ruby</li>
+          </ul>
+     </li>
+     <li>
         Front-end Programming Language
         <ul>
-            <li>HTML/CSS</li>
-            <li>JavaScript</li>
+           <li>HTML/CSS</li>
+           <li>JavaScript</li>
         </ul>
-    </li>
-</ol>
-```
+     </li>
+   </ol> ```
 4. **Blockquote**
-```html
-<!-- Ini adalah Blockquote -->
-<blockquote>
-    Education is the most powerful weapon which you can use to change the world.
-    ~Nelson Mandela
-<blockquote>
-```
+   ```html
+   <!-- Ini adalah Blockquote -->
+   <blockquote>
+       Education is the most powerful weapon which you can use to change the world.
+       ~Nelson Mandela
+   <blockquote> ```
 5. **Inline Tag**
-```html
-<!-- Ini adalah Link -->
-<a href="https://google.com">This is a link</a>
+   ```html
+   <!-- Ini adalah Link -->
+   <a href="https://google.com">This is a link</a>
 
-<!-- Ini adalah Italic Text -->
-<em>This is an italic text</em>
+   <!-- Ini adalah Italic Text -->
+   <em>This is an italic text</em>
 
-<!-- Ini adalah Bold Text -->
-<strong>This is a bold text</strong>
+   <!-- Ini adalah Bold Text -->
+   <strong>This is a bold text</strong>
 
-<!-- Ini adalah Link -->
-<a href="https://google.com">
-    <strong>
-        <em>This is a link, italic and bold text</em>
-    </strong>
-</a>
-```
+   <!-- Ini adalah Link --> 
+   <a href="https://google.com">
+      <strong>
+          <em>This is a link, italic and bold text</em>
+      </strong>
+   </a> ```
 ---
 ## 7. Link
 1. **External Link**
-```html
-<!-- Ini adalah contoh External Link -->
-This link goes to <a href="https://facebook.com">Facebook</a>
-This link goes to <a href="https://google.com">Google</a>
-```
+   ```html
+   <!-- Ini adalah contoh External Link -->
+   This link goes to <a href="https://facebook.com">Facebook</a>
+   This link goes to <a href="https://google.com">Google</a> ```
 2. **Internal Link**
-```html
-<!-- Ini adalah contoh Internal Links -->
-This is link goes to <a href="about-us.html">About Us</a> page
-This is link goes to <a href="contact-us.html">Contact Us</a> page
-```
+   ```html
+   <!-- Ini adalah contoh Internal Links -->
+   This is link goes to <a href="about-us.html">About Us</a> page
+   This is link goes to <a href="contact-us.html">Contact Us</a> page ```
 ## 8. Graphic and Video
 1. **Image Type**
-> JPG .jpg or .jpeg <br>
->
-> PNG .png <br>
->
-> GIF .gif <br>
+   > JPG .jpg or .jpeg <br>
+   >
+   > PNG .png <br> 
+   >
+   > GIF .gif <br>
 2. **Image Tag**
-```html
-<!-- Ini adalah contoh .jpg image -->
-<img src="fotoSaya.jpg">
+   ```html
+   <!-- Ini adalah contoh .jpg image -->
+   <img src="fotoSaya.jpg">
 
-<!-- Ini adalah contoh .png image -->
-<img src="fotoSaya.png">
+   <!-- Ini adalah contoh .png image -->
+   <img src="fotoSaya.png">
 
-<!-- Ini adalah .gif image -->
-<img src="fotoSaya.gif">
-```
+   <!-- Ini adalah .gif image -->
+   <img src="fotoSaya.gif"> ```
 3. **Image Link**
-```html
-<!-- Ini adalah Link dengan Image -->
-<a href="http://google.com">
-    <img src="fotoSaya.jpg">
-</a>
-```
+   ```html
+   <!-- Ini adalah Link dengan Image -->
+   <a href="http://google.com">
+      <img src="fotoSaya.jpg">
+   </a> ```
 4. **Video Embedded**
-```html
-<!-- Ini adalah contoh Embedded Video dari YouTube -->
-<iframe width="560" height="315" src="https://www.youtube.com/embed/EjKuY7ql4Ug" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-```
+   ```html
+   <!-- Ini adalah contoh Embedded Video dari YouTube -->
+   <iframe width="560" height="315" src="https://www.youtube.com/embed/EjKuY7ql4Ug" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe> ```
 ---
 ## 9. Table
 1. **Simple Table**
-```html
-<!-- Satu row satu column -->
-<table>
-    <tr>
-        <td>1</td>
-    </tr>
+   ```html
+   <!-- Satu row satu column -->
+   <table>
+      <tr>
+         <td>1</td>
+      </tr>
 </table>
 ```
 
