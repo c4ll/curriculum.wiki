@@ -2,30 +2,28 @@
 
 ## HTML Hypertext Markup Language
 
-### Introduction
-
-### Prerequisite / Corequisite
+### [HTML](https://github.com/c4ll/curriculum/wiki/HTML)
 
 ---
 
 ## CSS Cascading Style Sheet
 
-### Introduction
+### [CSS](https://github.com/c4ll/curriculum/wiki/CSS)
 
 ---
 
 ## JavaScript
 
-### Introduction
+### [JavaScript](https://github.com/c4ll/curriculum/wiki/JavaScript)
 
 ---
 
 ## React JS
 
-### Introduction
+### [React JS](https://github.com/c4ll/curriculum/wiki/ReactJS)
 
 ---
 
 ## React Native
 
-### Introduction
+### [React Native](https://github.com/c4ll/curriculum/wiki/ReactNative)
