@@ -4,7 +4,7 @@
 
 ## Table of Content
 
-1. Introduction
+1. [Introduction](https://github.com/c4ll/curriculum/wiki/HTML#1-introduction)
 2. Objective
 3. Prerequisite
 4. Tool
