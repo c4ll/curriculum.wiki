@@ -322,20 +322,90 @@ This is link goes to <a href="contact-us.html">Contact Us</a> page
 ```
 ---
 ## 10. Form
-1. Form
-2. Label
-3. Input
-4. Radio
-5. Checkbox
-6. Textarea
-7. Select dan Option
-8. Button 
-9. Form Full
+1. **Form**
+```html
+<form>
+<!-- Start the form here -->
+...
+<!-- End the form here -->
+</form>
+```
+2. **Label**
+```html
+<label for="fullname">Full Name</label>
+```
+3. **Input**
+```html
+<!-- This is an example of simple input -->
+<input type="text" name="fullname">
+
+<!-- This is an example of complex input -->
+<input type="text" name="fullname" id="fullname" placeholder="Name" value="">
+```
+4. **Radio**
+```html
+<input type="radio" name="" value="">
+<input type="radio" name="" value="">
+<input type="radio" name="" value="">
+```
+5. **Checkbox**
+```html
+<input type="checkbox" name="" value="">
+<input type="checkbox" name="" value="">
+<input type="checkbox" name="" value="">
+```
+6. **Textarea**
+```html
+<!-- This is an example of simple textarea-->
+<textarea name="fullname"></textarea>
+
+<!-- This is an example of complex textarea-->
+<textarea name="fullname" id="fullname" placeholder="Name" value=""></textarea>
+```
+7. **Select and Option**
+```html
+<select name="country">
+    <option value="estonia">Estonia</option>
+    <option value="finland">Finland</option>
+    <option value="iceland">Iceland</option>
+    <option value="others">Others</option>
+</select>
+```
+8. **Button**
+```html
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+```
+9. **Form Full**
+```html
+<form>
+   <label for="first-name">First Name</label>
+   <input type="text" name="first-name" id="first-name" placeholder="First name">
+
+   <label for="last-name">Last Name</label>
+   <input type="text" name="last-name" id="last-name" placeholder="Last name">
+</form>
+```
 ---
 ## 11. Topography
+1. **Div**
+2. **Grid**
+---
 ## 12. HTML5
+1. **Header**
+2. **Nav**
+3. **Main**
+4. **Article**
+5. **Section**
+6. **Aside**
+7. **Footer**
+---
 ## 13. Accessibility
+**The A11y Project**
+---
 ## 14. Project
+**Personal Website**
+---
 ## 15. Certification
 ## 16. Reference
 
