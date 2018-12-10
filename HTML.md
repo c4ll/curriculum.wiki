@@ -61,7 +61,8 @@
           <h5>Proyek</h5>
           <h5>Kontak Saya</h5>
       </body>
-   </html> ```
+   </html> 
+   ```
 
    > #### Tentang Saya <br>
    > ##### Belajar Coding <br>
@@ -69,12 +70,16 @@
    > ##### Kontak Saya <br>
 
 2. **Tag**
-   > Paired Tag
+   > Paired Tag 
+
    ```html
    <!-- Ini adalah contoh-contoh dari Paired Tag -->
    <h1>Ini adalah kepala website saya</h1>
-   <p>Ini adalah paragraf</p> ```
+   <p>Ini adalah paragraf</p> 
+   ```
+
    > Unpaired Tag
+
    ```html
    <!-- Ini adalah contoh-contoh dari Unpaired Tag -->
    <img>
@@ -84,13 +89,17 @@
    <!-- Ini adalah contoh-contoh dari Unpaired Tag juga -->
    <img />
    <br />
-   <hr /> ```
+   <hr /> 
+   ```
+
    > Nested Tag
+
    ```html
    <!-- Ini adalah contoh dari Nested Tag. -->
    <p>
       <img src="fotoSaya.jpg">
-   </p> ```
+   </p> 
+   ```
 3. **Tag's Attribute**
    ```html
    <!-- Ini adalah contoh Tag with Attribute -->
@@ -113,7 +122,8 @@
           -->
           <p>Ini adalah paragraf kedua.</p>
       </body>
-   </html> ```
+   </html> 
+   ```
 ---
 
 ## 6. Typography
@@ -125,7 +135,9 @@
    <h3>H3 Heading 3</h3>
    <h4>H4 Heading 4</h4>
    <h5>H5 Heading 5</h5>
-   <h6>H6 Heading 6</h6> ```
+   <h6>H6 Heading 6</h6> 
+   ```
+
    > # H1 Heading 1
    >
    > ## H2 Heading 2
@@ -142,9 +154,11 @@
    ```html
    <!-- Ini adalah contoh Paragraph -->
    <p>TML dibangun oleh konsorsium Word Wide Web (W3C). Ada beberapa versi HTML. 
-    Sejak September 2018, standar terbaru HTML adalah HTML 5, terutama versi 5.2.</p> ```
+    Sejak September 2018, standar terbaru HTML adalah HTML 5, terutama versi 5.2.</p> 
+   ```
 3. **List**
    > Ordered List
+
    ```html
    <!-- Ini adalah contoh Ordered List -->
    <ol>
@@ -160,7 +174,9 @@
       <li>Neptune</li>
       <li>Pluto</li>
       <li>Comets</li>
-   </ol> ```
+   </ol> 
+   ```
+   
    > Unordered List
    ```html
    <!-- Ini adalah contoh Un-Ordered List -->
@@ -171,11 +187,13 @@
       <li>JavaScript</li>
       <li>PHP</li>
       <li>Go</li>
-   </ul> ```
+   </ul> 
+   ```
+   
    > Nested List
    ```html
    <!-- Ini adalah contoh Nested List -->
-  <ol>
+   <ol>
      <li>
         Back-end Programming Language
         <ul>
@@ -192,14 +210,16 @@
            <li>JavaScript</li>
         </ul>
      </li>
-   </ol> ```
+   </ol> 
+   ```
 4. **Blockquote**
    ```html
    <!-- Ini adalah Blockquote -->
    <blockquote>
        Education is the most powerful weapon which you can use to change the world.
        ~Nelson Mandela
-   <blockquote> ```
+   <blockquote> 
+   ```
 5. **Inline Tag**
    ```html
    <!-- Ini adalah Link -->
