@@ -236,19 +236,22 @@
       <strong>
           <em>This is a link, italic and bold text</em>
       </strong>
-   </a> ```
+   </a> 
+   ```
 ---
 ## 7. Link
 1. **External Link**
    ```html
    <!-- Ini adalah contoh External Link -->
    This link goes to <a href="https://facebook.com">Facebook</a>
-   This link goes to <a href="https://google.com">Google</a> ```
+   This link goes to <a href="https://google.com">Google</a> 
+   ```
 2. **Internal Link**
    ```html
    <!-- Ini adalah contoh Internal Links -->
    This is link goes to <a href="about-us.html">About Us</a> page
-   This is link goes to <a href="contact-us.html">Contact Us</a> page ```
+   This is link goes to <a href="contact-us.html">Contact Us</a> page 
+   ```
 ## 8. Graphic and Video
 1. **Image Type**
    > JPG .jpg or .jpeg <br>
@@ -265,17 +268,20 @@
    <img src="fotoSaya.png">
 
    <!-- Ini adalah .gif image -->
-   <img src="fotoSaya.gif"> ```
+   <img src="fotoSaya.gif"> 
+   ```
 3. **Image Link**
    ```html
    <!-- Ini adalah Link dengan Image -->
    <a href="http://google.com">
       <img src="fotoSaya.jpg">
-   </a> ```
+   </a> 
+   ```
 4. **Video Embedded**
    ```html
    <!-- Ini adalah contoh Embedded Video dari YouTube -->
-   <iframe width="560" height="315" src="https://www.youtube.com/embed/EjKuY7ql4Ug" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe> ```
+   <iframe width="560" height="315" src="https://www.youtube.com/embed/EjKuY7ql4Ug" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe> 
+   ```
 ---
 ## 9. Table
 1. **Simple Table**
@@ -285,58 +291,58 @@
       <tr>
          <td>1</td>
       </tr>
-</table>
-```
+   </table>
+   ```
 
-```html
-<!-- Dua rows dua columns -->
-<table>
-    <tr> 
-        <td>Harry Potter</td>
-        <td>J. K. Rowling</td>
-    </tr>
-    <tr>
-        <td>Da Vinci Code</td>
-        <td>Dan Brown</td>
-    </tr>
-</table>
-```
+   ```html
+   <!-- Dua rows dua columns -->
+   <table>
+       <tr> 
+          <td>Harry Potter</td>
+          <td>J. K. Rowling</td>
+       </tr>
+       <tr>
+          <td>Da Vinci Code</td>
+          <td>Dan Brown</td>
+       </tr>
+   </table>
+   ```
 2. **Complex Table**
-```html
-<table>
-    <thead>
-        <tr>
-            <th>No</th>
-            <th>Title</th>
-            <th>Author</th>
-        </tr>
-    <thead>
-    <tbody>
-        <tr> 
-            <td>1</td>
-            <td>Harry Potter</td>
-            <td>J. K. Rowling</td>
-        </tr>
-        <tr> 
-            <td>2</td>
-            <td>Da Vinci Code</td>
-            <td>Dan Brown</td>
-        </tr>
-        <tr> 
-            <td>3</td>
-            <td>Chicken Soup for the Soul</td>
-            <td>Some Authors</td>
-        </tr>
-    </tbody>
-    <tfoot>
-        <tr>
-            <td></td>
-            <td>Total</td>
-            <td>3 books</td>
-        </tr>
-    <tfoot> 
-</table>
-```
+   ```html
+   <table>
+       <thead>
+           <tr>
+              <th>No</th>
+              <th>Title</th>
+              <th>Author</th>
+           </tr>
+       <thead>
+       <tbody>
+           <tr> 
+              <td>1</td>
+              <td>Harry Potter</td>
+              <td>J. K. Rowling</td>
+           </tr>
+           <tr> 
+              <td>2</td>
+              <td>Da Vinci Code</td>
+              <td>Dan Brown</td>
+           </tr>
+           <tr> 
+              <td>3</td>
+              <td>Chicken Soup for the Soul</td>
+              <td>Some Authors</td>
+           </tr>
+       </tbody>
+       <tfoot>
+           <tr>
+              <td></td>
+              <td>Total</td>
+              <td>3 books</td>
+           </tr>
+       <tfoot> 
+   </table>
+   ```
 ---
 ## 10. Form
 1. **Form**
