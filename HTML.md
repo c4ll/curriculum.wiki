@@ -19,7 +19,7 @@
 13. [Accessibility](https://github.com/c4ll/curriculum/wiki/HTML#13-accessibility)
 14. [Project](https://github.com/c4ll/curriculum/wiki/HTML#14-project)
 15. [Certification](https://github.com/c4ll/curriculum/wiki/HTML#15-certification)
-16. [Reference]()
+16. [Reference](https://github.com/c4ll/curriculum/wiki/HTML#16-reference)
 
 ---
 
@@ -72,7 +72,7 @@
 ## 5. Syntax and Grammar
 1. **Structure and Hierarchy**
    > Struktur dan hirarki HTML dimulai...
-   ##### _**Latihan:**_
+   ##### _**Exercise:**_
 
    ```html
    <!DOCTYPE html>
@@ -88,29 +88,32 @@
       </body>
    </html> 
    ```
-   ##### _**Hasil:**_
+   ##### _**Result:**_
     
    > #### Tentang Saya 
    > ##### Belajar Coding 
    > ##### Proyek 
    > ##### Kontak Saya
 
-   ##### _**Sumber Bacaan:**_
+   ##### _**Further Reading:**_
    > [Mozilla](https://mozilla.com/)
    
 2. **Tag**
    > Tag adalah 
-
-   > Paired Tag 
-   ##### _**Latihan:**_
+   ##### _**Anatomy of Tag:**_
+   ![Anatomy of Tag](https://mdn.mozillademos.org/files/9347/grumpy-cat-small.png)
+   ##### _**Exercise:**_
+   > Paired Tag    
    ```html
    <!-- Ini adalah contoh-contoh dari Paired Tag -->
    <h1>Ini adalah kepala website saya</h1>
    <p>Ini adalah paragraf</p> 
    ```
-   ##### _**Sumber Bacaan:**_
-   > Unpaired Tag
-   ##### _**Latihan:**_
+   ##### _**Further Reading:**_
+   > [further reading]()
+
+   ##### _**Exercise:**_
+   > Unpaired Tag   
    ```html
    <!-- Ini adalah contoh-contoh dari Unpaired Tag -->
    <img>
@@ -122,24 +125,37 @@
    <br />
    <hr /> 
    ```
-   ##### _**Sumber Bacaan:**_
-   > Nested Tag
-   ##### _**Latihan:**_
+   ##### _**Further Reading:**_
+   > Further Reading
+   ##### _**Exercise:**_
+   > Nested Tag   
    ```html
    <!-- Ini adalah contoh dari Nested Tag. -->
    <p>
       <img src="fotoSaya.jpg">
    </p> 
    ```
-   ##### _**Sumber Bacaan:**_
+   ##### _**Further Reading:**_
+   > further 
 3. **Tag's Attribute**
    > Tag's Attribute atau tag dengan atribut adalah ...
-   ##### _**Latihan:**_
+
+   ![Attribute of Tag](https://mdn.mozillademos.org/files/9345/grumpy-cat-attribute-small.png)
+   ##### _**Exercise:**_
    ```html
    <!-- Ini adalah contoh Tag with Attribute -->
    <p class="biru">...</p>
-   <img src="fotoSaya.jpg" alt="Ini adalah foto saya"> ```
+   <img src="fotoSaya.jpg" alt="Ini adalah foto saya"> 
+   ```
+   **`class`** adalah atribut dari tag `<p>` <br>
+   **`alt`** adalah atribut dari tag `<img>`
+
+
+   ##### _**Further Reading:**_
+   > further 
 4. **Comment**
+   > Comment adalah...
+   ##### _**Exercise:**_
    ```html
    <!DOCTYPE html>
    <html>
@@ -158,10 +174,14 @@
       </body>
    </html> 
    ```
+   ##### _**Further Reading:**_
+   > further 
 ---
 
 ## 6. Typography
 1. **Heading**
+   > Heading adalah
+   ##### _**Exercise:**_
    ```html
    <!-- Ini adalah tipe-tipe Heading -->
    <h1>H1 Heading 1</h1>
@@ -172,6 +192,7 @@
    <h6>H6 Heading 6</h6> 
    ```
 
+   ##### _**Result:**_
    > # H1 Heading 1
    >
    > ## H2 Heading 2
@@ -184,12 +205,19 @@
    >
    > ###### H6 Heading 6
 
+   ##### _**Further Reading:**_
+   > further 
+
 2. **Paragraph**
+   > Paragraph atau paragraf adalah...
+   ##### _*Exercise:**_
    ```html
    <!-- Ini adalah contoh Paragraph -->
    <p>TML dibangun oleh konsorsium Word Wide Web (W3C). Ada beberapa versi HTML. 
     Sejak September 2018, standar terbaru HTML adalah HTML 5, terutama versi 5.2.</p> 
    ```
+   ##### _**Further Reading:**_
+   > further 
 3. **List**
    > Ordered List
 
@@ -446,7 +474,8 @@
 ---
 ## 11. Topography
 1. **Div**
-2. **Grid**
+2. **Span**
+3. **Grid**
 ---
 ## 12. HTML5
 1. **Header**
