@@ -41,7 +41,9 @@
 ---
 
 ## 2. Objective
-Siswa dapat memahami 
+   - **Siswa bisa memahami dasar fundamental HTML**
+   - **Siswa bisa menulis dokumen dalam bahasa HTML**
+   - **Siswa memahami dasar membangun halaman web**
 ---
 ## 3. Prerequisite
 ---
@@ -72,7 +74,7 @@ Siswa dapat memahami
 
 ## 5. Syntax and Grammar
 1. **Structure and Hierarchy**
-   > Struktur dan hirarki HTML dimulai...
+   > Cara menulis elemen-elemen halaman web dalam HTML dimulai dengan mendeklarasikan <!DOCTYPE html>
    ##### _**Exercise:**_
 
    ```html
@@ -136,6 +138,8 @@ Siswa dapat memahami
       <img src="fotoSaya.jpg">
    </p> 
    ```
+   > Nesting dalam HTML berarti ...
+
    ##### _**Further Reading:**_
    > further 
 3. **Tag's Attribute**
@@ -148,8 +152,8 @@ Siswa dapat memahami
    <p class="biru">...</p>
    <img src="fotoSaya.jpg" alt="Ini adalah foto saya"> 
    ```
-   **`class`** adalah atribut dari tag `<p>` <br>
-   **`alt`** adalah atribut dari tag `<img>`
+   **`class`** adalah atribut tag `<p>` <br>
+   **`alt`** adalah atribut tag `<img>`
 
 
    ##### _**Further Reading:**_
@@ -210,7 +214,7 @@ Siswa dapat memahami
    > further 
 
 2. **Paragraph**
-   > Paragraph atau paragraf adalah...
+   > Paragraph `<p>` adalah...
    ##### _**Exercise:**_
    ```html
    <!-- Ini adalah contoh Paragraph -->
@@ -220,31 +224,29 @@ Siswa dapat memahami
    ##### _**Further Reading:**_
    > further 
 3. **List**
-   > Ordered List
+   > _List_ dalam bahasa HTML ...
 
+   ##### _**Exercise:**_
+   > Ordered List   
    ```html
    <!-- Ini adalah contoh Ordered List -->
    <ol>
-      <li>The Solar System</li>
-      <li>Sun</li>
-      <li>Mercury</li>
-      <li>Venus</li>
-      <li>Earth</li>
-      <li>Mars</li>
-      <li>Jupiter</li>
-      <li>Saturn</li>
-      <li>Uranus</li>
-      <li>Neptune</li>
-      <li>Pluto</li>
-      <li>Comets</li>
+      <li>Daftar Project</li>
+      <li>Coding for Life and Love</li>
+      <li>Belajar Coding Bersama Kawan</li>
+      <li>BTS Fan Club Website</li>      
    </ol> 
    ```
-   
-   > Unordered List
+
+   ##### _**Further Reading:**_
+   > further
+
+   ##### _**Exercise:**_
+   > Unordered List   
    ```html
    <!-- Ini adalah contoh Un-Ordered List -->
    <ul>
-      <li>Some of the Programming Languages</li>
+      <li>Kemampuan Bahasa Program</li>
       <li>Python</li>
       <li>Ruby</li>
       <li>JavaScript</li>
@@ -252,22 +254,25 @@ Siswa dapat memahami
       <li>Go</li>
    </ul> 
    ```
-   
-   > Nested List
+   ##### _**Further Reading:**_
+   > further 
+  
+   ##### _**Exercise:**_
+   > Nested List   
    ```html
    <!-- Ini adalah contoh Nested List -->
    <ol>
      <li>
-        Back-end Programming Language
+        Kemampuan Bahasa untuk Back End Web
         <ul>
            <li>JAVA</li>
            <li>PHP</li>
            <li>Python</li>
            <li>Ruby</li>
-          </ul>
+        </ul>
      </li>
      <li>
-        Front-end Programming Language
+        Kemampuan Bahasa untuk Front End Web
         <ul>
            <li>HTML/CSS</li>
            <li>JavaScript</li>
@@ -275,6 +280,10 @@ Siswa dapat memahami
      </li>
    </ol> 
    ```
+
+   ##### _**Further Reading:**_
+   > further
+
 4. **Blockquote**
    ```html
    <!-- Ini adalah Blockquote -->
@@ -479,6 +488,8 @@ Siswa dapat memahami
 3. **Grid**
 ---
 ## 12. HTML5
+   > TML dibangun oleh konsorsium Word Wide Web (W3C). Ada beberapa versi HTML. Sejak September 2018, standar terbaru HTML adalah HTML 5, terutama versi 5.2.
+
 1. **Header**
 2. **Nav**
 3. **Main**
