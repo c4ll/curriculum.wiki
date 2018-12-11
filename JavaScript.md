@@ -78,52 +78,103 @@
 
 ---
 
-### OPERATORS
-### Math
-  #### Add
-  #### Subtract
-  #### Multiply
-  #### Divide
-  #### Modulus
-### Comparison
-  #### Equal To
-  #### Not Equal To
-  #### Less Than
-  #### Less Than or Equal To
-  #### Greater Than
-  #### Greater Than or Equal To
-### Logic
-  #### AND &&
-  #### OR ||
-  #### NOT ! 
-  #### XOR
-
----
-
-### DATA TYPES
-### Boolean
-### Null
-### Undefined
-### Number
-  #### Increment
-  #### Decrement
-### String
-  #### Single and Double Quote
-  #### Length
-  #### Concatenate
-  #### Special Characters
-### Array
-### Object
-### Conversion
+## OPERATORS: MATH
+### Add
+### Subtract
+### Multiply
+### Divide
+### Modulus
 ### Exercise
 ### Further reading
 
 ---
 
-## Debugging
+## OPERATORS: COMPARISON
+### Equal To
+### Not Equal To
+### Less Than
+### Less Than or Equal To
+### Greater Than
+### Greater Than or Equal To
+### Exercise
+### Further reading
+
+---
+
+## OPERATORS: LOGIC
+### AND &&
+### OR ||
+### NOT ! 
+### XOR
+### Exercise
+### Further reading
+
+---
+
+## DATA TYPES: BOOLEAN
+### Boolean
+
+---
+
+## DATA TYPES: Null
+### Exercise
+### Further reading
+
+---
+
+## DATA TYPES: Undefined
+### Exercise
+### Further reading
+
+---
+
+## DATA TYPES: Number
+### Increment
+### Decrement
+### Exercise
+### Further reading
+
+---
+
+## DATA TYPE: STRING
+### Single and Double Quote
+### Length
+### Concatenate
+### Special Characters
+### Exercise
+### Further reading
+
+---
+
+## DATA TYPE: ARRAY
+### Exercise
+### Further reading
+
+---
+
+## DATA TYPE: OBJECT
+### Exercise
+### Further reading
+
+---
+
+## DATA TYPE: CONVERSION
+### Exercise
+### Further reading
+
+---
+
+## DEBUGGING
 ### Developer Tools
 ### Console Log
-### Comments
+### Exercise
+### Further reading
+
+---
+
+## COMMENTS
+### Exercise
+### Further reading
 
 ---
 
@@ -132,6 +183,8 @@
 ### If Else Statement
 ### If Else If Statement
 ### Switch Statement
+### Exercise
+### Further reading
 
 ---
 
@@ -176,7 +229,7 @@
 
 ---
 
-## Project To-Do List
+## Project
 ### HTML
 ### CSS
 ### JavaScript
