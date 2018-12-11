@@ -41,6 +41,7 @@
 ---
 
 ## 2. Objective
+Siswa dapat memahami 
 ---
 ## 3. Prerequisite
 ---
@@ -96,7 +97,7 @@
    > ##### Kontak Saya
 
    ##### _**Further Reading:**_
-   > [Mozilla](https://mozilla.com/)
+   > [Mozilla Developer Network](https://mozilla.com/)
    
 2. **Tag**
    > Tag adalah 
@@ -210,7 +211,7 @@
 
 2. **Paragraph**
    > Paragraph atau paragraf adalah...
-   ##### _*Exercise:**_
+   ##### _**Exercise:**_
    ```html
    <!-- Ini adalah contoh Paragraph -->
    <p>TML dibangun oleh konsorsium Word Wide Web (W3C). Ada beberapa versi HTML. 
