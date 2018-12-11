@@ -67,10 +67,10 @@
    ```
    ##### _**Hasil:**_
 
-   > #### Tentang Saya <br>
-   > ##### Belajar Coding <br>
-   > ##### Proyek <br>
-   > ##### Kontak Saya <br>
+   > #### Tentang Saya 
+   > ##### Belajar Coding 
+   > ##### Proyek 
+   > ##### Kontak Saya 
    
 2. **Tag**
    > Tag adalah
