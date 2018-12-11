@@ -5,21 +5,21 @@
 ## Table of Content
 
 1. [Introduction](https://github.com/c4ll/curriculum/wiki/HTML#1-introduction)
-2. Objective
-3. Prerequisite
-4. Tool
-5. Syntax and Grammar
-6. Typography
-7. Link
-8. Graphic and Video
-9. Table
-10. Form
-11. Topographic
-12. HTML5
-13. Accessibility
-14. Project
-15. Certification
-16. Reference
+2. [Objective](https://github.com/c4ll/curriculum/wiki/HTML#2-objective)
+3. [Prerequisite](https://github.com/c4ll/curriculum/wiki/HTML#3-prerequisite)
+4. [Tool](https://github.com/c4ll/curriculum/wiki/HTML#4-tool)
+5. [Syntax and Grammar](https://github.com/c4ll/curriculum/wiki/HTML#5-syntax-and-grammar)
+6. [Typography](https://github.com/c4ll/curriculum/wiki/HTML#6-typography)
+7. [Link](https://github.com/c4ll/curriculum/wiki/HTML#7-link)
+8. [Graphic and Video](https://github.com/c4ll/curriculum/wiki/HTML#8-graphic-and-video)
+9. [Table](https://github.com/c4ll/curriculum/wiki/HTML#9-table)
+10. [Form](https://github.com/c4ll/curriculum/wiki/HTML#10-form)
+11. [Topography](https://github.com/c4ll/curriculum/wiki/HTML#11-topography)
+12. [HTML5](https://github.com/c4ll/curriculum/wiki/HTML#12-html5)
+13. [Accessibility](https://github.com/c4ll/curriculum/wiki/HTML#13-accessibility)
+14. [Project](https://github.com/c4ll/curriculum/wiki/HTML#14-project)
+15. [Certification](https://github.com/c4ll/curriculum/wiki/HTML#15-certification)
+16. [Reference]()
 
 ---
 
@@ -34,7 +34,7 @@
    > www.instagram.com <br>
    > www.youtube.com <br>
 3. **Map of Technology**
-   > HTML berserta dengan Cascading Style Sheets (CSS) and JavaScript membentuk satu kesatuan sebagai landasan teknologi World Wide Web. 
+   > HTML berserta dengan Cascading Style Sheets ([CSS](https://github.com/c4ll/curriculum/wiki/CSS)) and [JavaScript](https://github.com/c4ll/curriculum/wiki/JavaScript) membentuk satu kesatuan sebagai landasan teknologi World Wide Web. 
 
 
    ![html-css-javascript](https://raw.githubusercontent.com/c4ll/c4ll.github.io/master/assets/images/html-css-javascript-layer.png)
@@ -45,11 +45,34 @@
 ## 3. Prerequisite
 ---
 ## 4. Tool
+1. **Browser**
+  * [Google Chrome](https://www.google.com/chrome/)
+  * [Mozilla Firefox](https://www.google.com/chrome/)
+  * [Opera](https://www.opera.com/)
+2. **Text Editor**
+  * [Atom](https://atom.io/)
+  * [Brackets](http://brackets.io/)
+  * [Sublime Text](https://www.sublimetext.com/)
+  * [Visual Studio Code](https://code.visualstudio.com/)
+  * [Notepad++](https://notepad-plus-plus.org/)
+  * [PSPad](http://www.pspad.com/)
+  * [VIM](http://www.vim.org/)
+  * [Emacs](https://www.gnu.org/software/emacs/)
+3. **Text Editor Online**
+  * [CodeAnyWhere](https://codeanywhere.com/)
+  * [CodePen](https://codepen.io/)
+  * [CodeSandBox](https://codesandbox.io/)
+  * [JSFiddle](https://jsfiddle.net/)
+  * [LiveWeave](https://liveweave.com/)
+  * [StackBlitz](https://stackblitz.com/)
+4. **IDE**
+  * [WebStorm](http://www.jetbrains.com/webstorm/)
 ---
 
 ## 5. Syntax and Grammar
 1. **Structure and Hierarchy**
-   ##### _**Kode:**_
+   > Struktur dan hirarki HTML dimulai...
+   ##### _**Latihan:**_
 
    ```html
    <!DOCTYPE html>
@@ -66,27 +89,28 @@
    </html> 
    ```
    ##### _**Hasil:**_
-
+    
    > #### Tentang Saya 
    > ##### Belajar Coding 
    > ##### Proyek 
-   > ##### Kontak Saya 
+   > ##### Kontak Saya
+
+   ##### _**Sumber Bacaan:**_
+   > [Mozilla](https://mozilla.com/)
    
 2. **Tag**
-   > Tag adalah
-
-   ##### _**Tipe Tag:**_
+   > Tag adalah 
 
    > Paired Tag 
-
+   ##### _**Latihan:**_
    ```html
    <!-- Ini adalah contoh-contoh dari Paired Tag -->
    <h1>Ini adalah kepala website saya</h1>
    <p>Ini adalah paragraf</p> 
    ```
-
+   ##### _**Sumber Bacaan:**_
    > Unpaired Tag
-
+   ##### _**Latihan:**_
    ```html
    <!-- Ini adalah contoh-contoh dari Unpaired Tag -->
    <img>
@@ -98,16 +122,19 @@
    <br />
    <hr /> 
    ```
-
+   ##### _**Sumber Bacaan:**_
    > Nested Tag
-
+   ##### _**Latihan:**_
    ```html
    <!-- Ini adalah contoh dari Nested Tag. -->
    <p>
       <img src="fotoSaya.jpg">
    </p> 
    ```
+   ##### _**Sumber Bacaan:**_
 3. **Tag's Attribute**
+   > Tag's Attribute atau tag dengan atribut adalah ...
+   ##### _**Latihan:**_
    ```html
    <!-- Ini adalah contoh Tag with Attribute -->
    <p class="biru">...</p>
