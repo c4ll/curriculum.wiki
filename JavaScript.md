@@ -3,11 +3,11 @@
 ---
 
 ## Table of Content
-### Introduction
-### Objective
-### Prerequisite
-### Tool
-### Syntax and Grammar
+  1. Introduction
+  2. Objective
+  3. Prerequisite
+  4. Tool
+  5. Syntax and Grammar
 
 ---
 
