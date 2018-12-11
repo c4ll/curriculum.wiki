@@ -4,10 +4,22 @@
 
 ## Table of Content
   1. Introduction
-  2. Objective
-  3. Prerequisite
-  4. Tool
-  5. Syntax and Grammar
+  2. Objectives
+  3. Prerequisites
+  4. Tools
+  5. Code Style Guide
+  6. Syntax and Grammar
+  7. Variable
+  8. Operators
+  9. Debugging
+  10. Conditional 
+  11. Loop
+  12. Function
+  13. OOP
+  14. AJAX
+  15. Certification
+  16. Project
+  17. References
 
 ---
 
@@ -26,6 +38,10 @@
   * [Brackets](http://brackets.io/)
   * [Sublime Text](https://www.sublimetext.com/)
   * [Visual Studio Code](https://code.visualstudio.com/)
+  * [Notepad++](https://notepad-plus-plus.org/)
+  * [PSPad](http://www.pspad.com/)
+  * [VIM](http://www.vim.org/)
+  * [Emacs](https://www.gnu.org/software/emacs/)
 ### **Text Editor Online**
   * [CodeAnyWhere](https://codeanywhere.com/)
   * [CodePen](https://codepen.io/)
@@ -33,12 +49,12 @@
   * [JSFiddle](https://jsfiddle.net/)
   * [LiveWeave](https://liveweave.com/)
   * [StackBlitz](https://stackblitz.com/)
+### **IDE**
+  * [WebStorm](http://www.jetbrains.com/webstorm/)
 
 ---
 
-### CODE CONVENTION
-### Naming
-  * camelCase
+## Code Style Guide
 ### Indentation
   * 4 spaces
 ### Further reading
@@ -62,6 +78,11 @@
 
 ### OPERATORS
 ### Math
+  #### Add
+  #### Subtract
+  #### Multiply
+  #### Divide
+  #### Modulus
 ### Comparison
   #### Equal To
   #### Not Equal To
@@ -94,15 +115,6 @@
 ### Conversion
 ### Exercise
 ### Further reading
-
----
-
-## Operator
-### Add
-### Subtract
-### Multiply
-### Divide
-### Modulus
 
 ---
 
