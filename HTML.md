@@ -103,21 +103,31 @@
    > ##### Kontak Saya
 
    ##### _**Further Reading:**_
-   > [Mozilla Developer Network](https://developer.mozilla.org/id/docs/Learn/Getting_started_with_the_web/HTML_basics)
+   > [Basic HTML-MDN](https://developer.mozilla.org/id/docs/Learn/Getting_started_with_the_web/HTML_basics)
    
 2. **Tag**
-   > Tag adalah 
+   > Semua elemen dalam HTML dibungkus dan ditulis dengan menggunakan Tag. 
+   
+ 
    ##### _**Anatomy of Tag:**_
    ![Anatomy of Tag](https://mdn.mozillademos.org/files/9347/grumpy-cat-small.png)
+   
    ##### _**Exercise:**_
-   > Paired Tag    
+   > Paired Tag
+  
    ```html
    <!-- Ini adalah contoh-contoh dari Paired Tag -->
    <h1>Ini adalah kepala website saya</h1>
    <p>Ini adalah paragraf</p> 
    ```
+
+   > Tag yang membungkus elemen HTML, dimulai dengan Opening Tag dan diakhiri dengan Closing Tag.
+
+   ##### _**Exercise:**_
+   ![Tag Breakdown](http://aureliamoser.com/web-html/images/tagbreakdown.png)
+
    ##### _**Further Reading:**_
-   > [further reading]()
+   > [Basic HTML-MDN](https://developer.mozilla.org/id/docs/Learn/Getting_started_with_the_web/HTML_basics)
 
    ##### _**Exercise:**_
    > Unpaired Tag   
