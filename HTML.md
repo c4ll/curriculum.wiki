@@ -46,8 +46,8 @@
    - **Siswa memahami dasar membangun halaman web**
 ---
 ## 3. Prerequisite
-   * Memahami dan mampu mengoperasikan internet
-   * Memahami dan mampu mengoperasikan sistem file dan folder di komputer
+   * Internet
+   * File and Folder System
 ---
 ## 4. Tool
 1. **Browser**
@@ -79,12 +79,6 @@
 
    `Sebuah halaman website terdiri dari elemen-elemen HTML yang ditulis dalam struktur dan hierarki tertentu.`
 
-   > `<!DOCTYPE html>` <br>
-   > `<html>` <br>
-   > `<head>` <br>
-   > `<title>` <br>
-   > `<body>` <br>
-
    ##### _**Exercise:**_
 
    ```html
@@ -109,7 +103,7 @@
    > ##### Kontak Saya
 
    ##### _**Further Reading:**_
-   > [Mozilla Developer Network](https://mozilla.com/)
+   > [Mozilla Developer Network](https://developer.mozilla.org/id/docs/Learn/Getting_started_with_the_web/HTML_basics)
    
 2. **Tag**
    > Tag adalah 
