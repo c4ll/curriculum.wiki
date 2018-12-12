@@ -46,6 +46,8 @@
    - **Siswa memahami dasar membangun halaman web**
 ---
 ## 3. Prerequisite
+   * Memahami dan mampu mengoperasikan internet
+   * Memahami dan mampu mengoperasikan sistem file dan folder di komputer
 ---
 ## 4. Tool
 1. **Browser**
@@ -74,7 +76,15 @@
 
 ## 5. Syntax and Grammar
 1. **Structure and Hierarchy**
-   > Cara menulis elemen-elemen halaman web dalam HTML dimulai dengan mendeklarasikan <!DOCTYPE html>
+
+   `Sebuah halaman website terdiri dari elemen-elemen HTML yang ditulis dalam struktur dan hierarki tertentu.`
+
+   > `<!DOCTYPE html>` <br>
+   > `<html>` <br>
+   > `<head>` <br>
+   > `<title>` <br>
+   > `<body>` <br>
+
    ##### _**Exercise:**_
 
    ```html
@@ -154,7 +164,6 @@
    ```
    **`class`** adalah atribut tag `<p>` <br>
    **`alt`** adalah atribut tag `<img>`
-
 
    ##### _**Further Reading:**_
    > further 
