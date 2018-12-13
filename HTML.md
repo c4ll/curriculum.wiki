@@ -223,7 +223,7 @@
    <h6>H6 Heading 6</h6> 
    ```
 
-   ##### _**Result:**_
+   ##### _**Output:**_
    > # H1 Heading 1
    >
    > ## H2 Heading 2
@@ -242,7 +242,7 @@
    <h2>Tentang Saya</h2>
    ```
 
-   ##### _**Result:**_
+   ##### _**Output:**_
    > # Ini adalah Website Saya <br>
    > ## Tentang Saya
 
@@ -256,16 +256,21 @@
    <h2>Tentang Saya</h2>
 
    <!-- Ini adalah contoh Paragraph -->
-   <p>Saya adalah siswa Belajar Coding. Bagi saya, belajar coding merupakan kesempatan langka yang sangat berguna.
+   <p>Saya adalah siswa Belajar Coding. 
+   Bagi saya, belajar coding merupakan kesempatan langka yang berguna.
    Ini saya lakukan demi pekerjaan dan masa depan saya. </p>
    ```
+   ##### _**Output:**_
+   > Saya adalah siswa Belajar Coding. <br>
+   > Bagi saya, belajar coding merupakan kesempatan langka yang berguna. <br>
+   > Ini saya lakukan demi pekerjaan dan masa depan saya. <br>
+
    ##### _**Further Reading:**_
    > [Paragraph MDN]()
 3. **List**
    > _List_ dalam bahasa HTML ...
-
-   ##### _**Exercise:**_
-   > Ordered List   
+   > Ordered List
+   ##### _**Exercise:**_      
    ```html
    <!-- Ini adalah contoh Ordered List -->
    <ol>
@@ -275,12 +280,14 @@
       <li>BTS Fan Club Website</li>      
    </ol> 
    ```
+   ##### _**Output:**_
+   
 
    ##### _**Further Reading:**_
-   > further
+   > [Ordered List MDN]() 
 
-   ##### _**Exercise:**_
-   > Unordered List   
+   > Unordered List
+   ##### _**Exercise:**_      
    ```html
    <!-- Ini adalah contoh Un-Ordered List -->
    <ul>
@@ -292,11 +299,12 @@
       <li>Go</li>
    </ul> 
    ```
+   ##### _**Output:**_
    ##### _**Further Reading:**_
-   > further 
-  
-   ##### _**Exercise:**_
+   > [Unordered List MDN]() 
+
    > Nested List   
+   ##### _**Exercise:**_
    ```html
    <!-- Ini adalah contoh Nested List -->
    <ol>
@@ -318,11 +326,14 @@
      </li>
    </ol> 
    ```
-
+   ##### _**Output:**_
    ##### _**Further Reading:**_
-   > further
+   > [Nested List MDN]()
 
 4. **Blockquote**
+   > Blockquote digunakan...
+ 
+   ##### _**Exercise:**_ 
    ```html
    <!-- Ini adalah Blockquote -->
    <blockquote>
@@ -330,7 +341,13 @@
        ~Nelson Mandela
    <blockquote> 
    ```
+
+   ##### _**Output:**_
+   ##### _**Further Reading:**_
+   > [Blockquote MDN]()
 5. **Inline Tag**
+   > Inline Tag digunakan...
+   ##### _**Exercise:**_ 
    ```html
    <!-- Ini adalah Link -->
    <a href="https://google.com">This is a link</a>
@@ -348,6 +365,11 @@
       </strong>
    </a> 
    ```
+   
+   ##### _**Output:**_
+   
+   ##### _**Further Reading:**_
+   > [Inline Tag MDN]()
 ---
 ## 7. Link
 1. **External Link**
