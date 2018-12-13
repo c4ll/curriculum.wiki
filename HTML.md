@@ -103,8 +103,9 @@
       </body>
    </html> 
    ```
-   ##### _**Output:**_
-    
+   > Bukalah file **`index.html`** melalui browser untuk melihat hasil latihan di atas.
+
+   ##### _**Output:**_   
    > # Ini adalah Website Saya 
    > ## Tentang Saya 
    > Saya adalah siswa Belajar Coding
@@ -129,8 +130,7 @@
    ```
 
    > Tag yang membungkus elemen HTML, dimulai dengan _**Opening Tag**_ `<>` dan diakhiri dengan _**Closing Tag**_ `</>`.
-
-   ##### _**Exercise:**_   
+   
    ![Tag Breakdown](http://aureliamoser.com/web-html/images/tagbreakdown.png)
 
    ##### _**Further Reading:**_
@@ -150,19 +150,20 @@
    <hr /> 
    ```
    ##### _**Further Reading:**_
-   > Further Reading
+   > [Unpaired Tag MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Empty_elements)
    ##### _**Exercise:**_
-   > Nested Tag   
+   > Nested Tag 
+
+   > Nesting dalam HTML berarti ...
    ```html
    <!-- Ini adalah contoh dari Nested Tag. -->
    <p>
       <img src="fotoSaya.jpg">
    </p> 
    ```
-   > Nesting dalam HTML berarti ...
 
    ##### _**Further Reading:**_
-   > further 
+   > [Nested Tag MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Nesting_elements) 
 3. **Tag's Attribute**
    > Tag's Attribute atau tag dengan atribut adalah ...
 
@@ -170,14 +171,17 @@
    ##### _**Exercise:**_
    ```html
    <!-- Ini adalah contoh Tag with Attribute -->
-   <p class="biru">...</p>
-   <img src="fotoSaya.jpg" alt="Ini adalah foto saya"> 
+   <p class="cerita">...</p>
+   <img id="fotoSaya" src="fotoSaya.jpg" alt="Ini adalah foto saya"> 
    ```
    **`class`** adalah atribut tag `<p>` <br>
-   **`alt`** adalah atribut tag `<img>`
+   **`alt`** adalah atribut tag `<img>` <br>
+   **`id`** adalah atribut tag `<img>`
+
+   > Kegunaan **`class`** dan **`id`** akan dibahas lebih mendalam pada pembahasan CSS dan Javascript.
 
    ##### _**Further Reading:**_
-   > further 
+   >  [Tag's Attribute MDN]()
 4. **Comment**
    > Comment adalah...
    ##### _**Exercise:**_
@@ -185,17 +189,19 @@
    <!DOCTYPE html>
    <html>
       <head>
-          <title>Website Pribadi Saya</title>
+          <title>Website Pribadi</title>
       </head>
       <body>
           <!-- Ini adalah One Line Comment -->
-          <p>Ini adalah paragraf pertama.</p>
+          <h1>Ini adalah Website Saya</h1>
+             <h2>Tentang Saya</h2>
 
-          <!-- 
-          Ini adalah Multiple Line Comment 
-          Ini adalah Multiple Line Comment 
-          -->
-          <p>Ini adalah paragraf kedua.</p>
+             <!-- 
+             Ini adalah Multiple Line Comment 
+             Ini adalah Multiple Line Comment 
+             -->
+             <p>Saya adalah siswa Belajar Coding</h2>              
+             <h2>Materi Belajar Coding</h2>          
       </body>
    </html> 
    ```
