@@ -98,7 +98,7 @@
       <body>
           <h1>Ini adalah Website Saya</h1>
              <h2>Tentang Saya</h2>
-             <p>Saya adalah siswa Belajar Coding</h2>              
+             <p>Saya adalah siswa Belajar Coding</p>              
              <h2>Materi Belajar Coding</h2>          
       </body>
    </html> 
@@ -126,7 +126,7 @@
    ```html
    <!-- Ini adalah contoh-contoh dari Paired Tag -->
    <h2>Tentang Saya</h2>
-   <p>Saya adalah siswa Belajar Coding</h2>  
+   <p>Saya adalah siswa Belajar Coding</p>  
    ```
 
    > Tag yang membungkus elemen HTML, dimulai dengan _**Opening Tag**_ `<>` dan diakhiri dengan _**Closing Tag**_ `</>`.
@@ -154,10 +154,10 @@
    ##### _**Exercise:**_
    > Nested Tag 
 
-   > Nesting dalam HTML berarti ...
+   > _Nesting_ dalam HTML berarti ...
    ```html
    <!-- Ini adalah contoh dari Nested Tag. -->
-   <p>
+   <p>Saya adalah siswa Belajar Coding
       <img src="fotoSaya.jpg">
    </p> 
    ```
@@ -178,7 +178,7 @@
    **`alt`** adalah atribut tag `<img>` <br>
    **`id`** adalah atribut tag `<img>`
 
-   > Kegunaan **`class`** dan **`id`** akan dibahas lebih mendalam pada pembahasan CSS dan Javascript.
+   > Kegunaan **`class`** dan **`id`** akan dibahas lebih mendalam pada pembahasan [CSS](https://github.com/c4ll/curriculum/wiki/CSS) dan [JavaScript](https://github.com/c4ll/curriculum/wiki/JavaScript).
 
    ##### _**Further Reading:**_
    >  [Tag's Attribute MDN]()
@@ -200,18 +200,18 @@
              Ini adalah Multiple Line Comment 
              Ini adalah Multiple Line Comment 
              -->
-             <p>Saya adalah siswa Belajar Coding</h2>              
+             <p>Saya adalah siswa Belajar Coding</p>              
              <h2>Materi Belajar Coding</h2>          
       </body>
    </html> 
    ```
    ##### _**Further Reading:**_
-   > further 
+   > [Comment MDN]()
 ---
 
 ## 6. Typography
 1. **Heading**
-   > Heading adalah
+   > Heading dalam HTML digunakan 
    ##### _**Exercise:**_
    ```html
    <!-- Ini adalah tipe-tipe Heading -->
@@ -236,19 +236,31 @@
    >
    > ###### H6 Heading 6
 
-   ##### _**Further Reading:**_
-   > further 
-
-2. **Paragraph**
-   > Paragraph `<p>` adalah...
    ##### _**Exercise:**_
    ```html
+   <h1>Ini adalah Website Saya</h1>
+   <h2>Tentang Saya</h2>
+   ```
+
+   ##### _**Result:**_
+   > # Ini adalah Website Saya <br>
+   > ## Tentang Saya
+
+   ##### _**Further Reading:**_
+   > [Heading MDN]() 
+
+2. **Paragraph**
+   > Paragraph **`<p>`** dalam HTML digunakan...
+   ##### _**Exercise:**_
+   ```html
+   <h2>Tentang Saya</h2>
+
    <!-- Ini adalah contoh Paragraph -->
-   <p>TML dibangun oleh konsorsium Word Wide Web (W3C). Ada beberapa versi HTML. 
-    Sejak September 2018, standar terbaru HTML adalah HTML 5, terutama versi 5.2.</p> 
+   <p>Saya adalah siswa Belajar Coding. Bagi saya, belajar coding merupakan kesempatan langka yang sangat berguna.
+   Ini saya lakukan demi pekerjaan dan masa depan saya. </p>
    ```
    ##### _**Further Reading:**_
-   > further 
+   > [Paragraph MDN]()
 3. **List**
    > _List_ dalam bahasa HTML ...
 
