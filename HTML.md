@@ -268,30 +268,27 @@
    ##### _**Further Reading:**_
    > [Paragraph MDN]()
 3. **List**
-   > _List_ dalam bahasa HTML ...
+   > List dalam bahasa HTML ...
    > Ordered List
    ##### _**Exercise:**_      
    ```html
+   <h2>Materi Belajar Coding</h2>
+
    <!-- Ini adalah contoh Ordered List -->
    <ol>
-      <li>Daftar Project</li>
-      <li>Coding for Life and Love</li>
-      <li>Belajar Coding Bersama Kawan</li>
-      <li>BTS Fan Club Website</li>      
+      <li>Front End Developer</li>
+      <li>Back End Developer</li>
+      <li>Mobile Web and Application</li>
+      <li>Internet of Things (IoT)</li>      
    </ol> 
    ```
    ##### _**Output:**_
    
-
-   ##### _**Further Reading:**_
-   > [Ordered List MDN]() 
-
    > Unordered List
    ##### _**Exercise:**_      
    ```html
    <!-- Ini adalah contoh Un-Ordered List -->
    <ul>
-      <li>Kemampuan Bahasa Program</li>
       <li>Python</li>
       <li>Ruby</li>
       <li>JavaScript</li>
@@ -300,35 +297,37 @@
    </ul> 
    ```
    ##### _**Output:**_
-   ##### _**Further Reading:**_
-   > [Unordered List MDN]() 
-
+   
    > Nested List   
    ##### _**Exercise:**_
    ```html
+
    <!-- Ini adalah contoh Nested List -->
    <ol>
      <li>
-        Kemampuan Bahasa untuk Back End Web
+        Front End Develover
         <ul>
-           <li>JAVA</li>
-           <li>PHP</li>
-           <li>Python</li>
-           <li>Ruby</li>
+           <li>HTML</li>           
+           <li>CSS</li>
+           <li>JavaScript</li>
         </ul>
      </li>
      <li>
-        Kemampuan Bahasa untuk Front End Web
+        Back End Developer
         <ul>
-           <li>HTML/CSS</li>
+           <li>Python</li>
+           <li>Ruby</li>
            <li>JavaScript</li>
+           <li>PHP</li>
+           <li>Go</li>
         </ul>
      </li>
    </ol> 
    ```
    ##### _**Output:**_
+
    ##### _**Further Reading:**_
-   > [Nested List MDN]()
+   > [List MDN]()
 
 4. **Blockquote**
    > Blockquote digunakan...
@@ -353,15 +352,15 @@
    <a href="https://google.com">This is a link</a>
 
    <!-- Ini adalah Italic Text -->
-   <em>This is an italic text</em>
+   <em>Belajar Coding</em>
 
    <!-- Ini adalah Bold Text -->
-   <strong>This is a bold text</strong>
+   <strong>kesempatan langka yang berguna</strong>
 
    <!-- Ini adalah Link --> 
    <a href="https://google.com">
       <strong>
-          <em>This is a link, italic and bold text</em>
+          <em>demi pekerjaan dan masa depan saya</em>
       </strong>
    </a> 
    ```
@@ -373,17 +372,25 @@
 ---
 ## 7. Link
 1. **External Link**
+   ##### _**Exercise:**_ 
    ```html
    <!-- Ini adalah contoh External Link -->
    This link goes to <a href="https://facebook.com">Facebook</a>
    This link goes to <a href="https://google.com">Google</a> 
    ```
+   ##### _**Output:**_
+
 2. **Internal Link**
+   ##### _**Exercise:**_ 
    ```html
    <!-- Ini adalah contoh Internal Links -->
-   This is link goes to <a href="about-us.html">About Us</a> page
-   This is link goes to <a href="contact-us.html">Contact Us</a> page 
+   This is link goes to <a href="profil-saya.html">Profil</a> page
+   This is link goes to <a href="kontak-saya.html">Kontak</a> page 
    ```
+   ##### _**Output:**_
+
+   ##### _**Further Reading:**_
+   > [Link MDN]()
 ## 8. Graphic and Video
 1. **Image Type**
    > JPG .jpg or .jpeg <br>
@@ -392,6 +399,7 @@
    >
    > GIF .gif <br>
 2. **Image Tag**
+   ##### _**Exercise:**_ 
    ```html
    <!-- Ini adalah contoh .jpg image -->
    <img src="fotoSaya.jpg">
@@ -402,14 +410,19 @@
    <!-- Ini adalah .gif image -->
    <img src="fotoSaya.gif"> 
    ```
+   ##### _**Output:**_
+   ##### _**Further Reading:**_
+   > [Image Tag MDN]()
 3. **Image Link**
+   ##### _**Exercise:**_
    ```html
    <!-- Ini adalah Link dengan Image -->
-   <a href="http://google.com">
+   <a href="http://pexel.com">
       <img src="fotoSaya.jpg">
    </a> 
    ```
 4. **Video Embedded**
+   ##### _**Exercise:**_
    ```html
    <!-- Ini adalah contoh Embedded Video dari YouTube -->
    <iframe width="560" height="315" src="https://www.youtube.com/embed/EjKuY7ql4Ug" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe> 
@@ -417,6 +430,7 @@
 ---
 ## 9. Table
 1. **Simple Table**
+   ##### _**Exercise:**_
    ```html
    <!-- Satu row satu column -->
    <table>
@@ -440,6 +454,7 @@
    </table>
    ```
 2. **Complex Table**
+   ##### _**Exercise:**_
    ```html
    <table>
        <thead>
@@ -478,6 +493,7 @@
 ---
 ## 10. Form
 1. **Form**
+   ##### _**Exercise:**_
    ```html
    <form>
    <!-- Start the form here -->
@@ -486,10 +502,12 @@
    </form>
    ```
 2. **Label**
+   ##### _**Exercise:**_
    ```html
    <label for="fullname">Full Name</label>
    ```
 3. **Input**
+   ##### _**Exercise:**_
    ```html
    <!-- This is an example of simple input -->
    <input type="text" name="fullname">
@@ -498,18 +516,21 @@
    <input type="text" name="fullname" id="fullname" placeholder="Name" value="">
    ```
 4. **Radio**
+   ##### _**Exercise:**_
    ```html
    <input type="radio" name="" value="">
    <input type="radio" name="" value="">
    <input type="radio" name="" value="">
    ```
 5. **Checkbox**
+   ##### _**Exercise:**_
    ```html
    <input type="checkbox" name="" value="">
    <input type="checkbox" name="" value="">
    <input type="checkbox" name="" value="">
    ```
 6. **Textarea**
+   ##### _**Exercise:**_
    ```html
    <!-- This is an example of simple textarea-->
    <textarea name="fullname"></textarea>
@@ -518,6 +539,7 @@
    <textarea name="fullname" id="fullname" placeholder="Name" value=""></textarea>
    ```
 7. **Select and Option**
+   ##### _**Exercise:**_
    ```html
    <select name="country">
         <option value="estonia">Estonia</option>
@@ -527,11 +549,13 @@
    </select>
    ```
 8. **Button**
+   ##### _**Exercise:**_
    ```html
    <button type="submit">Submit</button>
    <button type="reset">Reset</button>
    ```
 9. **Form Full**
+   ##### _**Exercise:**_
    ```html
    <form>
       <label for="first-name">First Name</label>
@@ -562,7 +586,7 @@
 **The A11y Project**
 ---
 ## 14. Project
-**Personal Website**
+#### ** Personal Website**
 ---
 ## 15. Certification
 ## 16. Reference
