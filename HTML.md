@@ -33,6 +33,7 @@
    > www.google.com <br>
    > www.instagram.com <br>
    > www.youtube.com <br>
+
 3. **Map of Technology**
    > HTML berserta dengan Cascading Style Sheets ([CSS](https://github.com/c4ll/curriculum/wiki/CSS)) and [JavaScript](https://github.com/c4ll/curriculum/wiki/JavaScript) membentuk satu kesatuan sebagai landasan teknologi World Wide Web. 
 
@@ -80,34 +81,40 @@
    `Sebuah halaman website terdiri dari elemen-elemen HTML yang ditulis dalam struktur dan hierarki tertentu.`
 
    ##### _**Exercise:**_
+   > Offline:
+   > * Buatlah sebuah folder dengan nama **`HTML Exercise`** dan file berjudul **`index.html`** di dalam folder tersebut. <br>
+   > * Buka file **`index.html`** dengan menggunakan Text Editor. <br>
+
+   > Online:
+   > * Buka Text Editor online dan mulai berlatih. <br>
+   > * Simpan hasil latihan dengan file berjudul **`index.html`** di dalam folder baru bernama **`HTML Exercise`**. <br>
 
    ```html
    <!DOCTYPE html>
    <html>
       <head>
-          <title>Website Pribadi Saya</title>
+          <title>Website Pribadi</title>
       </head>
       <body>
-          <h4>Tentang Saya</h4>
-          <h5>Belajar Coding</h5>
-          <h5>Proyek</h5>
-          <h5>Kontak Saya</h5>
+          <h1>Ini adalah Website Saya</h1>
+             <h2>Tentang Saya</h2>
+             <p>Saya adalah siswa Belajar Coding</h2>              
+             <h2>Materi Belajar Coding</h2>          
       </body>
    </html> 
    ```
-   ##### _**Result:**_
+   ##### _**Output:**_
     
-   > #### Tentang Saya 
-   > ##### Belajar Coding 
-   > ##### Proyek 
-   > ##### Kontak Saya
+   > # Ini adalah Website Saya 
+   > ## Tentang Saya 
+   > Saya adalah siswa Belajar Coding
+   > ## Materi Belajar Coding
 
    ##### _**Further Reading:**_
-   > [Basic HTML-MDN](https://developer.mozilla.org/id/docs/Learn/Getting_started_with_the_web/HTML_basics)
+   > [Basic HTML-MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Anatomy_of_an_HTML_document)
    
 2. **Tag**
-   > Semua elemen dalam HTML dibungkus dan ditulis dengan menggunakan Tag. 
-   
+   > Semua elemen dalam HTML dibungkus dan ditulis dengan menggunakan Tag.    
  
    ##### _**Anatomy of Tag:**_
    ![Anatomy of Tag](https://mdn.mozillademos.org/files/9347/grumpy-cat-small.png)
@@ -117,17 +124,17 @@
   
    ```html
    <!-- Ini adalah contoh-contoh dari Paired Tag -->
-   <h1>Ini adalah kepala website saya</h1>
-   <p>Ini adalah paragraf</p> 
+   <h2>Tentang Saya</h2>
+   <p>Saya adalah siswa Belajar Coding</h2>  
    ```
 
-   > Tag yang membungkus elemen HTML, dimulai dengan Opening Tag dan diakhiri dengan Closing Tag.
+   > Tag yang membungkus elemen HTML, dimulai dengan _**Opening Tag**_ `<>` dan diakhiri dengan _**Closing Tag**_ `</>`.
 
-   ##### _**Exercise:**_
+   ##### _**Exercise:**_   
    ![Tag Breakdown](http://aureliamoser.com/web-html/images/tagbreakdown.png)
 
    ##### _**Further Reading:**_
-   > [Basic HTML-MDN](https://developer.mozilla.org/id/docs/Learn/Getting_started_with_the_web/HTML_basics)
+   > [Tag HTML-MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Anatomy_of_an_HTML_element)
 
    ##### _**Exercise:**_
    > Unpaired Tag   
