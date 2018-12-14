@@ -120,7 +120,7 @@
    > Semua elemen dalam HTML dibungkus dan ditulis dengan menggunakan Tag.    
  
    ##### _**Anatomy of Tag:**_
-   ![Anatomy of Tag](https://mdn.mozillademos.org/files/9347/grumpy-cat-small.png)
+   ![Anatomy of Tag](https://github.com/c4ll/curriculum/blob/master/tagAnatomy.png)
    
    ##### _**Exercise:**_
    > Paired Tag
@@ -133,7 +133,7 @@
 
    > Tag yang membungkus elemen HTML, dimulai dengan _**Opening Tag**_ `<>` dan diakhiri dengan _**Closing Tag**_ `</>`.
    
-   ![Tag Breakdown](http://aureliamoser.com/web-html/images/tagbreakdown.png)
+   ![Tag Breakdown](https://github.com/c4ll/curriculum/blob/master/writeTag.png)
 
    ##### _**Further Reading:**_
    > [Tag HTML-MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Anatomy_of_an_HTML_element)
@@ -174,7 +174,7 @@
 3. **Tag's Attribute**
    > Tag's Attribute atau tag dengan atribut adalah ...
 
-   ![Attribute of Tag](https://mdn.mozillademos.org/files/9345/grumpy-cat-attribute-small.png)
+   ![Attribute of Tag](https://github.com/c4ll/curriculum/blob/master/attribute-2.png)
 
    > Tag's Attribute terdiri atas **` Attribute's Name `** dan **` Attribute's Value `**.
 
@@ -193,7 +193,7 @@
    **` alt `** adalah **` Attribute's Name `** <br>
    **` Ini adalah foto saya `** adalah **` Attribute's Value `**
    
-   [image attribute's anatomy]
+   ![Attribute Name and Value](https://github.com/c4ll/curriculum/blob/master/attribute-1.png)
 
    > Kegunaan **` class `** dan **` id `** akan dibahas lebih mendalam pada pembahasan [CSS](https://github.com/c4ll/curriculum/wiki/CSS) dan [JavaScript](https://github.com/c4ll/curriculum/wiki/JavaScript).
 
@@ -281,14 +281,11 @@
    <h2>Tentang Saya</h2>
 
    <!-- Ini adalah contoh Paragraph -->
-   <p>Saya adalah siswa Belajar Coding. 
-   Bagi saya, belajar coding merupakan kesempatan langka yang berguna.
+   <p>Saya adalah siswa Belajar Coding. Bagi saya, belajar coding merupakan kesempatan langka yang berguna.
    Ini saya lakukan demi pekerjaan dan masa depan saya. </p>
    ```
    ##### _**Output:**_
-   > Saya adalah siswa Belajar Coding. <br>
-   > Bagi saya, belajar coding merupakan kesempatan langka yang berguna. <br>
-   > Ini saya lakukan demi pekerjaan dan masa depan saya. <br>
+   > Saya adalah siswa Belajar Coding. Bagi saya, belajar coding merupakan kesempatan langka yang berguna. Ini saya lakukan demi pekerjaan dan masa depan saya. <br>
 
    ##### _**Further Reading:**_
    > [Paragraph MDN]()
