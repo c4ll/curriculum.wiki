@@ -446,8 +446,6 @@
    > This link goes to [Facebook](https://facebook.com) <br>
    > This Link goes to [Google](https://google.com)
 
-   ##### _**Browser Screenshot:**_
-
 2. **Internal Link**
    ##### _**Exercise:**_ 
    ```html
@@ -456,14 +454,15 @@
    Link ini menuju ke halaman <a href="kontak-saya.html">Kontak</a> 
    ```
    ##### _**Output:**_
-   > Link ini menuju ke halaman [Profil](https://github.com/c4ll/curriculum/wiki/profil-saya.html) <br>
-   > Link ini menuju ke halaman [Kontak](https://github.com/c4ll/curriculum/wiki/kontak-saya.html)
+   > Link ini menuju ke halaman [Profil](https://github.com/c4ll/curriculum/wiki) <br>
+   > Link ini menuju ke halaman [Kontak](https://github.com/c4ll/curriculum/wiki)
 
-   ##### _**Browser Screenshot:**_
+   ##### _**Browser Screenshot:**_   
 
    ##### _**Further Reading:**_
    > [Link or Anchor MDN]()
 
+---
 ## 8. Graphic and Video
 1. **Image Type**
    > JPG .jpg or .jpeg <br>
@@ -763,7 +762,7 @@
 **The A11y Project**
 ---
 ## 14. Project
-#### ** Personal Website**
+####  Personal Website
 ---
 ## 15. Certification
 ## 16. Reference
