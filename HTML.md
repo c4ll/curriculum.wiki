@@ -567,12 +567,17 @@
    ```
 ---
 ## 11. Topography
+   > learn about html layout
 1. **Div**
+   ##### _**Exercise:**_ 
 2. **Span**
+   ##### _**Exercise:**_ 
 3. **Grid**
 ---
 ## 12. HTML5
    > TML dibangun oleh konsorsium Word Wide Web (W3C). Ada beberapa versi HTML. Sejak September 2018, standar terbaru HTML adalah HTML 5, terutama versi 5.2.
+
+   > HTML5
 
 1. **Header**
 2. **Nav**
