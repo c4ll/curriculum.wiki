@@ -74,6 +74,12 @@
 
 ---
 
+## GETTING STARTED
+### HTML
+### Hello World
+
+---
+
 ## VARIABLE
 ### Anatomy
 ### Declare
