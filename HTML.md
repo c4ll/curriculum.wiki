@@ -78,7 +78,7 @@
 ## 5. Syntax and Grammar
 1. **Structure and Hierarchy**
 
-   ` Sebuah halaman website terdiri dari elemen-elemen HTML yang ditulis dalam struktur dan hierarki tertentu. `
+   `  Sebuah halaman website terdiri dari elemen-elemen HTML yang ditulis dalam struktur dan hierarki tertentu.  `
 
    ##### _**Exercise:**_
    > Offline:
@@ -136,7 +136,7 @@
    ![Tag Breakdown](https://github.com/c4ll/curriculum/blob/master/writeTag.png)
 
    ##### _**Further Reading:**_
-   > [Tag HTML-MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Anatomy_of_an_HTML_element)
+   > [Paired Tag HTML-MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Anatomy_of_an_HTML_element)
 
    ##### _**Exercise:**_
    > Unpaired Tag   
@@ -230,7 +230,7 @@
 
 ## 6. Typography
 1. **Heading**
-   > Ada 6 (enam) level heading dalam struktur HTML.
+   > Ada 6 (enam) level heading dalam struktur HTML. Heading lebih sering digunakan sebagai judul konten.
 
    > H1 (Heading 1) adalah Heading Utama dan H2 (Heading 2) merupakan _sub-heading_.
 
@@ -274,7 +274,7 @@
    > [Heading MDN]() 
 
 2. **Paragraph**
-   > Penulisan paragraf dalam struktur HTML menggunakan tag **` <p> `**.
+   > Penulisan paragraf dalam bahasa HTML menggunakan tag **` <p> `**.
 
    ##### _**Exercise:**_
    ```html
@@ -289,7 +289,7 @@
    > [Paragraph MDN]()
 
 3. **List**
-   > List dalam bahasa HTML ...
+   > List digunakan ...
 
    > Ordered List
 
@@ -306,6 +306,10 @@
    </ol> 
    ```
    ##### _**Output:**_
+   > 1. Front End Developer
+   > 2. Back End Developer
+   > 3. Mobile Web and Application
+   > 4. Internet of Things (IoT)
 
    ##### _**Browser Screenshot:**_
    
@@ -323,6 +327,11 @@
    </ul> 
    ```
    ##### _**Output:**_
+   > * Python
+   > * Ruby
+   > * JavaScript
+   > * PHP
+   > * Go
 
    ##### _**Browser Screenshot:**_
    
@@ -353,6 +362,16 @@
    </ol> 
    ```
    ##### _**Output:**_
+   > 1. Front End Developer
+   >    * HTML
+   >    * CSS
+   >    * JavaScript
+   > 2. Back End Developer
+   >    * Python
+   >    * Ruby
+   >    * JavaScript 
+   >    * PHP
+   >    * Go
 
    ##### _**Browser Screenshot:**_
 
@@ -372,6 +391,7 @@
    ```
 
    ##### _**Output:**_
+   >  Education is the most powerful weapon which you can use to change the world. ~Nelson Mandela
 
    ##### _**Browser Screenshot:**_
 
@@ -401,6 +421,11 @@
    ```
    
    ##### _**Output:**_
+   > [This is a link](https://google.com) <br>
+   > _Belajar Coding_ <br>
+   > **kesempatan langka yang berguna** <br>
+   > **_[demi pekerjaan dan masa depan saya](https://google.com)_**
+   
 
    ##### _**Browser Screenshot:**_
    
@@ -408,7 +433,7 @@
    > [Inline Tag MDN]()
 ---
 
-## 7. Link
+## 7. Link or Anchor
 1. **External Link**
 
    ##### _**Exercise:**_ 
@@ -418,6 +443,8 @@
    This link goes to <a href="https://google.com">Google</a> 
    ```
    ##### _**Output:**_
+   > This link goes to [Facebook](https://facebook.com) <br>
+   > This Link goes to [Google](https://google.com)
 
    ##### _**Browser Screenshot:**_
 
@@ -425,15 +452,17 @@
    ##### _**Exercise:**_ 
    ```html
    <!-- Ini adalah contoh Internal Links -->
-   This is link goes to <a href="profil-saya.html">Profil</a> page
-   This is link goes to <a href="kontak-saya.html">Kontak</a> page 
+   Link ini menuju ke halaman <a href="profil-saya.html">Profil</a> 
+   Link ini menuju ke halaman <a href="kontak-saya.html">Kontak</a> 
    ```
    ##### _**Output:**_
+   > Link ini menuju ke halaman [Profil](https://github.com/c4ll/curriculum/wiki/profil-saya.html) <br>
+   > Link ini menuju ke halaman [Kontak](https://github.com/c4ll/curriculum/wiki/kontak-saya.html)
 
    ##### _**Browser Screenshot:**_
 
    ##### _**Further Reading:**_
-   > [Link MDN]()
+   > [Link or Anchor MDN]()
 
 ## 8. Graphic and Video
 1. **Image Type**
@@ -480,6 +509,7 @@
    <iframe width="560" height="315" src="https://www.youtube.com/embed/EjKuY7ql4Ug" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe> 
    ```
    ##### _**Output:**_
+   [![Coding without seeing the screen](http://img.youtube.com/vi/EjKuY7ql4Ug/0.jpg)](http://www.youtube.com/watch?v=EjKuY7ql4Ug)
 
    ##### _**Browser Screenshot:**_
 
