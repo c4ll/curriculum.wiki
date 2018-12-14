@@ -112,6 +112,7 @@
    > ## Materi Belajar Coding
 
    ##### _**Browser Screenshot:**_
+   ![Syntax and Structure](https://github.com/c4ll/curriculum/blob/master/s001.png)
 
    ##### _**Further Reading:**_
    > [Basic HTML-MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Anatomy_of_an_HTML_document)
