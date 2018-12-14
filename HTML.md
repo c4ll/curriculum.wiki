@@ -274,12 +274,10 @@
    > [Heading MDN]() 
 
 2. **Paragraph**
-   > Paragraph **` <p> `** dalam HTML digunakan...
+   > Penulisan paragraf dalam struktur HTML menggunakan tag **` <p> `**.
 
    ##### _**Exercise:**_
    ```html
-   <h2>Tentang Saya</h2>
-
    <!-- Ini adalah contoh Paragraph -->
    <p>Saya adalah siswa Belajar Coding. Bagi saya, belajar coding merupakan kesempatan langka yang berguna.
    Ini saya lakukan demi pekerjaan dan masa depan saya. </p>
