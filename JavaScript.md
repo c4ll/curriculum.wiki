@@ -56,7 +56,7 @@
 
 ---
 
-## Code Style Guide
+## CODE STYLE GUIDE
 ### Indentation
   * 4 spaces
 ### Further reading
@@ -82,6 +82,8 @@
 ### Exercise
 ### Further reading
 
+---
+
 ## OPERATORS: MATH
 ### Add
 ### Subtract
@@ -90,6 +92,8 @@
 ### Modulus
 ### Exercise
 ### Further reading
+
+---
 
 ## OPERATORS: COMPARISON
 ### Equal To
@@ -100,6 +104,8 @@
 ### Greater Than or Equal To
 ### Exercise
 ### Further reading
+
+---
 
 ## OPERATORS: LOGIC
 ### AND &&
@@ -114,19 +120,27 @@
 ## DATA TYPES: BOOLEAN
 ### Boolean
 
+---
+
 ## DATA TYPES: NULL
 ### Exercise
 ### Further reading
 
+---
+
 ## DATA TYPES: UNDEFINED
 ### Exercise
 ### Further reading
+
+---
 
 ## DATA TYPES: NUMBER
 ### Increment
 ### Decrement
 ### Exercise
 ### Further reading
+
+---
 
 ## DATA TYPE: STRING
 ### Single and Double Quote
@@ -136,13 +150,19 @@
 ### Exercise
 ### Further reading
 
+---
+
 ## DATA TYPE: ARRAY
 ### Exercise
 ### Further reading
 
+---
+
 ## DATA TYPE: OBJECT
 ### Exercise
 ### Further reading
+
+---
 
 ## DATA TYPE: CONVERSION
 ### Exercise
@@ -156,10 +176,14 @@
 ### Exercise
 ### Further reading
 
+---
+
 ## CONDITIONAL: IF ELSE IF
 ### If Else If Statement
 ### Exercise
 ### Further reading
+
+---
 
 ## CONDITIONAL: SWITCH
 ### Switch Statement
@@ -173,25 +197,37 @@
 ### Exercise
 ### Further reading
 
+---
+
 ## LOOP: WHILE
 ### Exercise
 ### Further reading
+
+---
 
 ## LOOP: DO WHILE
 ### Exercise
 ### Further reading
 
+---
+
 ## LOOP: CONTINUE
 ### Exercise
 ### Further reading
+
+---
 
 ## LOOP: BREAK
 ### Exercise
 ### Further reading
 
+---
+
 ## LOOP: FOREACH
 ### Exercise
 ### Further reading
+
+---
 
 ## LOOP: MAP
 ### Exercise
