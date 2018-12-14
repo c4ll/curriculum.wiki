@@ -279,8 +279,8 @@
    ##### _**Exercise:**_
    ```html
    <!-- Ini adalah contoh Paragraph -->
-   <p>Saya adalah siswa Belajar Coding. Bagi saya, belajar coding merupakan kesempatan langka yang berguna.
-   Ini saya lakukan demi pekerjaan dan masa depan saya. </p>
+   <p>Saya adalah siswa Belajar Coding. Bagi saya, belajar coding merupakan kesempatan 
+      langka yang berguna. Ini saya lakukan demi pekerjaan dan masa depan saya. </p>
    ```
    ##### _**Output:**_
    > Saya adalah siswa Belajar Coding. Bagi saya, belajar coding merupakan kesempatan langka yang berguna. Ini saya lakukan demi pekerjaan dan masa depan saya. <br>
