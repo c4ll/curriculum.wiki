@@ -161,7 +161,8 @@
 
    ```html
    <!-- Ini adalah contoh dari Nested Tag. -->
-   <p>Saya adalah siswa Belajar Coding
+   <p>
+      <h2>Saya adalah siswa Belajar Coding</h2>
       <img src="fotoSaya.jpg">
    </p> 
    ```
