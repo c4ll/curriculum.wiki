@@ -168,7 +168,7 @@
    </p> 
    ```
    ##### _**Browser Screenshot:**_
-   [screenshot nested tag]
+   ![Nested Tag](https://github.com/c4ll/curriculum/blob/master/s002.png)
 
    ##### _**Further Reading:**_
    > [Nested Tag MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Nesting_elements) 
@@ -260,8 +260,6 @@
    >
    > ###### H6 Heading 6
 
-   [screenshot heading]
-
    ##### _**Exercise:**_
    ```html
    <h1>Ini adalah Website Saya</h1>
@@ -271,6 +269,9 @@
    ##### _**Output:**_
    > # Ini adalah Website Saya <br>
    > ## Tentang Saya
+
+   ##### _**Browser Screenshot:**_
+   ![Heading](https://github.com/c4ll/curriculum/blob/master/s003.png)
 
    ##### _**Further Reading:**_
    > [Heading MDN]() 
