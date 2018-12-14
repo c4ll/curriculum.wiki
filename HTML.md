@@ -506,10 +506,10 @@
    ##### _**Exercise:**_
    ```html
    <!-- Ini adalah contoh Embedded Video dari YouTube -->
-   <iframe width="560" height="315" src="https://www.youtube.com/embed/EjKuY7ql4Ug" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe> 
+   <iframe width="440" height="330" src="https://www.youtube.com/embed/EjKuY7ql4Ug" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe> 
    ```
    ##### _**Output:**_
-   <a href="http://www.youtube.com/watch?feature=player_embedded&v=EjKuY7ql4Ug" target="_blank"><img src="http://img.youtube.com/vi/EjKuY7ql4Ug/0.jpg" alt="Coding without seeing the screen" width="560" height="315" border="10" /></a>
+   <a href="http://www.youtube.com/watch?feature=player_embedded&v=EjKuY7ql4Ug" target="_blank" title="Coding without seeing the screen"><img src="http://img.youtube.com/vi/EjKuY7ql4Ug/0.jpg" alt="Coding without seeing the screen" width="440" height="330" border="10" /></a>
 
    ##### _**Browser Screenshot:**_
 
