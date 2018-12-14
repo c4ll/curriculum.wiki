@@ -30,7 +30,7 @@
 
 ---
 
-### TOOLS
+## TOOLS
 ### **Browser**
   * [Google Chrome](https://www.google.com/chrome/)
   * [Mozilla Firefox](https://www.google.com/chrome/)
@@ -68,15 +68,19 @@
 
 ---
 
-### VARIABLE
+## DEBUGGING
+### Developer Console
+### Comments
+
+---
+
+## VARIABLE
 ### Anatomy
 ### Declare
 ### Assign
 ### Scope
 ### Exercise
 ### Further reading
-
----
 
 ## OPERATORS: MATH
 ### Add
@@ -87,8 +91,6 @@
 ### Exercise
 ### Further reading
 
----
-
 ## OPERATORS: COMPARISON
 ### Equal To
 ### Not Equal To
@@ -98,8 +100,6 @@
 ### Greater Than or Equal To
 ### Exercise
 ### Further reading
-
----
 
 ## OPERATORS: LOGIC
 ### AND &&
@@ -114,27 +114,19 @@
 ## DATA TYPES: BOOLEAN
 ### Boolean
 
----
-
-## DATA TYPES: Null
+## DATA TYPES: NULL
 ### Exercise
 ### Further reading
 
----
-
-## DATA TYPES: Undefined
+## DATA TYPES: UNDEFINED
 ### Exercise
 ### Further reading
 
----
-
-## DATA TYPES: Number
+## DATA TYPES: NUMBER
 ### Increment
 ### Decrement
 ### Exercise
 ### Further reading
-
----
 
 ## DATA TYPE: STRING
 ### Single and Double Quote
@@ -144,19 +136,13 @@
 ### Exercise
 ### Further reading
 
----
-
 ## DATA TYPE: ARRAY
 ### Exercise
 ### Further reading
 
----
-
 ## DATA TYPE: OBJECT
 ### Exercise
 ### Further reading
-
----
 
 ## DATA TYPE: CONVERSION
 ### Exercise
@@ -164,44 +150,56 @@
 
 ---
 
-## DEBUGGING
-### Developer Tools
-### Console Log
-### Exercise
-### Further reading
-
----
-
-## COMMENTS
-### Exercise
-### Further reading
-
----
-
-## Conditional
+## CONDITIONAL: IF
 ### If Statement
 ### If Else Statement
+### Exercise
+### Further reading
+
+## CONDITIONAL: IF ELSE IF
 ### If Else If Statement
+### Exercise
+### Further reading
+
+## CONDITIONAL: SWITCH
 ### Switch Statement
 ### Exercise
 ### Further reading
 
 ---
 
-## Loop
+## LOOP: FOR
 ### For
-### While
-### Do While
-### Continue
-### Break
-### Foreach
-### Map
+### Exercise
+### Further reading
+
+## LOOP: WHILE
+### Exercise
+### Further reading
+
+## LOOP: DO WHILE
+### Exercise
+### Further reading
+
+## LOOP: CONTINUE
+### Exercise
+### Further reading
+
+## LOOP: BREAK
+### Exercise
+### Further reading
+
+## LOOP: FOREACH
+### Exercise
+### Further reading
+
+## LOOP: MAP
 ### Exercise
 ### Further reading
 
 ---
 
-## Function
+## FUNCTION
 ### Declare
 ### Call
 ### Parameter and Argument
@@ -229,14 +227,14 @@
 
 ---
 
-## Project
+## PROJECT
 ### HTML
 ### CSS
 ### JavaScript
 
 ---
 
-## Certifications
+## CERTIFICATION
 ### Udacity
 ### Edx
 ### Coursera
