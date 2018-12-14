@@ -421,12 +421,16 @@
       <img src="fotoSaya.jpg">
    </a> 
    ```
+   ##### _**Further Reading:**_
+   > [Image Link MDN]()
 4. **Video Embedded**
    ##### _**Exercise:**_
    ```html
    <!-- Ini adalah contoh Embedded Video dari YouTube -->
    <iframe width="560" height="315" src="https://www.youtube.com/embed/EjKuY7ql4Ug" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe> 
    ```
+   ##### _**Further Reading:**_
+   > [Video MDN]()
 ---
 ## 9. Table
 1. **Simple Table**
