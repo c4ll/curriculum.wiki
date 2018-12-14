@@ -78,16 +78,16 @@
 ## 5. Syntax and Grammar
 1. **Structure and Hierarchy**
 
-   `Sebuah halaman website terdiri dari elemen-elemen HTML yang ditulis dalam struktur dan hierarki tertentu.`
+   ` Sebuah halaman website terdiri dari elemen-elemen HTML yang ditulis dalam struktur dan hierarki tertentu. `
 
    ##### _**Exercise:**_
    > Offline:
-   > * Buatlah sebuah folder dengan nama **`HTML Exercise`** dan file berjudul **`index.html`** di dalam folder tersebut. <br>
-   > * Buka file **`index.html`** dengan menggunakan Text Editor. <br>
+   > * Buatlah sebuah folder dengan nama **` HTML Exercise `** dan file berjudul **` index.html `** di dalam folder tersebut. <br>
+   > * Buka file **` index.html `** dengan menggunakan Text Editor. <br>
 
    > Online:
    > * Buka Text Editor online dan mulai berlatih. <br>
-   > * Simpan hasil latihan dengan file berjudul **`index.html`** di dalam folder baru bernama **`HTML Exercise`**. <br>
+   > * Simpan hasil latihan dengan file berjudul **` index.html `** di dalam folder baru bernama **` HTML Exercise `**. <br>
 
    ```html
    <!DOCTYPE html>
@@ -103,13 +103,15 @@
       </body>
    </html> 
    ```
-   > Bukalah file **`index.html`** melalui browser untuk melihat hasil latihan di atas.
+   > Bukalah file **` index.html `** melalui browser untuk melihat hasil latihan di atas.
 
    ##### _**Output:**_   
    > # Ini adalah Website Saya 
    > ## Tentang Saya 
    > Saya adalah siswa Belajar Coding
    > ## Materi Belajar Coding
+
+   ##### _**Browser Screenshot:**_
 
    ##### _**Further Reading:**_
    > [Basic HTML-MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Anatomy_of_an_HTML_document)
@@ -151,39 +153,56 @@
    ```
    ##### _**Further Reading:**_
    > [Unpaired Tag MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Empty_elements)
+
    ##### _**Exercise:**_
    > Nested Tag 
 
    > _Nesting_ dalam HTML berarti ...
+
    ```html
    <!-- Ini adalah contoh dari Nested Tag. -->
    <p>Saya adalah siswa Belajar Coding
       <img src="fotoSaya.jpg">
    </p> 
    ```
+   ##### _**Browser Screenshot:**_
+   [screenshot nested tag]
 
    ##### _**Further Reading:**_
    > [Nested Tag MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Nesting_elements) 
+
 3. **Tag's Attribute**
    > Tag's Attribute atau tag dengan atribut adalah ...
 
    ![Attribute of Tag](https://mdn.mozillademos.org/files/9345/grumpy-cat-attribute-small.png)
+
+   > Tag's Attribute terdiri atas **` Attribute's Name `** dan **` Attribute's Value `**.
+
    ##### _**Exercise:**_
    ```html
    <!-- Ini adalah contoh Tag with Attribute -->
    <p class="cerita">...</p>
    <img id="fotoSaya" src="fotoSaya.jpg" alt="Ini adalah foto saya"> 
    ```
-   **`class`** adalah atribut tag `<p>` <br>
-   **`alt`** adalah atribut tag `<img>` <br>
-   **`id`** adalah atribut tag `<img>`
+   **` class `** adalah atribut tag ` <p> ` <br>
+   **` alt `** adalah atribut tag ` <img> ` <br>
+   **` id `** adalah atribut tag ` <img> `
 
-   > Kegunaan **`class`** dan **`id`** akan dibahas lebih mendalam pada pembahasan [CSS](https://github.com/c4ll/curriculum/wiki/CSS) dan [JavaScript](https://github.com/c4ll/curriculum/wiki/JavaScript).
+   **` class `** adalah **` Attribute's Name `** <br>
+   **` cerita `** adalah **` Attribute's Value `** <br>
+   **` alt `** adalah **` Attribute's Name `** <br>
+   **` Ini adalah foto saya `** adalah **` Attribute's Value `**
+   
+   [image attribute's anatomy]
+
+   > Kegunaan **` class `** dan **` id `** akan dibahas lebih mendalam pada pembahasan [CSS](https://github.com/c4ll/curriculum/wiki/CSS) dan [JavaScript](https://github.com/c4ll/curriculum/wiki/JavaScript).
 
    ##### _**Further Reading:**_
    >  [Tag's Attribute MDN]()
+
 4. **Comment**
    > Comment adalah...
+
    ##### _**Exercise:**_
    ```html
    <!DOCTYPE html>
@@ -211,7 +230,10 @@
 
 ## 6. Typography
 1. **Heading**
-   > Heading dalam HTML digunakan 
+   > Ada 6 (enam) level heading dalam struktur HTML.
+
+   > H1 (Heading 1) adalah Heading Utama dan H2 (Heading 2) merupakan _sub-heading_.
+
    ##### _**Exercise:**_
    ```html
    <!-- Ini adalah tipe-tipe Heading -->
@@ -236,6 +258,8 @@
    >
    > ###### H6 Heading 6
 
+   [screenshot heading]
+
    ##### _**Exercise:**_
    ```html
    <h1>Ini adalah Website Saya</h1>
@@ -250,7 +274,8 @@
    > [Heading MDN]() 
 
 2. **Paragraph**
-   > Paragraph **`<p>`** dalam HTML digunakan...
+   > Paragraph **` <p> `** dalam HTML digunakan...
+
    ##### _**Exercise:**_
    ```html
    <h2>Tentang Saya</h2>
@@ -267,9 +292,12 @@
 
    ##### _**Further Reading:**_
    > [Paragraph MDN]()
+
 3. **List**
    > List dalam bahasa HTML ...
+
    > Ordered List
+
    ##### _**Exercise:**_      
    ```html
    <h2>Materi Belajar Coding</h2>
@@ -283,8 +311,11 @@
    </ol> 
    ```
    ##### _**Output:**_
+
+   ##### _**Browser Screenshot:**_
    
    > Unordered List
+
    ##### _**Exercise:**_      
    ```html
    <!-- Ini adalah contoh Un-Ordered List -->
@@ -297,6 +328,8 @@
    </ul> 
    ```
    ##### _**Output:**_
+
+   ##### _**Browser Screenshot:**_
    
    > Nested List   
    ##### _**Exercise:**_
@@ -326,6 +359,8 @@
    ```
    ##### _**Output:**_
 
+   ##### _**Browser Screenshot:**_
+
    ##### _**Further Reading:**_
    > [List MDN]()
 
@@ -342,10 +377,15 @@
    ```
 
    ##### _**Output:**_
+
+   ##### _**Browser Screenshot:**_
+
    ##### _**Further Reading:**_
    > [Blockquote MDN]()
+
 5. **Inline Tag**
    > Inline Tag digunakan...
+
    ##### _**Exercise:**_ 
    ```html
    <!-- Ini adalah Link -->
@@ -366,12 +406,16 @@
    ```
    
    ##### _**Output:**_
+
+   ##### _**Browser Screenshot:**_
    
    ##### _**Further Reading:**_
    > [Inline Tag MDN]()
 ---
+
 ## 7. Link
 1. **External Link**
+
    ##### _**Exercise:**_ 
    ```html
    <!-- Ini adalah contoh External Link -->
@@ -379,6 +423,8 @@
    This link goes to <a href="https://google.com">Google</a> 
    ```
    ##### _**Output:**_
+
+   ##### _**Browser Screenshot:**_
 
 2. **Internal Link**
    ##### _**Exercise:**_ 
@@ -389,8 +435,11 @@
    ```
    ##### _**Output:**_
 
+   ##### _**Browser Screenshot:**_
+
    ##### _**Further Reading:**_
    > [Link MDN]()
+
 ## 8. Graphic and Video
 1. **Image Type**
    > JPG .jpg or .jpeg <br>
@@ -411,8 +460,12 @@
    <img src="fotoSaya.gif"> 
    ```
    ##### _**Output:**_
+
+   ##### _**Browser Screenshot:**_
+
    ##### _**Further Reading:**_
    > [Image Tag MDN]()
+
 3. **Image Link**
    ##### _**Exercise:**_
    ```html
@@ -421,17 +474,24 @@
       <img src="fotoSaya.jpg">
    </a> 
    ```
+   
    ##### _**Further Reading:**_
    > [Image Link MDN]()
+
 4. **Video Embedded**
    ##### _**Exercise:**_
    ```html
    <!-- Ini adalah contoh Embedded Video dari YouTube -->
    <iframe width="560" height="315" src="https://www.youtube.com/embed/EjKuY7ql4Ug" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe> 
    ```
+   ##### _**Output:**_
+
+   ##### _**Browser Screenshot:**_
+
    ##### _**Further Reading:**_
    > [Video MDN]()
 ---
+
 ## 9. Table
 1. **Simple Table**
    ##### _**Exercise:**_
@@ -443,7 +503,7 @@
       </tr>
    </table>
    ```
-
+    
    ```html
    <!-- Dua rows dua columns -->
    <table>
@@ -457,6 +517,11 @@
        </tr>
    </table>
    ```
+
+   ##### _**Output:**_
+   
+   ##### _**Browser Screenshot:**_
+
 2. **Complex Table**
    ##### _**Exercise:**_
    ```html
@@ -494,7 +559,14 @@
        <tfoot> 
    </table>
    ```
+   ##### _**Output:**_
+   
+   ##### _**Browser Screenshot:**_
+
+   ##### _**Further Reading:**_
+   > [Table MDN]()
 ---
+
 ## 10. Form
 1. **Form**
    ##### _**Exercise:**_
@@ -505,11 +577,26 @@
    <!-- End the form here -->
    </form>
    ```
+   ##### _**Output:**_
+   
+   ##### _**Browser Screenshot:**_
+
+   ##### _**Further Reading:**_
+   > [Form MDN]()
+
 2. **Label**
    ##### _**Exercise:**_
    ```html
    <label for="fullname">Full Name</label>
    ```
+   
+   ##### _**Output:**_
+   
+   ##### _**Browser Screenshot:**_
+
+   ##### _**Further Reading:**_
+   > [Label MDN]()
+
 3. **Input**
    ##### _**Exercise:**_
    ```html
@@ -519,6 +606,14 @@
    <!-- This is an example of complex input -->
    <input type="text" name="fullname" id="fullname" placeholder="Name" value="">
    ```
+
+   ##### _**Output:**_
+   
+   ##### _**Browser Screenshot:**_
+
+   ##### _**Further Reading:**_
+   > [Input MDN]()
+
 4. **Radio**
    ##### _**Exercise:**_
    ```html
@@ -526,6 +621,14 @@
    <input type="radio" name="" value="">
    <input type="radio" name="" value="">
    ```
+
+   ##### _**Output:**_
+   
+   ##### _**Browser Screenshot:**_
+
+   ##### _**Further Reading:**_
+   > [Radio MDN]()
+
 5. **Checkbox**
    ##### _**Exercise:**_
    ```html
@@ -533,6 +636,14 @@
    <input type="checkbox" name="" value="">
    <input type="checkbox" name="" value="">
    ```
+
+   ##### _**Output:**_
+   
+   ##### _**Browser Screenshot:**_
+
+   ##### _**Further Reading:**_
+   > [Checkbox MDN]()
+
 6. **Textarea**
    ##### _**Exercise:**_
    ```html
@@ -542,6 +653,14 @@
    <!-- This is an example of complex textarea-->
    <textarea name="fullname" id="fullname" placeholder="Name" value=""></textarea>
    ```
+
+   ##### _**Output:**_
+   
+   ##### _**Browser Screenshot:**_
+
+   ##### _**Further Reading:**_
+   > [Textarea MDN]()
+
 7. **Select and Option**
    ##### _**Exercise:**_
    ```html
@@ -552,12 +671,28 @@
         <option value="others">Others</option>
    </select>
    ```
+
+   ##### _**Output:**_
+   
+   ##### _**Browser Screenshot:**_
+
+   ##### _**Further Reading:**_
+   > [Select and Option MDN]()
+
 8. **Button**
    ##### _**Exercise:**_
    ```html
    <button type="submit">Submit</button>
    <button type="reset">Reset</button>
    ```
+
+   ##### _**Output:**_
+   
+   ##### _**Browser Screenshot:**_
+
+   ##### _**Further Reading:**_
+   > [Button MDN]()
+
 9. **Form Full**
    ##### _**Exercise:**_
    ```html
@@ -569,7 +704,15 @@
       <input type="text" name="last-name" id="last-name" placeholder="Last name">
    </form>
    ```
+
+   ##### _**Output:**_
+   
+   ##### _**Browser Screenshot:**_
+
+   ##### _**Further Reading:**_
+   > [Form Full MDN]()
 ---
+
 ## 11. Topography
    > learn about html layout
 1. **Div**
