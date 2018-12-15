@@ -118,7 +118,7 @@
    > [Basic HTML-MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Anatomy_of_an_HTML_document)
    
 2. **Tag**
-   > Semua elemen HTML dibungkus dan ditulis dengan mencantumkan Tag.    
+   > Semua elemen dokumen HTML dibungkus dan ditulis dengan mencantumkan Tag.    
  
    ##### _**Anatomy of Tag:**_
    ![Anatomy of Tag](https://github.com/c4ll/curriculum/blob/master/tagAnatomy.png)
@@ -132,7 +132,7 @@
    <p>Saya adalah siswa Belajar Coding</p>  
    ```
 
-   > Tag yang membungkus elemen HTML, dimulai dengan _**Opening Tag**_ `<>` dan diakhiri dengan _**Closing Tag**_ `</>`.
+   > Penulisan Paired Tag dimulai dengan _**Opening Tag**_ `<>` dan diakhiri dengan _**Closing Tag**_ `</>`.
    
    ![Tag Breakdown](https://github.com/c4ll/curriculum/blob/master/writeTag.png)
 
@@ -140,7 +140,7 @@
    > [Paired Tag HTML-MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Anatomy_of_an_HTML_element)
 
    ##### _**Exercise:**_
-   > Unpaired Tag   
+   > Unpaired Tag 
    ```html
    <!-- Ini adalah contoh-contoh dari Unpaired Tag -->
    <img>
@@ -152,14 +152,14 @@
    <br />
    <hr /> 
    ```
+
+   > Unpaired Tag tidak membutuhkan Tag Pembuka dan Penutup.
+
    ##### _**Further Reading:**_
    > [Unpaired Tag MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Empty_elements)
 
    ##### _**Exercise:**_
    > Nested Tag 
-
-   > _Nesting_ dalam HTML berarti ...
-
    ```html
    <!-- Ini adalah contoh dari Nested Tag. -->
    <p>
@@ -170,11 +170,13 @@
    ##### _**Browser Screenshot:**_
    ![Nested Tag](https://github.com/c4ll/curriculum/blob/master/s002.png)
 
+   > Definisi _**Nesting**_ dalam HTML berarti Tag bisa diletakkan berada di dalam Tag yang lain.
+
    ##### _**Further Reading:**_
    > [Nested Tag MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Nesting_elements) 
 
 3. **Tag's Attribute**
-   > Tag's Attribute atau tag dengan atribut adalah ...
+   > Dalam dokumen HTML, atribut dalam tag adalah informasi tambahan yang spesifik tentang tag tersebut. 
 
    ![Attribute of Tag](https://github.com/c4ll/curriculum/blob/master/attribute-2.png)
 
@@ -303,9 +305,10 @@
 3. **List**
    > List digunakan ...
 
-   > Ordered List
 
-   ##### _**Exercise:**_      
+   ##### _**Exercise:**_ 
+   > Ordered List
+        
    ```html
    <h2>Materi Belajar Coding</h2>
 
@@ -324,10 +327,10 @@
    > 4. Internet of Things (IoT)
 
    ##### _**Browser Screenshot:**_
-   
-   > Unordered List
 
-   ##### _**Exercise:**_      
+   ##### _**Exercise:**_ 
+   > Unordered List
+     
    ```html
    <!-- Ini adalah contoh Un-Ordered List -->
    <ul>
@@ -346,11 +349,11 @@
    > * Go
 
    ##### _**Browser Screenshot:**_
-   
-   > Nested List   
-   ##### _**Exercise:**_
-   ```html
 
+   ##### _**Exercise:**_
+   > Nested List   
+
+   ```html
    <!-- Ini adalah contoh Nested List -->
    <ol>
      <li>
