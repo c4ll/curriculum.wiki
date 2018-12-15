@@ -204,11 +204,11 @@
 
 4. **Comment**
    > Dalam membaca atau menulis elemen-elemen HTML, _**Comment**_ sangat bermanfaat digunakan sebagai: <br>
-   > * Informasi atau penjelasan kode yang tertulis <br>
-   > * Perintah untuk mengubah kode <br>
-   > * Kode yang ditulis, tapi belum saat tersebut digunakan
+   > * Informasi atau penjelasan kode yang tertulis. <br>
+   > * Perintah untuk mengubah kode. <br>
+   > * Penyimpanan kode yang ditulis, tapi belum saat tersebut digunakan atau dijalankan.
 
-   > _**Comment**_ tidak tertera di dalam browser
+   > Isi _**Comment**_ tidak tertera atau muncul dalam tampilan browser.
 
    ##### _**Exercise:**_
    ```html
