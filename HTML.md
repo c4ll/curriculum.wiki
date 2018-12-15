@@ -118,7 +118,7 @@
    > [Basic HTML-MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Anatomy_of_an_HTML_document)
    
 2. **Tag**
-   > Semua elemen dalam HTML dibungkus dan ditulis dengan menggunakan Tag.    
+   > Semua elemen HTML dibungkus dan ditulis dengan mencantumkan Tag.    
  
    ##### _**Anatomy of Tag:**_
    ![Anatomy of Tag](https://github.com/c4ll/curriculum/blob/master/tagAnatomy.png)
@@ -197,13 +197,18 @@
    
    ![Attribute Name and Value](https://github.com/c4ll/curriculum/blob/master/attribute-1.png)
 
-   > Kegunaan **` class `** dan **` id `** akan dibahas lebih mendalam pada pembahasan [CSS](https://github.com/c4ll/curriculum/wiki/CSS) dan [JavaScript](https://github.com/c4ll/curriculum/wiki/JavaScript).
+   > Kegunaan **` class `** dan **` id `**  dibahas lebih mendalam pada pembahasan [CSS](https://github.com/c4ll/curriculum/wiki/CSS) dan [JavaScript](https://github.com/c4ll/curriculum/wiki/JavaScript).
 
    ##### _**Further Reading:**_
    >  [Tag's Attribute MDN]()
 
 4. **Comment**
-   > Comment adalah...
+   > Dalam membaca atau menulis elemen-elemen HTML, _**Comment**_ sangat bermanfaat digunakan sebagai: <br>
+   > * Informasi atau penjelasan kode yang tertulis <br>
+   > * Perintah untuk mengubah kode <br>
+   > * Kode yang ditulis, tapi belum saat tersebut digunakan
+
+   > _**Comment**_ tidak tertera di dalam browser
 
    ##### _**Exercise:**_
    ```html
@@ -213,13 +218,15 @@
           <title>Website Pribadi</title>
       </head>
       <body>
-          <!-- Ini adalah One Line Comment -->
+          <!-- Ini adalah One Line Comment. -->
+          <!-- Ubahlah Saya dengan nama Anda. -->
           <h1>Ini adalah Website Saya</h1>
              <h2>Tentang Saya</h2>
 
              <!-- 
-             Ini adalah Multiple Line Comment 
-             Ini adalah Multiple Line Comment 
+             Ini adalah Multiple Line Comment. 
+             Ubahlah isi paragraf di bawah ini dengan kalimat
+             yang menceritakan siapa Anda. 
              -->
              <p>Saya adalah siswa Belajar Coding</p>              
              <h2>Materi Belajar Coding</h2>          
@@ -276,17 +283,19 @@
    ##### _**Further Reading:**_
    > [Heading MDN]() 
 
-2. **Paragraph**
-   > Penulisan paragraf dalam bahasa HTML menggunakan tag **` <p> `**.
+2. **Paragraph** 
+   > Tag **` <p> `** dalam dokumen digunakan sebagai pembungkus elemen yang berisi sekumpulan teks atau kalimat.
 
    ##### _**Exercise:**_
    ```html
    <!-- Ini adalah contoh Paragraph -->
    <p>Saya adalah siswa Belajar Coding. Bagi saya, belajar coding merupakan kesempatan 
-      langka yang berguna. Ini saya lakukan demi pekerjaan dan masa depan saya. </p>
+      langka yang berguna. Saya melakukannya demi pekerjaan dan masa depan. </p>
    ```
    ##### _**Output:**_
-   > Saya adalah siswa Belajar Coding. Bagi saya, belajar coding merupakan kesempatan langka yang berguna. Ini saya lakukan demi pekerjaan dan masa depan saya. <br>
+   > Saya adalah siswa Belajar Coding. Bagi saya, belajar coding merupakan kesempatan langka yang berguna. Saya melakukannya demi pekerjaan dan masa depan saya. <br>
+
+   ##### _**Browser Screenshot:**_
 
    ##### _**Further Reading:**_
    > [Paragraph MDN]()
@@ -407,7 +416,7 @@
    ##### _**Exercise:**_ 
    ```html
    <!-- Ini adalah Link -->
-   <a href="https://google.com">This is a link</a>
+   <a href="https://google.com">Ini adalah Link</a>
 
    <!-- Ini adalah Italic Text -->
    <em>Belajar Coding</em>
@@ -424,7 +433,7 @@
    ```
    
    ##### _**Output:**_
-   > [This is a link](https://google.com) <br>
+   > [Ini adalah Link](https://google.com) <br>
    > _Belajar Coding_ <br>
    > **kesempatan langka yang berguna** <br>
    > **_[demi pekerjaan dan masa depan saya](https://google.com)_**
