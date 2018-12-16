@@ -469,7 +469,7 @@
    This link goes to <a href="https://google.com">Google</a> 
    ```
    ##### _**Output:**_
-   > This link goes to [Facebook](https://facebook.com) <br>
+   > This link goes to [Facebook](https://facebook.com)
    > This Link goes to [Google](https://google.com)
 
 2. **Internal Link**
@@ -480,7 +480,7 @@
    Link ini menuju ke halaman <a href="kontak-saya.html">Kontak</a> 
    ```
    ##### _**Output:**_
-   > Link ini menuju ke halaman [Profil](https://github.com/c4ll/curriculum/wiki) <br>
+   > Link ini menuju ke halaman [Profil](https://github.com/c4ll/curriculum/wiki) 
    > Link ini menuju ke halaman [Kontak](https://github.com/c4ll/curriculum/wiki)
 
    ##### _**Browser Screenshot:**_   
