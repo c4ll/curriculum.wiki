@@ -170,13 +170,13 @@
    ##### _**Browser Screenshot:**_
    ![Nested Tag](https://github.com/c4ll/curriculum/blob/master/s002.png)
 
-   > Definisi _**Nesting**_ dalam HTML berarti Tag bisa diletakkan berada di dalam Tag yang lain.
+   > Definisi _**Nesting**_ dalam HTML berarti Tag bisa diletakkan berada di _**dalam**_ Tag yang lain.
 
    ##### _**Further Reading:**_
    > [Nested Tag MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Nesting_elements) 
 
 3. **Tag's Attribute**
-   > Dalam dokumen HTML, atribut dalam tag adalah informasi tambahan yang spesifik tentang tag tersebut. 
+   > Dalam dokumen HTML, atribut dalam tag adalah **_informasi tambahan yang spesifik_** tentang tag tersebut. 
 
    ![Attribute of Tag](https://github.com/c4ll/curriculum/blob/master/attribute-2.png)
 
@@ -210,7 +210,7 @@
    > * Perintah untuk mengubah kode. <br>
    > * Penyimpanan kode yang ditulis, tapi belum saat tersebut digunakan atau dijalankan.
 
-   > Isi _**Comment**_ tidak tertera atau muncul dalam tampilan browser.
+   > Isi _**Comment**_ tidak tertera atau muncul dalam tampilan browser serta tidak berpengaruh pada struktur HTML.
 
    ##### _**Exercise:**_
    ```html
@@ -303,8 +303,7 @@
    > [Paragraph MDN]()
 
 3. **List**
-   > List digunakan ...
-
+   > List digunakan untuk menampilkan suatu konten dalam bentuk daftar isi.
 
    ##### _**Exercise:**_ 
    > Ordered List
@@ -328,6 +327,13 @@
 
    ##### _**Browser Screenshot:**_
 
+   [screenshot Ordered List]
+
+   > Dalam Ordered List, atribut **` Type `** digunakan untuk menentukan daftar secara urut dengan menggunakan nomor atau huruf. 
+
+   ##### _**Example:**_
+   
+
    ##### _**Exercise:**_ 
    > Unordered List
      
@@ -349,6 +355,8 @@
    > * Go
 
    ##### _**Browser Screenshot:**_
+
+   > Dalam Unordered List, atribut **` Type `** digunakan untuk menentukan daftar secara acak dengan menggunakan berbagai jenis _**bullet**_ (bulat atau kotak dan sebagainya).
 
    ##### _**Exercise:**_
    > Nested List   
@@ -390,6 +398,8 @@
 
    ##### _**Browser Screenshot:**_
 
+   > Definisi _**Nesting**_ dalam HTML berarti List bisa diletakkan berada di _**dalam**_ List yang lain.
+
    ##### _**Further Reading:**_
    > [List MDN]()
 
@@ -414,7 +424,7 @@
    > [Blockquote MDN]()
 
 5. **Inline Tag**
-   > Inline Tag digunakan...
+   > Inline Tag merupakan Tag yang digunakan di dalam b
 
    ##### _**Exercise:**_ 
    ```html
@@ -743,7 +753,6 @@
       <input type="text" name="last-name" id="last-name" placeholder="Last name">
    </form>
    ```
-
    ##### _**Output:**_
    
    ##### _**Browser Screenshot:**_
@@ -766,7 +775,9 @@
    > HTML5
 
 1. **Header**
+   ##### _**Exercise:**_
 2. **Nav**
+   ##### _**Exercise:**_
 3. **Main**
 4. **Article**
 5. **Section**
