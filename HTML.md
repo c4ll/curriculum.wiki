@@ -329,7 +329,7 @@
 
    ##### _**Browser Screenshot:**_
 
-   [screenshot Ordered List]
+   ![Ordered List](https://github.com/c4ll/curriculum/blob/master/s0011.png)
 
    > Dalam Ordered List, atribut **` Type `** digunakan untuk menentukan daftar secara _**berurutan**_ dengan menggunakan nomor atau huruf.   
 
@@ -354,6 +354,8 @@
    > * Go
 
    ##### _**Browser Screenshot:**_
+
+   ![UnOrdered List](https://github.com/c4ll/curriculum/blob/master/s0012.png)
 
    > Dalam Unordered List, atribut **` style `** dengan properti [CSS](https://github.com/c4ll/curriculum/wiki/CSS) **` list-style-type `** digunakan untuk menentukan daftar secara _**acak**_ dengan menggunakan berbagai _**bullet**_, _**kotak**_, _**lingkaran**_ dan sebagainya.
 
@@ -396,6 +398,8 @@
    >    * Go
 
    ##### _**Browser Screenshot:**_
+
+   ![Nested List](https://github.com/c4ll/curriculum/blob/master/s0013.png)
 
    > Definisi _**Nesting**_ dalam HTML berarti List bisa diletakkan berada di _**dalam**_ List yang lain.
 
