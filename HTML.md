@@ -201,6 +201,8 @@
 
    > Kegunaan **` class `** dan **` id `**  dibahas lebih mendalam pada pembahasan [CSS](https://github.com/c4ll/curriculum/wiki/CSS) dan [JavaScript](https://github.com/c4ll/curriculum/wiki/JavaScript).
 
+   > Selain sebagai informasi tambahan, atribut juga mampu memodifikasi atau mengubah tag, seperti atribut **` style `** yang berhubungan dengan [CSS](https://github.com/c4ll/curriculum/wiki/CSS), atribut **` width `** dan **` height `** untuk mengubah ukuran gambar (image). 
+
    ##### _**Further Reading:**_
    >  [Tag's Attribute MDN]()
 
@@ -329,10 +331,7 @@
 
    [screenshot Ordered List]
 
-   > Dalam Ordered List, atribut **` Type `** digunakan untuk menentukan daftar secara urut dengan menggunakan nomor atau huruf. 
-
-   ##### _**Example:**_
-   
+   > Dalam Ordered List, atribut **` Type `** digunakan untuk menentukan daftar secara _**berurutan**_ dengan menggunakan nomor atau huruf.   
 
    ##### _**Exercise:**_ 
    > Unordered List
@@ -356,7 +355,7 @@
 
    ##### _**Browser Screenshot:**_
 
-   > Dalam Unordered List, atribut **` Type `** digunakan untuk menentukan daftar secara acak dengan menggunakan berbagai jenis _**bullet**_ (bulat atau kotak dan sebagainya).
+   > Dalam Unordered List, atribut **` style `** dengan properti [CSS](https://github.com/c4ll/curriculum/wiki/CSS) **` list-style-type `** digunakan untuk menentukan daftar secara _**acak**_ dengan menggunakan berbagai _**bullet**_, _**kotak**_, _**lingkaran**_ dan sebagainya.
 
    ##### _**Exercise:**_
    > Nested List   
@@ -424,7 +423,7 @@
    > [Blockquote MDN]()
 
 5. **Inline Tag**
-   > Inline Tag merupakan Tag yang digunakan di dalam b
+   > Inline Tag merupakan Tag yang digunakan di dalam atau di antara baris teks.
 
    ##### _**Exercise:**_ 
    ```html
@@ -452,8 +451,10 @@
    > **_[demi pekerjaan dan masa depan saya](https://google.com)_**
    
 
-   ##### _**Browser Screenshot:**_
-   
+   ##### _**Browser Screenshot:**_   
+
+   > Selain berbagai contoh di atas, salah satu Inline Tag, yaitu **` <span> `** akan dijelaskan pada bagian [Topography](https://github.com/c4ll/curriculum/wiki/HTML#11-topography).
+
    ##### _**Further Reading:**_
    > [Inline Tag MDN]()
 ---
@@ -507,10 +508,6 @@
    <!-- Ini adalah .gif image -->
    <img src="fotoSaya.gif"> 
    ```
-   ##### _**Output:**_
-
-   ##### _**Browser Screenshot:**_
-
    ##### _**Further Reading:**_
    > [Image Tag MDN]()
 
@@ -521,8 +518,8 @@
    <a href="http://pexel.com">
       <img src="fotoSaya.jpg">
    </a> 
-   ```
-   
+   ```  
+
    ##### _**Further Reading:**_
    > [Image Link MDN]()
 
@@ -534,8 +531,6 @@
    ```
    ##### _**Output:**_
    <a href="http://www.youtube.com/watch?feature=player_embedded&v=EjKuY7ql4Ug" target="_blank" title="Coding without seeing the screen"><img src="http://img.youtube.com/vi/EjKuY7ql4Ug/0.jpg" alt="Coding without seeing the screen" width="440" height="330" border="10" /></a>
-
-   ##### _**Browser Screenshot:**_
 
    ##### _**Further Reading:**_
    > [Video MDN]()
