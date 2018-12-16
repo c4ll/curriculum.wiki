@@ -445,9 +445,9 @@
    ```
    
    ##### _**Output:**_
-   > [Ini adalah Link](https://google.com) <br>
-   > _Belajar Coding_ <br>
-   > **kesempatan langka yang berguna** <br>
+   > [Ini adalah Link](https://google.com) 
+   > _Belajar Coding_ 
+   > **kesempatan langka yang berguna** 
    > **_[demi pekerjaan dan masa depan saya](https://google.com)_**
    
 
