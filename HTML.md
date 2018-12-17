@@ -819,7 +819,9 @@
     </div>
     <div>
       <img src="slider.jpg" alt="gambar-slider">
-      <span>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod</span>
+      <span>
+         Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+      </span>
       <button>Button</button>
     </div>
     <div>
