@@ -35,7 +35,7 @@
    > www.youtube.com <br>
 
 3. **Map of Technology**
-   > HTML berserta dengan Cascading Style Sheets ([CSS](https://github.com/c4ll/curriculum/wiki/CSS)) and [JavaScript](https://github.com/c4ll/curriculum/wiki/JavaScript) membentuk satu kesatuan sebagai landasan teknologi World Wide Web. 
+   > HTML berserta dengan Cascading Style Sheets ([CSS](https://github.com/c4ll/curriculum/wiki/CSS)) dan [JavaScript](https://github.com/c4ll/curriculum/wiki/JavaScript) membentuk satu kesatuan sebagai landasan teknologi World Wide Web. 
 
 
    ![html-css-javascript](https://raw.githubusercontent.com/c4ll/c4ll.github.io/master/assets/images/html-css-javascript-layer.png)
@@ -836,7 +836,7 @@
    
    > _**` <div> `**_ adalah _**kontainer**_ untuk mengelompokkan berbagai elemen atau tag HTML yang telah ditentukan pada bagian tertentu seperti _**` header `**_, _**` menu `**_, _**` footer `**_ dan lain-lain sesuai tata letak yang dirancang.
 
-   > _**` id `**_ dan _**` class `**_ digunakan sebagai atribut _**` <div> `**_ untuk identitas dan memudahkan modifikasi dengan bantuan CSS dan Javascript.
+   > _**` id `**_ dan _**` class `**_ digunakan sebagai atribut _**` <div> `**_ untuk identitas dan memudahkan modifikasi dengan bantuan ([CSS](https://github.com/c4ll/curriculum/wiki/CSS)) dan [JavaScript](https://github.com/c4ll/curriculum/wiki/JavaScript).
 
    ##### _**Example:**_
    
@@ -859,9 +859,26 @@
    </body>
    ```
 
+   ##### _**Further Reading:**_
+   > [DIV-MDN Web Docs]()
+
 2. **Span**
-   ##### _**Exercise:**_ 
+
+   ##### _**Exercise:**_
+
+   ```html
+   <p>Saya <span style="color:green">belajar coding</span> bersama
+      <span style="color:purple">kawan-kawan</span> di komunitas.</p>
+   ```
+
+
 3. **Grid**
+
+   > Struktur Grid membantu perancang web dalam mengatur komposisi blok-blok elemen atau tag HTML pada tata letak web yang dirancang supaya proporsional, kreatif, profesional dan menarik.
+
+   ##### _**Example:**_
+
+
 ---
 ## 12. HTML5
    > TML dibangun oleh konsorsium Word Wide Web (W3C). Ada beberapa versi HTML. Sejak September 2018, standar terbaru HTML adalah HTML 5, terutama versi 5.2.
@@ -885,5 +902,13 @@
 ####  Personal Website
 ---
 ## 15. Certification
+1. **Free**
+  * SoloLearn
+  * FreeCodeCamp
+
+2. **Paid**
+---
 ## 16. Reference
+
+* [Glossary-Quackit](https://www.quackit.com/html/)
 
