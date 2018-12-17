@@ -652,7 +652,8 @@
 2. **Label**
    ##### _**Exercise:**_
    ```html
-   <label for="fullname">Full Name</label>   ```
+   <label for="fullname">Full Name</label>   
+   ```
    
    ##### _**Further Reading:**_
    > [Label-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Your_first_HTML_form#The_%3Clabel%3E_%3Cinput%3E_and_%3Ctextarea%3E_elements)
@@ -773,30 +774,97 @@
    > [Form Full-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Your_first_HTML_form#What_are_HTML_forms)
 ---
 
-## 11. Topography   
+## 11. Topography 
+   
+1. **Definition**
+
+   > Dalam suatu halaman web, pengaturan dan modifikasi elemen-elemen HTML lebih mudah dilakukan dengan mengelompokkannya dalam blok-blok tertentu. 
+
+   ##### _**Example:**_
    
    ![Topography of HTML](https://github.com/c4ll/curriculum/blob/master/s0018.png)
 
-1. **DIV**
-   
-   > Div merupakan singkatan dari Division
-
-   ##### _**Example:**_ 
+   ##### _**Exercise:**_
 
    ```html
    <body>
-       <div id="page">
-          <div id="header"></div>
-          <div id="nav"></div>
-       </div>
-       <div id="content">
-          <div class="article"></div>
-          <div class="article"></div>
-       </div>
-       <div id="sidebar"></div>
-       <div id="footer"></div>
+      <div id="page">
+         <div id="header"></div>
+         <div id="nav"></div>
+      </div>
+      <div id="content">
+         <div class="article"></div>
+         <div class="article"></div>
+      </div>
+      <div id="sidebar"></div>
+      <div id="footer"></div>
    </body>
    ```
+
+   ##### _**Example:**_
+   
+   ![Topography of HTML](https://github.com/c4ll/curriculum/blob/master/s0019.png)
+
+   ##### _**Exercise:**_
+
+   ```html
+   <body>
+    <div>
+      <img src="logo.png" alt="logo">
+      <div>
+        <a href="#">Menu</a>
+        <a href="#">Menu</a>
+        <a href="#">Menu</a>
+      </div>    
+    </div>
+    <div>
+      <img src="slider.jpg" alt="gambar-slider">
+      <span>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod</span>
+      <button>Button</button>
+    </div>
+    <div>
+      <button>Lorem ipsum dolor sit</button>
+      <button>Lorem ipsum dolor sit</button>
+      <button>Lorem ipsum dolor sit</button>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore
+      et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut 
+      aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate <br>
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore
+      et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut 
+      aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate <br>
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore
+      et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut 
+      aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate </p>
+    </div>
+    <div>
+      <img src="box1.jpg" alt="box-1">
+      <h4>Lorem ipsum dolor sit</h4>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt
+      ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation 
+      ullamco laborisreprehenderit in voluptate</p>
+    </div>
+    <div>
+      <img src="box2.jpg" alt="box-2">
+      <h4>Lorem ipsum dolor sit</h4>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt
+      ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation 
+      ullamco laborisreprehenderit in voluptate</p>
+    </div>
+   </body>
+   ```
+
+   > Berbagai elemen atau tag HTML yang telah dikelompokkan dalam blok-blok tertentu akan menjadi lebih mudah diatur posisinya dalam halaman web sesuai tata letak yang dirancang dan dimodifikasi dengan bantuan [CSS](https://github.com/c4ll/curriculum/wiki/CSS). 
+
+
+1. **DIV**
+
+
+   
+   > Div merupakan singkatan dari Division, yang berfungsi sebagai kontainer dari berbagai elemen atau tag HTML.
+
+   
+
+
 2. **Span**
    ##### _**Exercise:**_ 
 3. **Grid**
