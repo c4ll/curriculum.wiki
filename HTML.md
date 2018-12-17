@@ -810,15 +810,7 @@
       <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod 
       tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, 
       quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo 
-      consequat. Duis aute irure dolor in reprehenderit in voluptate <br>
-      Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod 
-      tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
-      quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo 
-      consequat. Duis aute irure dolor in reprehenderit in voluptate <br>
-      Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod 
-      tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
-      quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo 
-      consequat. Duis aute irure dolor in reprehenderit in voluptate </p>
+      consequat. Duis aute irure dolor in reprehenderit in voluptate <br></p>
     </div>
     <div>
       <img src="box1.jpg" alt="box-1">
@@ -842,9 +834,7 @@
 
 2. **DIV**
    
-   > _**` <div> `**_ adalah kontainer untuk mengelompokkan berbagai elemen atau tag HTML yang telah ditentukan sesuai tata letak yang dirancang.
-
-   > _**` <div> `**_ berguna sebagai pengenal antara **` Parent Tag `** dan **` Child Tag `**
+   > _**` <div> `**_ adalah _**kontainer**_ untuk mengelompokkan berbagai elemen atau tag HTML yang telah ditentukan pada bagian tertentu seperti _**` header `**_, _**` menu `**_, _**` footer `**_ dan lain-lain sesuai tata letak yang dirancang.
 
    > _**` id `**_ dan _**` class `**_ digunakan sebagai atribut _**` <div> `**_ untuk identitas dan memudahkan modifikasi dengan bantuan CSS dan Javascript.
 
@@ -868,8 +858,6 @@
       <div id="footer"></div>
    </body>
    ```
-
-   > Pada umumnya tata letak halaman web terbagi atas
 
 2. **Span**
    ##### _**Exercise:**_ 
