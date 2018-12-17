@@ -115,7 +115,7 @@
    ![Syntax and Structure](https://github.com/c4ll/curriculum/blob/master/s001.png)
 
    ##### _**Further Reading:**_
-   > [Basic HTML-MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Anatomy_of_an_HTML_document)
+   > [Basic HTML-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Anatomy_of_an_HTML_document)
    
 2. **Tag**
    > Semua elemen dokumen HTML dibungkus dan ditulis dengan mencantumkan Tag.    
@@ -137,7 +137,7 @@
    ![Tag Breakdown](https://github.com/c4ll/curriculum/blob/master/writeTag.png)
 
    ##### _**Further Reading:**_
-   > [Paired Tag HTML-MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Anatomy_of_an_HTML_element)
+   > [Paired Tag HTML-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Anatomy_of_an_HTML_element)
 
    ##### _**Exercise:**_
    > Unpaired Tag 
@@ -156,7 +156,7 @@
    > Unpaired Tag tidak membutuhkan Tag Pembuka dan Penutup.
 
    ##### _**Further Reading:**_
-   > [Unpaired Tag MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Empty_elements)
+   > [Unpaired Tag-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Empty_elements)
 
    ##### _**Exercise:**_
    > Nested Tag 
@@ -173,7 +173,7 @@
    > Definisi _**Nesting**_ dalam HTML berarti Tag bisa diletakkan berada di _**dalam**_ Tag yang lain.
 
    ##### _**Further Reading:**_
-   > [Nested Tag MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Nesting_elements) 
+   > [Nested Tag-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Nesting_elements) 
 
 3. **Tag's Attribute**
    > Dalam dokumen HTML, atribut dalam tag adalah **_informasi tambahan yang spesifik_** tentang tag tersebut. 
@@ -204,7 +204,7 @@
    > Selain sebagai informasi tambahan, atribut juga mampu memodifikasi atau mengubah tag, seperti atribut **` style `** yang berhubungan dengan [CSS](https://github.com/c4ll/curriculum/wiki/CSS), atribut **` width `** dan **` height `** untuk mengubah ukuran gambar (image). 
 
    ##### _**Further Reading:**_
-   >  [Tag's Attribute MDN]()
+   >  [Tag's Attribute-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Anatomy_of_an_HTML_element)
 
 4. **Comment**
    > Dalam membaca atau menulis elemen-elemen HTML, _**Comment**_ sangat bermanfaat digunakan sebagai: <br>
@@ -238,7 +238,7 @@
    </html> 
    ```
    ##### _**Further Reading:**_
-   > [Comment MDN]()
+   > [Comment-HTML.com](https://html.com/tags/comment-tag/)
 ---
 
 ## 6. Typography
@@ -285,7 +285,7 @@
    ![Heading](https://github.com/c4ll/curriculum/blob/master/s003.png)
 
    ##### _**Further Reading:**_
-   > [Heading MDN]() 
+   > [Heading-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Headings) 
 
 2. **Paragraph** 
    > Tag **` <p> `** dalam dokumen digunakan sebagai pembungkus elemen yang berisi sekumpulan teks atau kalimat.
@@ -299,10 +299,8 @@
    ##### _**Output:**_
    > Saya adalah siswa Belajar Coding. Bagi saya, belajar coding merupakan kesempatan langka yang berguna. Saya melakukannya demi pekerjaan dan masa depan saya. <br>
 
-   ##### _**Browser Screenshot:**_
-
    ##### _**Further Reading:**_
-   > [Paragraph MDN]()
+   > [Paragraph-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Paragraphs)
 
 3. **List**
    > List digunakan untuk menampilkan suatu konten dalam bentuk daftar isi.
@@ -404,7 +402,7 @@
    > Definisi _**Nesting**_ dalam HTML berarti List bisa diletakkan berada di _**dalam**_ List yang lain.
 
    ##### _**Further Reading:**_
-   > [List MDN]()
+   > [List-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Lists)
 
 4. **Blockquote**
    > Blockquote digunakan...
@@ -423,8 +421,10 @@
 
    ##### _**Browser Screenshot:**_
 
+   ![Blockquote](https://github.com/c4ll/curriculum/blob/master/s0016.png)
+
    ##### _**Further Reading:**_
-   > [Blockquote MDN]()
+   > [Blockquote-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Advanced_text_formatting#Blockquotes)
 
 5. **Inline Tag**
    > Inline Tag merupakan Tag yang digunakan di dalam atau di antara baris teks.
@@ -455,12 +455,14 @@
    > **_[demi pekerjaan dan masa depan saya](https://google.com)_**
    
 
-   ##### _**Browser Screenshot:**_   
+   ##### _**Browser Screenshot:**_
+
+   ![Inline Tag](https://github.com/c4ll/curriculum/blob/master/s0014.png)
 
    > Selain berbagai contoh di atas, salah satu Inline Tag, yaitu **` <span> `** akan dijelaskan pada bagian [Topography](https://github.com/c4ll/curriculum/wiki/HTML#11-topography).
 
    ##### _**Further Reading:**_
-   > [Inline Tag MDN]()
+   > [Inline Tag-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Inline_elements#Inline_vs._block-level_elements_a_demonstration)
 ---
 
 ## 7. Link or Anchor
@@ -487,10 +489,12 @@
    > Link ini menuju ke halaman [Profil](https://github.com/c4ll/curriculum/wiki) 
    > Link ini menuju ke halaman [Kontak](https://github.com/c4ll/curriculum/wiki)
 
-   ##### _**Browser Screenshot:**_   
+   ##### _**Browser Screenshot:**_
+
+   ![Link or Anchor](https://github.com/c4ll/curriculum/blob/master/s0015.png)   
 
    ##### _**Further Reading:**_
-   > [Link or Anchor MDN]()
+   > [Link or Anchor-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Creating_hyperlinks#What_is_a_hyperlink)
 
 ---
 ## 8. Graphic and Video
@@ -513,7 +517,7 @@
    <img src="fotoSaya.gif"> 
    ```
    ##### _**Further Reading:**_
-   > [Image Tag MDN]()
+   > [Image Tag-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Images_in_HTML#How_do_we_put_an_image_on_a_webpage)
 
 3. **Image Link**
    ##### _**Exercise:**_
@@ -525,7 +529,7 @@
    ```  
 
    ##### _**Further Reading:**_
-   > [Image Link MDN]()
+   > [Image Link-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Creating_hyperlinks#Block_level_links)
 
 4. **Video Embedded**
    ##### _**Exercise:**_
@@ -537,14 +541,14 @@
    <a href="http://www.youtube.com/watch?feature=player_embedded&v=EjKuY7ql4Ug" target="_blank" title="Coding without seeing the screen"><img src="http://img.youtube.com/vi/EjKuY7ql4Ug/0.jpg" alt="Coding without seeing the screen" width="440" height="330" border="10" /></a>
 
    ##### _**Further Reading:**_
-   > [Video MDN]()
+   > [Video-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Video_and_audio_content#Audio_and_video_on_the_web)
 ---
 
 ## 9. Table
 1. **Simple Table**
    ##### _**Exercise:**_
    ```html
-   <!-- Satu row satu column -->
+   <!-- Satu baris satu kolom -->
    <table>
       <tr>
          <td>1</td>
@@ -553,7 +557,7 @@
    ```
     
    ```html
-   <!-- Dua rows dua columns -->
+   <!-- Dua baris dua kolom -->
    <table>
        <tr> 
           <td>Harry Potter</td>
@@ -567,8 +571,12 @@
    ```
 
    ##### _**Output:**_
-   
-   ##### _**Browser Screenshot:**_
+
+   > 1 <br>
+
+
+   > Harry Potter   J. K. Rowling <br>
+   > Da Vinci Code  Dan Brown   
 
 2. **Complex Table**
    ##### _**Exercise:**_
@@ -578,24 +586,24 @@
            <tr>
               <th>No</th>
               <th>Title</th>
-              <th>Author</th>
+              <th>Review</th>
            </tr>
        <thead>
        <tbody>
            <tr> 
               <td>1</td>
-              <td>Harry Potter</td>
-              <td>J. K. Rowling</td>
+              <td>Programming is Cool</td>
+              <td>Good</td>
            </tr>
            <tr> 
               <td>2</td>
-              <td>Da Vinci Code</td>
-              <td>Dan Brown</td>
+              <td>HTML & CSS</td>
+              <td>Very Good</td>
            </tr>
            <tr> 
               <td>3</td>
               <td>Chicken Soup for the Soul</td>
-              <td>Some Authors</td>
+              <td>Not Bad</td>
            </tr>
        </tbody>
        <tfoot>
@@ -608,11 +616,23 @@
    </table>
    ```
    ##### _**Output:**_
+
+   > | No        | Title                     | Review    |
+   > | ----------|:-------------------------:| ---------:|
+   > | 1         | Programming is Cool       | Good      |
+   > | 2         | HTML & CSS                | Very Good |
+   > | 3         | Chicken Soup for the Soul | Not Bad   |
+   > |           | Total                     | 3 Books   |
    
    ##### _**Browser Screenshot:**_
 
+   ![Complex Table](https://github.com/c4ll/curriculum/blob/master/s0017.png)
+
+   > _**` <tr> `**_ adalah Table Row (baris tabel). <br>
+   > _**` <td> `**_ adalah Table Data.
+
    ##### _**Further Reading:**_
-   > [Table MDN]()
+   > [Table-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Tables/Basics#What_is_a_table)
 ---
 
 ## 10. Form
@@ -625,25 +645,17 @@
    <!-- End the form here -->
    </form>
    ```
-   ##### _**Output:**_
    
-   ##### _**Browser Screenshot:**_
-
    ##### _**Further Reading:**_
-   > [Form MDN]()
+   > [Form-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Your_first_HTML_form#What_are_HTML_forms)
 
 2. **Label**
    ##### _**Exercise:**_
    ```html
-   <label for="fullname">Full Name</label>
-   ```
+   <label for="fullname">Full Name</label>   ```
    
-   ##### _**Output:**_
-   
-   ##### _**Browser Screenshot:**_
-
    ##### _**Further Reading:**_
-   > [Label MDN]()
+   > [Label-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Your_first_HTML_form#The_%3Clabel%3E_%3Cinput%3E_and_%3Ctextarea%3E_elements)
 
 3. **Input**
    ##### _**Exercise:**_
@@ -654,13 +666,13 @@
    <!-- This is an example of complex input -->
    <input type="text" name="fullname" id="fullname" placeholder="Name" value="">
    ```
-
-   ##### _**Output:**_
    
    ##### _**Browser Screenshot:**_
 
+   ![Input](https://github.com/c4ll/curriculum/blob/master/s004.png)
+
    ##### _**Further Reading:**_
-   > [Input MDN]()
+   > [Input-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Your_first_HTML_form#The_%3Clabel%3E_%3Cinput%3E_and_%3Ctextarea%3E_elements)
 
 4. **Radio**
    ##### _**Exercise:**_
@@ -669,13 +681,13 @@
    <input type="radio" name="" value="">
    <input type="radio" name="" value="">
    ```
-
-   ##### _**Output:**_
    
    ##### _**Browser Screenshot:**_
 
+   ![Radio](https://github.com/c4ll/curriculum/blob/master/s005.png)
+
    ##### _**Further Reading:**_
-   > [Radio MDN]()
+   > [Radio-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Advanced_styling_for_HTML_forms#Checkboxes_and_radio_buttons)
 
 5. **Checkbox**
    ##### _**Exercise:**_
@@ -685,12 +697,12 @@
    <input type="checkbox" name="" value="">
    ```
 
-   ##### _**Output:**_
-   
    ##### _**Browser Screenshot:**_
 
+   ![Checkbox](https://github.com/c4ll/curriculum/blob/master/s006.png)
+
    ##### _**Further Reading:**_
-   > [Checkbox MDN]()
+   > [Checkbox-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Advanced_styling_for_HTML_forms#Checkboxes_and_radio_buttons)
 
 6. **Textarea**
    ##### _**Exercise:**_
@@ -701,13 +713,13 @@
    <!-- This is an example of complex textarea-->
    <textarea name="fullname" id="fullname" placeholder="Name" value=""></textarea>
    ```
-
-   ##### _**Output:**_
    
    ##### _**Browser Screenshot:**_
 
+   ![Textarea](https://github.com/c4ll/curriculum/blob/master/s007.png)
+
    ##### _**Further Reading:**_
-   > [Textarea MDN]()
+   > [Textarea-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Your_first_HTML_form#The_%3Clabel%3E_%3Cinput%3E_and_%3Ctextarea%3E_elements)
 
 7. **Select and Option**
    ##### _**Exercise:**_
@@ -720,12 +732,12 @@
    </select>
    ```
 
-   ##### _**Output:**_
-   
    ##### _**Browser Screenshot:**_
 
+   ![Select and Option](https://github.com/c4ll/curriculum/blob/master/s008.png)
+
    ##### _**Further Reading:**_
-   > [Select and Option MDN]()
+   > [Select and Option-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Advanced_styling_for_HTML_forms#Dealing_with_the_select_nightmare)
 
 8. **Button**
    ##### _**Exercise:**_
@@ -734,12 +746,12 @@
    <button type="reset">Reset</button>
    ```
 
-   ##### _**Output:**_
-   
    ##### _**Browser Screenshot:**_
 
+   ![Button](https://github.com/c4ll/curriculum/blob/master/s009.png)
+
    ##### _**Further Reading:**_
-   > [Button MDN]()
+   > [Button-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/button)
 
 9. **Form Full**
    ##### _**Exercise:**_
@@ -752,12 +764,13 @@
       <input type="text" name="last-name" id="last-name" placeholder="Last name">
    </form>
    ```
-   ##### _**Output:**_
    
    ##### _**Browser Screenshot:**_
 
+   ![Form Full](https://github.com/c4ll/curriculum/blob/master/s0010.png)
+
    ##### _**Further Reading:**_
-   > [Form Full MDN]()
+   > [Form Full-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Your_first_HTML_form#What_are_HTML_forms)
 ---
 
 ## 11. Topography
