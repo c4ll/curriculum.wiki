@@ -870,17 +870,35 @@
    <p>Saya <span style="color:green">belajar coding</span> bersama
       <span style="color:purple">kawan-kawan</span> di komunitas.</p>
    ```
+   ##### _**Browser Screenshot:**_
 
+   ##### _**Further Reading:**_
+   > [Span-MDN Web Docs]()
 
 3. **Grid**
 
    > Struktur Grid membantu perancang web dalam mengatur komposisi blok-blok elemen atau tag HTML pada tata letak web yang dirancang supaya proporsional, kreatif, profesional dan menarik.
 
-   ##### _**Example:**_
+   ##### _**Example:**_   
 
+   > Possible Layout 960 pixeL wide 12 Column grid
+
+   ![Grid One](https://github.com/c4ll/curriculum/blob/master/s0021.png)
+
+   ![Grid Two](https://github.com/c4ll/curriculum/blob/master/s0022.png)
+
+   
+   > Grid dalam halaman web.
+
+   ![Grid Web](https://github.com/c4ll/curriculum/blob/master/s0020.png)
+
+   ##### _**Further Reading:**_
+   > [Grid-MDN Web Docs]()
 
 ---
 ## 12. HTML5
+
+1. **Introduction**
    > TML dibangun oleh konsorsium Word Wide Web (W3C). Ada beberapa versi HTML. Sejak September 2018, standar terbaru HTML adalah HTML 5, terutama versi 5.2.
 
    > HTML5
