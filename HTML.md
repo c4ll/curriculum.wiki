@@ -782,27 +782,6 @@
 
    ##### _**Example:**_
    
-   ![Topography of HTML](https://github.com/c4ll/curriculum/blob/master/s0018.png)
-
-   ##### _**Exercise:**_
-
-   ```html
-   <body>
-      <div id="page">
-         <div id="header"></div>
-         <div id="nav"></div>
-      </div>
-      <div id="content">
-         <div class="article"></div>
-         <div class="article"></div>
-      </div>
-      <div id="sidebar"></div>
-      <div id="footer"></div>
-   </body>
-   ```
-
-   ##### _**Example:**_
-   
    ![Topography of HTML](https://github.com/c4ll/curriculum/blob/master/s0019.png)
 
    ##### _**Exercise:**_
@@ -861,14 +840,36 @@
    > Berbagai elemen atau tag HTML yang telah dikelompokkan dalam blok-blok tertentu akan menjadi lebih mudah diatur posisinya dalam halaman web sesuai tata letak yang dirancang dan dimodifikasi dengan bantuan [CSS](https://github.com/c4ll/curriculum/wiki/CSS). 
 
 
-1. **DIV**
-
-
+2. **DIV**
    
-   > Div merupakan singkatan dari Division, yang berfungsi sebagai kontainer dari berbagai elemen atau tag HTML.
+   > _**` <div> `**_ adalah kontainer untuk mengelompokkan berbagai elemen atau tag HTML yang telah ditentukan sesuai tata letak yang dirancang.
 
+   > _**` <div> `**_ berguna sebagai pengenal antara **` Parent Tag `** dan **` Child Tag `**
+
+   > _**` id `**_ dan _**` class `**_ digunakan sebagai atribut _**` <div> `**_ untuk identitas dan memudahkan modifikasi dengan bantuan CSS dan Javascript.
+
+   ##### _**Example:**_
    
+   ![Topography of HTML](https://github.com/c4ll/curriculum/blob/master/s0018.png)
 
+   ##### _**Exercise:**_
+
+   ```html
+   <body>
+      <div id="page">
+         <div id="header"></div>
+         <div id="nav"></div>
+      </div>
+      <div id="content">
+         <div class="article"></div>
+         <div class="article"></div>
+      </div>
+      <div id="sidebar"></div>
+      <div id="footer"></div>
+   </body>
+   ```
+
+   > Pada umumnya tata letak halaman web terbagi atas
 
 2. **Span**
    ##### _**Exercise:**_ 
