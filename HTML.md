@@ -773,10 +773,30 @@
    > [Form Full-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Your_first_HTML_form#What_are_HTML_forms)
 ---
 
-## 11. Topography
-   > learn about html layout
-1. **Div**
-   ##### _**Exercise:**_ 
+## 11. Topography   
+   
+   ![Topography of HTML](https://github.com/c4ll/curriculum/blob/master/s0018.png)
+
+1. **DIV**
+   
+   > Div merupakan singkatan dari Division
+
+   ##### _**Example:**_ 
+
+   ```html
+   <body>
+       <div id="page">
+          <div id="header"></div>
+          <div id="nav"></div>
+       </div>
+       <div id="content">
+          <div class="article"></div>
+          <div class="article"></div>
+       </div>
+       <div id="sidebar"></div>
+       <div id="footer"></div>
+   </body>
+   ```
 2. **Span**
    ##### _**Exercise:**_ 
 3. **Grid**
@@ -797,7 +817,7 @@
 7. **Footer**
 ---
 ## 13. Accessibility
-**The A11y Project**
+1. **The A11y Project**
 ---
 ## 14. Project
 ####  Personal Website
