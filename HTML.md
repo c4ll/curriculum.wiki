@@ -327,7 +327,7 @@
 
    ##### _**Browser Screenshot:**_
 
-   ![Ordered List]()
+   ![Ordered List](https://github.com/c4ll/curriculum/blob/master/images/html/ordered_list.png)
 
    > Dalam Ordered List, atribut **` Type `** digunakan untuk menentukan daftar secara _**berurutan**_ dengan menggunakan nomor atau huruf.   
 
@@ -353,7 +353,7 @@
 
    ##### _**Browser Screenshot:**_
 
-   ![UnOrdered List]()
+   ![UnOrdered List](https://github.com/c4ll/curriculum/blob/master/images/html/unordered_list.png)
 
    > Dalam Unordered List, atribut **` style `** dengan properti [CSS](https://github.com/c4ll/curriculum/wiki/CSS) **` list-style-type `** digunakan untuk menentukan daftar secara _**acak**_ dengan menggunakan berbagai _**bullet**_, _**kotak**_, _**lingkaran**_ dan sebagainya.
 
@@ -397,7 +397,7 @@
 
    ##### _**Browser Screenshot:**_
 
-   ![Nested List]()
+   ![Nested List](https://github.com/c4ll/curriculum/blob/master/images/html/nested_list.png)
 
    > Definisi _**Nesting**_ dalam HTML berarti List bisa diletakkan berada di _**dalam**_ List yang lain.
 
@@ -421,7 +421,7 @@
 
    ##### _**Browser Screenshot:**_
 
-   ![Blockquote]()
+   ![Blockquote](https://github.com/c4ll/curriculum/blob/master/images/html/blockquote.png)
 
    ##### _**Further Reading:**_
    > [Blockquote-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Advanced_text_formatting#Blockquotes)
