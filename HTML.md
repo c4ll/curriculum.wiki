@@ -871,7 +871,7 @@
    ```
    ##### _**Browser Screenshot:**_
 
-   ![Topography of Span](https://github.com/c4ll/curriculum/blob/master/images/html/topograpy_of_span.png)
+   ![Topography of Span](https://github.com/c4ll/curriculum/blob/master/images/html/topography_of_span.png)
 
    > _**` <span> `**_ digunakan dalam baris (inline).  
 
@@ -903,7 +903,7 @@
 
    ##### _**Example:**_
 
-   ![Topography of HTML5](https://github.com/c4ll/curriculum/blob/master/images/html/topography_of_html5.png)
+   ![Topography of HTML5](https://github.com/c4ll/curriculum/blob/master/images/html/topography_html5.png)
 
 
 2. **Header**
