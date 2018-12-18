@@ -168,7 +168,7 @@
    </p> 
    ```
    ##### _**Browser Screenshot:**_
-   ![Nested Tag]()
+   ![Nested Tag](https://github.com/c4ll/curriculum/blob/master/images/html/nested_tag.png)
 
    > Definisi _**Nesting**_ dalam HTML berarti Tag bisa diletakkan berada di _**dalam**_ Tag yang lain.
 
@@ -282,7 +282,7 @@
    > ## Tentang Saya
 
    ##### _**Browser Screenshot:**_
-   ![Heading]()
+   ![Heading](https://github.com/c4ll/curriculum/blob/master/images/html/heading.png)
 
    ##### _**Further Reading:**_
    > [Heading-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Headings) 
