@@ -112,7 +112,7 @@
    > ## Materi Belajar Coding
 
    ##### _**Browser Screenshot:**_
-   ![Syntax and Structure]()
+   ![Syntax and Structure](https://github.com/c4ll/curriculum/blob/master/images/html/syntax.png)
 
    ##### _**Further Reading:**_
    > [Basic HTML-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Anatomy_of_an_HTML_document)
@@ -121,7 +121,7 @@
    > Semua elemen dokumen HTML dibungkus dan ditulis dengan mencantumkan Tag.    
  
    ##### _**Anatomy of Tag:**_
-   ![Anatomy of Tag]()
+   ![Anatomy of Tag](https://github.com/c4ll/curriculum/blob/master/images/html/tag_anatomy.png)
    
    ##### _**Exercise:**_
    > Paired Tag
@@ -134,7 +134,7 @@
 
    > Penulisan Paired Tag dimulai dengan _**Opening Tag**_ `<>` dan diakhiri dengan _**Closing Tag**_ `</>`.
    
-   ![Tag Breakdown]()
+   ![Tag Breakdown](https://github.com/c4ll/curriculum/blob/master/images/html/tag_breakdown.png)
 
    ##### _**Further Reading:**_
    > [Paired Tag HTML-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Anatomy_of_an_HTML_element)
@@ -168,7 +168,7 @@
    </p> 
    ```
    ##### _**Browser Screenshot:**_
-   ![Nested Tag](https://github.com/c4ll/curriculum/blob/master/s002.png)
+   ![Nested Tag]()
 
    > Definisi _**Nesting**_ dalam HTML berarti Tag bisa diletakkan berada di _**dalam**_ Tag yang lain.
 
@@ -178,7 +178,7 @@
 3. **Tag's Attribute**
    > Dalam dokumen HTML, atribut dalam tag adalah **_informasi tambahan yang spesifik_** tentang tag tersebut. 
 
-   ![Attribute of Tag]()
+   ![Attribute of Tag](https://github.com/c4ll/curriculum/blob/master/images/html/tag_attribute.png)
 
    > Tag's Attribute terdiri atas **` Attribute's Name `** dan **` Attribute's Value `**.
 
@@ -197,7 +197,7 @@
    **` alt `** adalah **` Attribute's Name `** <br>
    **` Ini adalah foto saya `** adalah **` Attribute's Value `**
    
-   ![Attribute Name and Value]()
+   ![Attribute Name and Value](https://github.com/c4ll/curriculum/blob/master/images/html/attr_name_value.png)
 
    > Kegunaan **` class `** dan **` id `**  dibahas lebih mendalam pada pembahasan [CSS](https://github.com/c4ll/curriculum/wiki/CSS) dan [JavaScript](https://github.com/c4ll/curriculum/wiki/JavaScript).
 
