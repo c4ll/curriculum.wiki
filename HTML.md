@@ -807,24 +807,56 @@
    
    > _**` <div> `**_ adalah _**kontainer**_ untuk mengelompokkan berbagai elemen atau tag HTML yang telah ditentukan pada bagian tertentu seperti _**` header `**_, _**` menu `**_, _**` footer `**_ dan lain-lain sesuai tata letak yang dirancang.
 
-   > _**` id `**_ dan _**` class `**_ digunakan sebagai atribut _**` <div> `**_ untuk identitas dan memudahkan modifikasi dengan bantuan ([CSS](https://github.com/c4ll/curriculum/wiki/CSS)) dan [JavaScript](https://github.com/c4ll/curriculum/wiki/JavaScript).
-
-   ##### _**Example:**_
-   
-   ![Topography of DIV]()
+   > _**` id `**_ dan _**` class `**_ digunakan sebagai atribut _**` <div> `**_ untuk identitas dan memudahkan modifikasi dengan bantuan [CSS](https://github.com/c4ll/curriculum/wiki/CSS) dan [JavaScript](https://github.com/c4ll/curriculum/wiki/JavaScript).   
 
    ##### _**Exercise:**_
 
-   > Menulis sebuah _**artikel**_ dalam HTML.
+   > Menulis sebuah _**artikel**_ dalam HTML dengan menggunakan _**` <div> `**_.
 
    ```html
    <body>      
-      <div id="content">
-         <div class="article"></div>
-         <div class="article"></div>
+      <div id="article">
+         <h2>Heading</h2>
+         <p>Paragraph's Content</p>
+         <ol>
+           <li>list One</li>
+           <li>list Two</li>
+           <li>list Three</li>
+         </ol>
+         <table>
+           <tr>
+              <td>Tabel Row One Column One</td>
+              <td>Tabel Row One Column Two</td>
+           </tr>
+           <tr>
+              <td>Tabel Row Two Column One</td>
+              <td>Tabel Row Two Column Two</td>
+           </tr>
+         </table>
+         <blockquote>This is Blockquote</blockquote>
       </div>      
    </body>
    ```
+
+   ##### _**Output:**_
+
+   > ## Heading 
+
+   > Paragraph's Content 
+
+   > 1. List One <br>
+   > 2. List Two <br>
+   > 3. List Three <br>
+
+   > | Tabel Row One Column One | Tabel Row One Column Two |
+   > | -------------------------|:------------------------:| 
+   > | Tabel Row Two Column One | Tabel Row Two Column Two |
+
+   > This is Blockquote
+
+   ##### _**Browser Screenshot:**_
+   
+   ![Topography of DIV](https://github.com/c4ll/curriculum/blob/master/images/html/topography_of_div.png)
 
    ##### _**Further Reading:**_
    > [DIV-MDN Web Docs]()
@@ -835,11 +867,13 @@
 
    ```html
    <p>Saya <span style="color:green">belajar coding</span> bersama
-      <span style="color:purple">kawan-kawan</span> di komunitas.</p>
+      <span style="color:red">kawan-kawan</span> di komunitas.</p>
    ```
    ##### _**Browser Screenshot:**_
 
-   ![Topography of Span]()
+   ![Topography of Span](https://github.com/c4ll/curriculum/blob/master/images/html/topograpy_of_span.png)
+
+   > _**` <span> `**_ digunakan dalam baris (inline).  
 
    ##### _**Further Reading:**_
    > [Span-MDN Web Docs]()
@@ -848,11 +882,13 @@
 
    > Struktur Grid membantu perancang web dalam mengatur komposisi blok-blok elemen atau tag HTML pada tata letak web yang dirancang supaya proporsional, kreatif, profesional dan menarik.
 
+   > Grid dibahas lebih mendalam melalui materi [CSS](https://github.com/c4ll/curriculum/wiki/CSS).
+
    ##### _**Example:**_   
    
    > Grid dalam halaman web.
 
-   ![Grid in Web]()
+   ![Grid in Web](https://github.com/c4ll/curriculum/blob/master/images/html/grid_in_web.png)
 
    ##### _**Further Reading:**_
    > [Grid-MDN Web Docs]()
@@ -863,17 +899,22 @@
 1. **Introduction**
    > TML dibangun oleh konsorsium Word Wide Web (W3C). Ada beberapa versi HTML. Sejak September 2018, standar terbaru HTML adalah HTML 5, terutama versi 5.2.
 
-   > HTML5
+   > HTML 5 
 
-1. **Header**
+   ##### _**Example:**_
+
+   ![Topography of HTML5](https://github.com/c4ll/curriculum/blob/master/images/html/topography_of_html5.png)
+
+
+2. **Header**
    ##### _**Exercise:**_
-2. **Nav**
+3. **Nav**
    ##### _**Exercise:**_
-3. **Main**
-4. **Article**
-5. **Section**
-6. **Aside**
-7. **Footer**
+4. **Main**
+5. **Article**
+6. **Section**
+7. **Aside**
+8. **Footer**
 ---
 ## 13. Accessibility
 1. **The A11y Project**
