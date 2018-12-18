@@ -717,7 +717,7 @@
    
    ##### _**Browser Screenshot:**_
 
-   ![Textarea]()
+   ![Textarea](https://github.com/c4ll/curriculum/blob/master/images/html/textarea.png)
 
    ##### _**Further Reading:**_
    > [Textarea-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Your_first_HTML_form#The_%3Clabel%3E_%3Cinput%3E_and_%3Ctextarea%3E_elements)
@@ -735,7 +735,7 @@
 
    ##### _**Browser Screenshot:**_
 
-   ![Select and Option]()
+   ![Select and Option](https://github.com/c4ll/curriculum/blob/master/images/html/select_and_option.png)
 
    ##### _**Further Reading:**_
    > [Select and Option-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Advanced_styling_for_HTML_forms#Dealing_with_the_select_nightmare)
@@ -749,7 +749,7 @@
 
    ##### _**Browser Screenshot:**_
 
-   ![Button](https://github.com/c4ll/curriculum/blob/master/s009.png)
+   ![Button](https://github.com/c4ll/curriculum/blob/master/images/html/button.png)
 
    ##### _**Further Reading:**_
    > [Button-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/button)
@@ -768,7 +768,7 @@
    
    ##### _**Browser Screenshot:**_
 
-   ![Form Full]()
+   ![Form Full](https://github.com/c4ll/curriculum/blob/master/images/html/form_full.png)
 
    ##### _**Further Reading:**_
    > [Form Full-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Your_first_HTML_form#What_are_HTML_forms)
@@ -782,65 +782,7 @@
 
    ##### _**Example:**_
    
-   ![Topography of HTML]()
-
-   ##### _**Exercise:**_
-
-   ```html
-   <body>
-    <div>
-      <img src="logo.png" alt="logo">
-      <div>
-        <a href="#">Menu</a>
-        <a href="#">Menu</a>
-        <a href="#">Menu</a>
-      </div>    
-    </div>
-    <div>
-      <img src="slider.jpg" alt="gambar-slider">
-      <span>
-         Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
-      </span>
-      <button>Button</button>
-    </div>
-    <div>
-      <button>Lorem ipsum dolor sit</button>
-      <button>Lorem ipsum dolor sit</button>
-      <button>Lorem ipsum dolor sit</button>
-      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod 
-      tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, 
-      quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo 
-      consequat. Duis aute irure dolor in reprehenderit in voluptate <br></p>
-    </div>
-    <div>
-      <img src="box1.jpg" alt="box-1">
-      <h4>Lorem ipsum dolor sit</h4>
-      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
-      tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
-      quis nostrud exercitation ullamco laborisreprehenderit in voluptate</p>
-    </div>
-    <div>
-      <img src="box2.jpg" alt="box-2">
-      <h4>Lorem ipsum dolor sit</h4>
-      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
-      tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
-      quis nostrud exercitation ullamco laborisreprehenderit in voluptate</p>
-    </div>
-   </body>
-   ```
-
-   > Berbagai elemen atau tag HTML yang telah dikelompokkan dalam blok-blok tertentu akan menjadi lebih mudah diatur posisinya dalam halaman web sesuai tata letak yang dirancang dan dimodifikasi dengan bantuan [CSS](https://github.com/c4ll/curriculum/wiki/CSS). 
-
-
-2. **DIV**
-   
-   > _**` <div> `**_ adalah _**kontainer**_ untuk mengelompokkan berbagai elemen atau tag HTML yang telah ditentukan pada bagian tertentu seperti _**` header `**_, _**` menu `**_, _**` footer `**_ dan lain-lain sesuai tata letak yang dirancang.
-
-   > _**` id `**_ dan _**` class `**_ digunakan sebagai atribut _**` <div> `**_ untuk identitas dan memudahkan modifikasi dengan bantuan ([CSS](https://github.com/c4ll/curriculum/wiki/CSS)) dan [JavaScript](https://github.com/c4ll/curriculum/wiki/JavaScript).
-
-   ##### _**Example:**_
-   
-   ![Topography of HTML]()
+   ![Topography of HTML](https://github.com/c4ll/curriculum/blob/master/images/html/topography_html.png)
 
    ##### _**Exercise:**_
 
@@ -857,6 +799,31 @@
       <div id="sidebar"></div>
       <div id="footer"></div>
    </body>
+   ```  
+
+   > Berbagai elemen atau tag HTML yang telah dikelompokkan dalam blok-blok tertentu akan menjadi lebih mudah diatur posisinya dalam halaman web sesuai tata letak yang dirancang dan dimodifikasi dengan bantuan [CSS](https://github.com/c4ll/curriculum/wiki/CSS). 
+
+2. **DIV**
+   
+   > _**` <div> `**_ adalah _**kontainer**_ untuk mengelompokkan berbagai elemen atau tag HTML yang telah ditentukan pada bagian tertentu seperti _**` header `**_, _**` menu `**_, _**` footer `**_ dan lain-lain sesuai tata letak yang dirancang.
+
+   > _**` id `**_ dan _**` class `**_ digunakan sebagai atribut _**` <div> `**_ untuk identitas dan memudahkan modifikasi dengan bantuan ([CSS](https://github.com/c4ll/curriculum/wiki/CSS)) dan [JavaScript](https://github.com/c4ll/curriculum/wiki/JavaScript).
+
+   ##### _**Example:**_
+   
+   ![Topography of DIV]()
+
+   ##### _**Exercise:**_
+
+   > Menulis sebuah _**artikel**_ dalam HTML.
+
+   ```html
+   <body>      
+      <div id="content">
+         <div class="article"></div>
+         <div class="article"></div>
+      </div>      
+   </body>
    ```
 
    ##### _**Further Reading:**_
@@ -872,6 +839,8 @@
    ```
    ##### _**Browser Screenshot:**_
 
+   ![Topography of Span]()
+
    ##### _**Further Reading:**_
    > [Span-MDN Web Docs]()
 
@@ -883,7 +852,7 @@
    
    > Grid dalam halaman web.
 
-   ![Grid Web]()
+   ![Grid in Web]()
 
    ##### _**Further Reading:**_
    > [Grid-MDN Web Docs]()
