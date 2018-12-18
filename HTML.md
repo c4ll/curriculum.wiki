@@ -329,7 +329,7 @@
 
    ![Ordered List](https://github.com/c4ll/curriculum/blob/master/images/html/ordered_list.png)
 
-   > Dalam Ordered List, atribut **` Type `** digunakan untuk menentukan daftar secara _**berurutan**_ dengan menggunakan nomor atau huruf.   
+   > Dalam Ordered List, atribut **` type `** digunakan untuk menentukan daftar secara _**berurutan**_ dengan menggunakan nomor atau huruf.   
 
    ##### _**Exercise:**_ 
    > Unordered List
@@ -457,7 +457,7 @@
 
    ##### _**Browser Screenshot:**_
 
-   ![Inline Tag]()
+   ![Inline Tag](https://github.com/c4ll/curriculum/blob/master/images/html/inline_tag.png)
 
    > Selain berbagai contoh di atas, salah satu Inline Tag, yaitu **` <span> `** akan dijelaskan pada bagian [Topography](https://github.com/c4ll/curriculum/wiki/HTML#11-topography).
 
@@ -491,7 +491,7 @@
 
    ##### _**Browser Screenshot:**_
 
-   ![Link or Anchor](   
+   ![Link or Anchor](https://github.com/c4ll/curriculum/blob/master/images/html/link_or_anchor.png)   
 
    ##### _**Further Reading:**_
    > [Link or Anchor-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Creating_hyperlinks#What_is_a_hyperlink)
@@ -626,7 +626,7 @@
    
    ##### _**Browser Screenshot:**_
 
-   ![Complex Table]()
+   ![Complex Table](https://github.com/c4ll/curriculum/blob/master/images/html/complex_table.png)
 
    > _**` <tr> `**_ adalah Table Row (baris tabel). <br>
    > _**` <td> `**_ adalah Table Data.
@@ -670,7 +670,7 @@
    
    ##### _**Browser Screenshot:**_
 
-   ![Input]()
+   ![Input](https://github.com/c4ll/curriculum/blob/master/images/html/input.png)
 
    ##### _**Further Reading:**_
    > [Input-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Your_first_HTML_form#The_%3Clabel%3E_%3Cinput%3E_and_%3Ctextarea%3E_elements)
@@ -685,7 +685,7 @@
    
    ##### _**Browser Screenshot:**_
 
-   ![Radio]()
+   ![Radio](https://github.com/c4ll/curriculum/blob/master/images/html/radio.png)
 
    ##### _**Further Reading:**_
    > [Radio-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Advanced_styling_for_HTML_forms#Checkboxes_and_radio_buttons)
@@ -700,7 +700,7 @@
 
    ##### _**Browser Screenshot:**_
 
-   ![Checkbox]()
+   ![Checkbox](https://github.com/c4ll/curriculum/blob/master/images/html/checkbox.png)
 
    ##### _**Further Reading:**_
    > [Checkbox-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Advanced_styling_for_HTML_forms#Checkboxes_and_radio_buttons)
