@@ -905,7 +905,6 @@
 
    ![Topography of HTML5](https://github.com/c4ll/curriculum/blob/master/images/html/topography_html5.png)
 
-
 2. **Header**
    ##### _**Exercise:**_
 3. **Nav**
@@ -924,10 +923,12 @@
 ---
 ## 15. Certification
 1. **Free**
-  * SoloLearn
-  * FreeCodeCamp
+  * [SoloLearn](https://www.sololearn.com/)
+  * [FreeCodeCamp](https://www.freecodecamp.org/)
 
 2. **Paid**
+  * [Front-End Developer - Nanodegree Udacity](https://www.udacity.com/course/front-end-web-developer-nanodegree--nd001)
+  * [Front-End Web Apps - Codecademy](https://www.codecademy.com/pro/intensive/build-frontend-web-apps-from-scratch)
 ---
 ## 16. Reference
 
