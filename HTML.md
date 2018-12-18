@@ -112,7 +112,7 @@
    > ## Materi Belajar Coding
 
    ##### _**Browser Screenshot:**_
-   ![Syntax and Structure](https://github.com/c4ll/curriculum/blob/master/s001.png)
+   ![Syntax and Structure]()
 
    ##### _**Further Reading:**_
    > [Basic HTML-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Anatomy_of_an_HTML_document)
@@ -121,7 +121,7 @@
    > Semua elemen dokumen HTML dibungkus dan ditulis dengan mencantumkan Tag.    
  
    ##### _**Anatomy of Tag:**_
-   ![Anatomy of Tag](https://github.com/c4ll/curriculum/blob/master/tagAnatomy.png)
+   ![Anatomy of Tag]()
    
    ##### _**Exercise:**_
    > Paired Tag
@@ -134,7 +134,7 @@
 
    > Penulisan Paired Tag dimulai dengan _**Opening Tag**_ `<>` dan diakhiri dengan _**Closing Tag**_ `</>`.
    
-   ![Tag Breakdown](https://github.com/c4ll/curriculum/blob/master/writeTag.png)
+   ![Tag Breakdown]()
 
    ##### _**Further Reading:**_
    > [Paired Tag HTML-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Anatomy_of_an_HTML_element)
@@ -178,7 +178,7 @@
 3. **Tag's Attribute**
    > Dalam dokumen HTML, atribut dalam tag adalah **_informasi tambahan yang spesifik_** tentang tag tersebut. 
 
-   ![Attribute of Tag](https://github.com/c4ll/curriculum/blob/master/attribute-2.png)
+   ![Attribute of Tag]()
 
    > Tag's Attribute terdiri atas **` Attribute's Name `** dan **` Attribute's Value `**.
 
@@ -197,7 +197,7 @@
    **` alt `** adalah **` Attribute's Name `** <br>
    **` Ini adalah foto saya `** adalah **` Attribute's Value `**
    
-   ![Attribute Name and Value](https://github.com/c4ll/curriculum/blob/master/attribute-1.png)
+   ![Attribute Name and Value]()
 
    > Kegunaan **` class `** dan **` id `**  dibahas lebih mendalam pada pembahasan [CSS](https://github.com/c4ll/curriculum/wiki/CSS) dan [JavaScript](https://github.com/c4ll/curriculum/wiki/JavaScript).
 
@@ -282,7 +282,7 @@
    > ## Tentang Saya
 
    ##### _**Browser Screenshot:**_
-   ![Heading](https://github.com/c4ll/curriculum/blob/master/s003.png)
+   ![Heading]()
 
    ##### _**Further Reading:**_
    > [Heading-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Headings) 
@@ -327,7 +327,7 @@
 
    ##### _**Browser Screenshot:**_
 
-   ![Ordered List](https://github.com/c4ll/curriculum/blob/master/s0011.png)
+   ![Ordered List]()
 
    > Dalam Ordered List, atribut **` Type `** digunakan untuk menentukan daftar secara _**berurutan**_ dengan menggunakan nomor atau huruf.   
 
@@ -353,7 +353,7 @@
 
    ##### _**Browser Screenshot:**_
 
-   ![UnOrdered List](https://github.com/c4ll/curriculum/blob/master/s0012.png)
+   ![UnOrdered List]()
 
    > Dalam Unordered List, atribut **` style `** dengan properti [CSS](https://github.com/c4ll/curriculum/wiki/CSS) **` list-style-type `** digunakan untuk menentukan daftar secara _**acak**_ dengan menggunakan berbagai _**bullet**_, _**kotak**_, _**lingkaran**_ dan sebagainya.
 
@@ -397,7 +397,7 @@
 
    ##### _**Browser Screenshot:**_
 
-   ![Nested List](https://github.com/c4ll/curriculum/blob/master/s0013.png)
+   ![Nested List]()
 
    > Definisi _**Nesting**_ dalam HTML berarti List bisa diletakkan berada di _**dalam**_ List yang lain.
 
@@ -421,7 +421,7 @@
 
    ##### _**Browser Screenshot:**_
 
-   ![Blockquote](https://github.com/c4ll/curriculum/blob/master/s0016.png)
+   ![Blockquote]()
 
    ##### _**Further Reading:**_
    > [Blockquote-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Advanced_text_formatting#Blockquotes)
@@ -457,7 +457,7 @@
 
    ##### _**Browser Screenshot:**_
 
-   ![Inline Tag](https://github.com/c4ll/curriculum/blob/master/s0014.png)
+   ![Inline Tag]()
 
    > Selain berbagai contoh di atas, salah satu Inline Tag, yaitu **` <span> `** akan dijelaskan pada bagian [Topography](https://github.com/c4ll/curriculum/wiki/HTML#11-topography).
 
@@ -491,7 +491,7 @@
 
    ##### _**Browser Screenshot:**_
 
-   ![Link or Anchor](https://github.com/c4ll/curriculum/blob/master/s0015.png)   
+   ![Link or Anchor](   
 
    ##### _**Further Reading:**_
    > [Link or Anchor-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Creating_hyperlinks#What_is_a_hyperlink)
@@ -626,7 +626,7 @@
    
    ##### _**Browser Screenshot:**_
 
-   ![Complex Table](https://github.com/c4ll/curriculum/blob/master/s0017.png)
+   ![Complex Table]()
 
    > _**` <tr> `**_ adalah Table Row (baris tabel). <br>
    > _**` <td> `**_ adalah Table Data.
@@ -670,7 +670,7 @@
    
    ##### _**Browser Screenshot:**_
 
-   ![Input](https://github.com/c4ll/curriculum/blob/master/s004.png)
+   ![Input]()
 
    ##### _**Further Reading:**_
    > [Input-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Your_first_HTML_form#The_%3Clabel%3E_%3Cinput%3E_and_%3Ctextarea%3E_elements)
@@ -685,7 +685,7 @@
    
    ##### _**Browser Screenshot:**_
 
-   ![Radio](https://github.com/c4ll/curriculum/blob/master/s005.png)
+   ![Radio]()
 
    ##### _**Further Reading:**_
    > [Radio-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Advanced_styling_for_HTML_forms#Checkboxes_and_radio_buttons)
@@ -700,7 +700,7 @@
 
    ##### _**Browser Screenshot:**_
 
-   ![Checkbox](https://github.com/c4ll/curriculum/blob/master/s006.png)
+   ![Checkbox]()
 
    ##### _**Further Reading:**_
    > [Checkbox-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Advanced_styling_for_HTML_forms#Checkboxes_and_radio_buttons)
@@ -717,7 +717,7 @@
    
    ##### _**Browser Screenshot:**_
 
-   ![Textarea](https://github.com/c4ll/curriculum/blob/master/s007.png)
+   ![Textarea]()
 
    ##### _**Further Reading:**_
    > [Textarea-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Your_first_HTML_form#The_%3Clabel%3E_%3Cinput%3E_and_%3Ctextarea%3E_elements)
@@ -735,7 +735,7 @@
 
    ##### _**Browser Screenshot:**_
 
-   ![Select and Option](https://github.com/c4ll/curriculum/blob/master/s008.png)
+   ![Select and Option]()
 
    ##### _**Further Reading:**_
    > [Select and Option-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Advanced_styling_for_HTML_forms#Dealing_with_the_select_nightmare)
@@ -768,7 +768,7 @@
    
    ##### _**Browser Screenshot:**_
 
-   ![Form Full](https://github.com/c4ll/curriculum/blob/master/s0010.png)
+   ![Form Full]()
 
    ##### _**Further Reading:**_
    > [Form Full-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Your_first_HTML_form#What_are_HTML_forms)
@@ -782,7 +782,7 @@
 
    ##### _**Example:**_
    
-   ![Topography of HTML](https://github.com/c4ll/curriculum/blob/master/s0019.png)
+   ![Topography of HTML]()
 
    ##### _**Exercise:**_
 
@@ -840,7 +840,7 @@
 
    ##### _**Example:**_
    
-   ![Topography of HTML](https://github.com/c4ll/curriculum/blob/master/s0018.png)
+   ![Topography of HTML]()
 
    ##### _**Exercise:**_
 
@@ -880,17 +880,10 @@
    > Struktur Grid membantu perancang web dalam mengatur komposisi blok-blok elemen atau tag HTML pada tata letak web yang dirancang supaya proporsional, kreatif, profesional dan menarik.
 
    ##### _**Example:**_   
-
-   > Possible Layout 960 pixeL wide 12 Column grid
-
-   ![Grid One](https://github.com/c4ll/curriculum/blob/master/s0021.png)
-
-   ![Grid Two](https://github.com/c4ll/curriculum/blob/master/s0022.png)
-
    
    > Grid dalam halaman web.
 
-   ![Grid Web](https://github.com/c4ll/curriculum/blob/master/s0020.png)
+   ![Grid Web]()
 
    ##### _**Further Reading:**_
    > [Grid-MDN Web Docs]()
