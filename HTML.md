@@ -944,10 +944,9 @@
    ```html
    <article>
      <img src="fotoSaya.jpg" alt="Foto Saya">
-     <h2>Materi Belajar Coding</h2>
-     <p>A five week introduction to traditional
-     Japanese vegetarian meals, teaching you a
-     selection of rice and noodle dishes.</p>
+     <h2>Tentang Saya</h2>
+     <p>Saya adalah siswa Belajar Coding. Bagi saya, belajar coding merupakan 
+     kesempatan langka yang berguna. Saya melakukannya demi pekerjaan dan masa depan.</p>
    </article>
    ```
 
@@ -980,7 +979,14 @@
    ```
 
 8. **Footer**
+
    > Footer adalah bagian catatan kaki atau bagian bawah dari halaman web.
+
+   ```html
+   <footer>
+      &copy; 2011 Yoko's Kitchen
+   </footer>
+   ```
 
 ---
 ## 13. Accessibility
