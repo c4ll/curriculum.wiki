@@ -903,7 +903,9 @@
 
 2. **Header**
 
-   > Bagian **` <header> `** adalah kepala sebuah halaman web, yang umumnya berisi _brand_ dari web yang dimaksud berikut dengan satu set navigasi utama yang mengarahkan pada halaman-halaman bagian web yang lain.
+   > Bagian **` <header> `** umumnya adalah kepala sebuah halaman web, yang umumnya berisi _brand_ dari web yang dimaksud berikut dengan satu set navigasi utama yang mengarahkan pada halaman-halaman bagian web yang lain.
+
+   > Namun **` <header> `** juga bisa digunakan sebagai kepala sebuah bagian **` <section> `** dan artikel **` <article> `** dalam halaman web. 
 
    ##### _**Exercise:**_
    ```html
@@ -920,6 +922,8 @@
    ```
 
 3. **Nav**
+
+   > Pada umumnya, **` <nav> `** menunjuk pada navigasi utama halaman web seperti _site menu_, _privacy policy_ atau _term of service_.
 
    ##### _**Exercise:**_
    ```html
