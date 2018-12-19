@@ -905,7 +905,7 @@
 
    > Bagian **` <header> `** umumnya adalah kepala sebuah halaman web, yang umumnya berisi _brand_ dari web yang dimaksud berikut dengan satu set navigasi utama yang mengarahkan pada halaman-halaman bagian web yang lain.
 
-   > Namun **` <header> `** juga bisa digunakan sebagai kepala sebuah bagian **` <section> `** dan artikel **` <article> `** dalam halaman web. 
+   > Namun **` <header> `** juga bisa digunakan sebagai kepala konten utama web **` <main> `**, kepala sebuah bagian **` <section> `** dan artikel **` <article> `** dalam halaman web. 
 
    ##### _**Exercise:**_
    ```html
@@ -940,9 +940,44 @@
 
 5. **Article**
 
+   ##### _**Exercise:**_
+   ```html
+   <article>
+     <img src="fotoSaya.jpg" alt="Foto Saya">
+     <h2>Materi Belajar Coding</h2>
+     <p>A five week introduction to traditional
+     Japanese vegetarian meals, teaching you a
+     selection of rice and noodle dishes.</p>
+   </article>
+   ```
+
 6. **Section**
 
+   ##### _**Exercise:**_
+   ```html
+   <section class="kontak">
+       <h2>Kontak Saya</h2>
+       <p>Amarilis Endah<br>
+       Jl. Jenderal Soedirman<br>
+       Jakarta<br>
+       Indonesia</p>
+   </section>
+   ```
+
 7. **Aside**
+
+   ##### _**Exercise:**_
+   ```html
+   <aside>
+      <section class="kontak">
+         <h2>Kontak Saya</h2>
+         <p>Amarilis Endah<br>
+         Jl. Jenderal Soedirman<br>
+         Jakarta<br>
+         Indonesia</p>
+      </section>
+   </aside>
+   ```
 
 8. **Footer**
    > Footer adalah bagian catatan kaki atau bagian bawah dari halaman web.
