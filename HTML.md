@@ -805,13 +805,13 @@
 
 2. **DIV**
    
-   > _**` <div> `**_ adalah _**kontainer**_ untuk mengelompokkan berbagai elemen atau tag HTML yang telah ditentukan pada bagian tertentu seperti _**` header `**_, _**` menu `**_, _**` footer `**_ dan lain-lain sesuai tata letak yang dirancang.
+   > **` <div> `** adalah _**kontainer**_ untuk mengelompokkan berbagai elemen atau tag HTML yang telah ditentukan pada bagian tertentu seperti _**header**_, _**menu**_, _**footer**_ dan lain-lain sesuai tata letak yang dirancang.
 
-   > _**` id `**_ dan _**` class `**_ digunakan sebagai atribut _**` <div> `**_ untuk identitas dan memudahkan modifikasi dengan bantuan [CSS](https://github.com/c4ll/curriculum/wiki/CSS) dan [JavaScript](https://github.com/c4ll/curriculum/wiki/JavaScript).   
+   > **` id `** dan **` class `** digunakan sebagai atribut **` <div> `** untuk identitas dan memudahkan modifikasi dengan bantuan [CSS](https://github.com/c4ll/curriculum/wiki/CSS) dan [JavaScript](https://github.com/c4ll/curriculum/wiki/JavaScript).   
 
    ##### _**Exercise:**_
 
-   > Menulis sebuah _**artikel**_ dalam HTML dengan menggunakan _**` <div> `**_.
+   > Menulis sebuah _**artikel**_ dalam HTML dengan menggunakan **` <div> `**.
 
    ```html
    <body>      
@@ -873,7 +873,7 @@
 
    ![Topography of Span](https://github.com/c4ll/curriculum/blob/master/images/html/topography_of_span.png)
 
-   > _**` <span> `**_ digunakan dalam baris (inline).  
+   > **` <span> `** digunakan dalam baris (inline).  
 
    ##### _**Further Reading:**_
    > [Span-MDN Web Docs]()
@@ -884,15 +884,6 @@
 
    > Grid dibahas lebih mendalam melalui materi [CSS](https://github.com/c4ll/curriculum/wiki/CSS).
 
-   ##### _**Example:**_   
-   
-   > Grid dalam halaman web.
-
-   ![Grid in Web](https://github.com/c4ll/curriculum/blob/master/images/html/grid_in_web.png)
-
-   ##### _**Further Reading:**_
-   > [Grid-MDN Web Docs]()
-
 ---
 ## 12. HTML5
 
@@ -901,7 +892,7 @@
 
    > HTML 5 merupakan versi terbaru bahasa HTML dengan menghadirkan berbagai elemen atau tag, atribut dan _behaviors_ yang baru, serta sekumpulan set berbasis teknologi yang mendukung kecanggihan beragam aplikasi web. 
 
-   > Beberapa contoh elemen atau tag baru HTML 5 antara lainnya yaitu : _**` <header> `**_, _**` <nav> `**_, _**` <main> `**_, _**` <article> `**_, _**` <section> `**_.
+   > Beberapa contoh elemen atau tag baru HTML 5 antara lainnya yaitu : **` <header> `**, **` <nav> `**, **` <main> `**, **` <article> `**, **` <section> `**.
 
    ##### _**Example:**_
 
@@ -912,7 +903,7 @@
 
 2. **Header**
 
-   > Bagian _**` <header> `**_ adalah kepala sebuah halaman web, yang umumnya berisi _brand_ dari web yang dimaksud berikut dengan satu set navigasi utama yang mengarahkan pada halaman-halaman bagian web yang lain.
+   > Bagian **` <header> `** adalah kepala sebuah halaman web, yang umumnya berisi _brand_ dari web yang dimaksud berikut dengan satu set navigasi utama yang mengarahkan pada halaman-halaman bagian web yang lain.
 
    ##### _**Exercise:**_
    ```html
@@ -951,8 +942,6 @@
 
 8. **Footer**
    > Footer adalah bagian catatan kaki atau bagian bawah dari halaman web.
-
-
 
 ---
 ## 13. Accessibility
