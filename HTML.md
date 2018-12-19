@@ -859,7 +859,7 @@
    ![Topography of DIV](https://github.com/c4ll/curriculum/blob/master/images/html/topography_of_div.png)
 
    ##### _**Further Reading:**_
-   > [DIV-MDN Web Docs]()
+   > [DIV-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/div)
 
 2. **Span**
 
@@ -876,7 +876,7 @@
    > **` <span> `** digunakan dalam baris (inline).  
 
    ##### _**Further Reading:**_
-   > [Span-MDN Web Docs]()
+   > [Span-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/span)
 
 3. **Grid**
 
