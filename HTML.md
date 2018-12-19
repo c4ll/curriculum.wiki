@@ -899,21 +899,61 @@
 1. **Introduction**
    > TML dibangun oleh konsorsium Word Wide Web (W3C). Ada beberapa versi HTML. Sejak September 2018, standar terbaru HTML adalah HTML 5, terutama versi 5.2.
 
-   > HTML 5 
+   > HTML 5 merupakan versi terbaru bahasa HTML dengan menghadirkan berbagai elemen atau tag, atribut dan _behaviors_ yang baru, serta sekumpulan set berbasis teknologi yang mendukung kecanggihan beragam aplikasi web. 
+
+   > Beberapa contoh elemen atau tag baru HTML 5 antara lainnya yaitu : _**` <header> `**_, _**` <nav> `**_, _**` <main> `**_, _**` <article> `**_, _**` <section> `**_.
 
    ##### _**Example:**_
 
    ![Topography of HTML5](https://github.com/c4ll/curriculum/blob/master/images/html/topography_html5.png)
 
+   ##### _**Further Reading:**_
+   > [HTML 5-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5)
+
 2. **Header**
+
+   > Bagian _**` <header> `**_ adalah kepala sebuah halaman web, yang umumnya berisi _brand_ dari web yang dimaksud berikut dengan satu set navigasi utama yang mengarahkan pada halaman-halaman bagian web yang lain.
+
    ##### _**Exercise:**_
+   ```html
+   <header>
+       <h1>Logo (text or image)</h1>
+       <nav>
+         <ul>
+           <li><a href="" class="current">Beranda</a></li>
+           <li><a href="">Tentang Saya</a></li>
+           <li><a href="">Kontak Saya</a></li>
+         </ul>
+       </nav>
+   </header>
+   ```
+
 3. **Nav**
+
    ##### _**Exercise:**_
+   ```html
+   <nav>
+      <ul>
+         <li><a href="" class="current">Beranda</a></li>
+         <li><a href="">Tentang Saya</a></li>
+         <li><a href="">Kontak Saya</a></li>
+      </ul>
+   </nav>
+   ```
+   
 4. **Main**
+
 5. **Article**
+
 6. **Section**
+
 7. **Aside**
+
 8. **Footer**
+   > Footer adalah bagian catatan kaki atau bagian bawah dari halaman web.
+
+
+
 ---
 ## 13. Accessibility
 1. **The A11y Project**
