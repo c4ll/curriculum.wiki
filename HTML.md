@@ -97,9 +97,9 @@
       </head>
       <body>
           <h1>Ini adalah Website Saya</h1>
-             <h2>Tentang Saya</h2>
-             <p>Saya adalah siswa Belajar Coding</p>              
-             <h2>Materi Belajar Coding</h2>          
+          <h2>Tentang Saya</h2>
+          <p>Saya adalah siswa Belajar Coding</p>              
+          <h2>Materi Belajar Coding</h2>          
       </body>
    </html> 
    ```
