@@ -39,16 +39,22 @@
 
 
    ![html-css-javascript](https://raw.githubusercontent.com/c4ll/c4ll.github.io/master/assets/images/html-css-javascript-layer.png)
+
+##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
 ---
 
 ## 2. Objective
    - **Siswa bisa memahami dasar fundamental HTML**
    - **Siswa bisa menulis dokumen dalam bahasa HTML**
    - **Siswa memahami dasar membangun halaman web**
+
+##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
 ---
 ## 3. Prerequisite
    * Internet
    * File and Folder System
+
+##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
 ---
 ## 4. Tool
 1. **Browser**
@@ -73,6 +79,8 @@
   * [StackBlitz](https://stackblitz.com/)
 4. **IDE**
   * [WebStorm](http://www.jetbrains.com/webstorm/)
+
+##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
 ---
 
 ## 5. Syntax and Grammar
@@ -239,8 +247,9 @@
    ```
    ##### _**Further Reading:**_
    > [Comment-HTML.com](https://html.com/tags/comment-tag/)
----
 
+##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
+---
 ## 6. Typography
 1. **Heading**
    > Ada 6 (enam) level heading dalam struktur HTML. Heading lebih sering digunakan sebagai judul konten.
@@ -285,7 +294,7 @@
    ![Heading](https://github.com/c4ll/curriculum/blob/master/images/html/heading.png)
 
    ##### _**Further Reading:**_
-   > [Heading-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Headings) 
+   > [Heading-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Headings)
 
 2. **Paragraph** 
    > Tag **` <p> `** dalam dokumen digunakan sebagai pembungkus elemen yang berisi sekumpulan teks atau kalimat.
@@ -463,8 +472,9 @@
 
    ##### _**Further Reading:**_
    > [Inline Tag-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Inline_elements#Inline_vs._block-level_elements_a_demonstration)
----
 
+##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
+---
 ## 7. Link or Anchor
 1. **External Link**
 
@@ -496,6 +506,7 @@
    ##### _**Further Reading:**_
    > [Link or Anchor-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Creating_hyperlinks#What_is_a_hyperlink)
 
+##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
 ---
 ## 8. Graphic and Video
 1. **Image Type**
@@ -542,8 +553,9 @@
 
    ##### _**Further Reading:**_
    > [Video-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Video_and_audio_content#Audio_and_video_on_the_web)
----
 
+##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
+---
 ## 9. Table
 1. **Simple Table**
    ##### _**Exercise:**_
@@ -633,8 +645,9 @@
 
    ##### _**Further Reading:**_
    > [Table-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Tables/Basics#What_is_a_table)
----
 
+##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
+---
 ## 10. Form
 1. **Form**
    ##### _**Exercise:**_
@@ -772,8 +785,9 @@
 
    ##### _**Further Reading:**_
    > [Form Full-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Your_first_HTML_form#What_are_HTML_forms)
----
 
+##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
+---
 ## 11. Topography 
    
 1. **Definition**
@@ -884,6 +898,7 @@
 
    > Grid dibahas lebih mendalam melalui materi [CSS](https://github.com/c4ll/curriculum/wiki/CSS).
 
+##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
 ---
 ## 12. HTML5
 
@@ -938,7 +953,29 @@
    
 4. **Main**
 
+   > Tag **` <main> `** mewakili dan mencakup seluruh area konten utama dalam dokumen HTML.
+
+   > Sebuah dokumen HTML hanya boleh memiliki satu tag **` <main> `** dan tidak berada dalam tag lain.
+
+   ##### _**Exercise:**_
+   ```html
+   <header>...</header>
+   <main role="main">
+      <article>
+         <h4>Konten Utama</h4>
+         <p>Isi dari konten utama berada di sini...</p>
+      </article>
+   </main>
+   <footer>...</footer>
+   ```
+
 5. **Article**
+
+   > Elemen atau tag **` <article> `** bertindak sebagai _**kontainer**_ untuk bagian apa saja dalam sebuah halaman web yang dapat berdiri sendiri dan bisa juga digabungkan bersama tag lain.
+
+   > Tag **` <article> `** dapat berada dalam tag **` <article> `** lainnya.
+
+   > Penggunaan tag **` <article> `** dapat ditemukan pada artikel blog, komen dalam forum dan lainnya.
 
    ##### _**Exercise:**_
    ```html
@@ -952,6 +989,10 @@
 
 6. **Section**
 
+   > Tag **` <article> `** menggabungkan beberapa tag bagian konten yang saling berkaitan secara bersama-sama dengan tujuan tertentu.
+
+   > Penggunakan tag **` <article> `** dapat ditemukan dalam bagian _Latest News_, _Top Products_, katalog dan sebagainya.
+
    ##### _**Exercise:**_
    ```html
    <section class="kontak">
@@ -964,6 +1005,10 @@
    ```
 
 7. **Aside**
+
+   > Tag **` <aside> `** yang berada di luar tag **` <article> `** berfungsi sebagai _**kontainer**_. Contoh penggunaan tag **` <aside> `** adalah arsip blog, kotak pencarian, _tweet_ atau _post_ terbaru dan sebagainya.
+
+   > Sementara tag **` <aside> `** yang berada di dalam tag **` <article> `** berisi informasi yang berkaitan dengan artikel seperti _glossary_ atau _pullquote_.
 
    ##### _**Exercise:**_
    ```html
@@ -980,20 +1025,25 @@
 
 8. **Footer**
 
-   > Footer adalah bagian catatan kaki atau bagian bawah dari halaman web.
+   > Tag **` <footer> `** mewakili bagian kaki atau bagian bawah dari halaman web yang umumnya berisi informasi _Copyright_, tautan _Privacy Policy_ dan _Term of Service_ dari web tersebut.
 
    ```html
    <footer>
-      &copy; 2011 Yoko's Kitchen
+      Copyright 2018 Amarilis Endah
    </footer>
    ```
 
+##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
 ---
 ## 13. Accessibility
-1. **The A11y Project**
+1. **[The A11y Project](https://a11yproject.com/)**
+
+##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
 ---
 ## 14. Project
-####  Personal Website
+   ####  Personal Website
+
+##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
 ---
 ## 15. Certification
 1. **Free**
@@ -1003,8 +1053,13 @@
 2. **Paid**
   * [Front-End Developer - Nanodegree Udacity](https://www.udacity.com/course/front-end-web-developer-nanodegree--nd001)
   * [Front-End Web Apps - Codecademy](https://www.codecademy.com/pro/intensive/build-frontend-web-apps-from-scratch)
+
+##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
 ---
 ## 16. Reference
 
 * [Glossary-Quackit](https://www.quackit.com/html/)
+* [Mozilla Developer Network](https://developer.mozilla.org/en-US/)
+
+##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
 
