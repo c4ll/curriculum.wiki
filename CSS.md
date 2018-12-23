@@ -22,30 +22,97 @@
 ---
 
 ## 1. Introduction
----
-## 2. Objective
----
-## 3. Prerequisite
----
-## 4. Tool
----
-## 5. Syntax and Grammar
----
-## 6. Typography
----
-## 7. Topography
----
-## 8. Image
----
-## 9. Readability
----
-## 10. Performance
----
-## 11. Accessibility
----
-## 12. Project
----
-## 13. Certification
----
-## 14. Reference
 
+Definition
+
+([CSS](https://github.com/c4ll/curriculum/wiki/CSS)) dan [JavaScript](https://github.com/c4ll/curriculum/wiki/JavaScript)
+
+---
+
+## 2. Objective
+
+- **Siswa bisa memahami dasar fundamental CSS**
+- **Siswa bisa memodifikasi berbagai elemen HTML dengan bantuan CSS**
+- **Bersama HTML dan CSS siswa memahami dasar membangun halaman web**
+
+---
+
+## 3. Prerequisite
+
+- [HTML]()
+- Internet
+- File and Folder System
+
+---
+
+## 4. Tool
+
+1. **Browser**
+
+- [Google Chrome](https://www.google.com/chrome/)
+- [Mozilla Firefox](https://www.google.com/chrome/)
+- [Opera](https://www.opera.com/)
+
+2. **Text Editor**
+
+- [Atom](https://atom.io/)
+- [Brackets](http://brackets.io/)
+- [Sublime Text](https://www.sublimetext.com/)
+- [Visual Studio Code](https://code.visualstudio.com/)
+- [Notepad++](https://notepad-plus-plus.org/)
+- [PSPad](http://www.pspad.com/)
+- [VIM](http://www.vim.org/)
+- [Emacs](https://www.gnu.org/software/emacs/)
+
+3. **Text Editor Online**
+
+- [CodeAnyWhere](https://codeanywhere.com/)
+- [CodePen](https://codepen.io/)
+- [CodeSandBox](https://codesandbox.io/)
+- [JSFiddle](https://jsfiddle.net/)
+- [LiveWeave](https://liveweave.com/)
+- [StackBlitz](https://stackblitz.com/)
+
+4. **IDE**
+
+- [WebStorm](http://www.jetbrains.com/webstorm/)
+
+---
+
+## 5. Syntax and Grammar
+
+---
+
+## 6. Typography
+
+---
+
+## 7. Topography
+
+---
+
+## 8. Image
+
+---
+
+## 9. Readability
+
+---
+
+## 10. Performance
+
+---
+
+## 11. Accessibility
+
+---
+
+## 12. Project
+
+---
+
+## 13. Certification
+
+---
+
+## 14. Reference
