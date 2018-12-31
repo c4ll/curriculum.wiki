@@ -241,8 +241,13 @@
 
 ---
 
-## FUNCTION
-### Declare
+## FUNCTION: Declaration
+### Function Declaration
+  > ```JavaScript```
+  > dfdf
+### Exercise
+### Further reading
+
 ### Call
 ### Parameter and Argument
 ### Property
