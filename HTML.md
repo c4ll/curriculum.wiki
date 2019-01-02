@@ -101,23 +101,24 @@
    <!DOCTYPE html>
    <html>
       <head>
-          <title>Website Pribadi</title>
+         <title>Website Pribadi</title>
       </head>
       <body>
-          <h1>Ini adalah Website Saya</h1>
-          <h2>Tentang Saya</h2>
-          <p>Saya adalah siswa Belajar Coding</p>              
-          <h2>Materi Belajar Coding</h2>          
+         <h1>Ini adalah Website Saya</h1>
+         <h2>Tentang Saya</h2>
+         <p>Saya adalah siswa Belajar Coding</p>              
+         <h2>Materi Belajar Coding</h2>          
       </body>
    </html> 
    ```
-   > Bukalah file **` index.html `** melalui browser untuk melihat hasil latihan di atas.
-
+   
    ##### _**Output:**_   
    > # Ini adalah Website Saya 
    > ## Tentang Saya 
    > Saya adalah siswa Belajar Coding
    > ## Materi Belajar Coding
+   
+   > Bukalah file **` index.html `** melalui browser untuk melihat hasil latihan di atas.
 
    ##### _**Browser Screenshot:**_
    ![Syntax and Structure](https://github.com/c4ll/curriculum/blob/master/images/html/syntax.png)
@@ -125,8 +126,36 @@
    ##### _**Further Reading:**_
    > [Basic HTML-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Anatomy_of_an_HTML_document)
    
+   ##### _**ToDo #1:**_
+   > Offline:
+   > * Buatlah sebuah folder dengan nama **` HTML ToDo `** dan file berjudul **` index.html `** di dalam folder tersebut. <br>
+   > * Buka file **` index.html `** dengan menggunakan Text Editor. <br>
+   > * Silakan menyalin dan memodifikasi kode dalam bagian _ToDo_ ke dalam **` index.html `** dengan menggunakan Text Editor. <br>
+
+   > Online:
+   > * Buka Text Editor online dan silakan menyalin serta memodifikasi kode di bawah ini sesuai keinginan siswa masing-masing. <br>
+   > * Simpan salinan _ToDo_ tersebut dengan file berjudul **` index.html `** di dalam folder baru bernama **` HTML ToDo `**. <br>
+
+   > Selamat mengerjakan!
+
+   ```html
+   <!DOCTYPE html>
+   <html>
+      <head>
+         <title>Berilah Nama Website Ini</title>
+      </head>
+      <body>
+         <div>
+            <h1>Berilah Judul dari Website ini</h1>
+            <h2>Tagline</h2>
+         </div>
+         <div></div>
+      </body>
+   </html> 
+   ```
+   
 2. **Tag**
-   > Semua elemen dokumen HTML dibungkus dan ditulis dengan mencantumkan Tag.    
+   > Semua elemen dokumen HTML dibungkus dan ditulis dengan mencantumkan _Tag_.    
  
    ##### _**Anatomy of Tag:**_
    ![Anatomy of Tag](https://github.com/c4ll/curriculum/blob/master/images/html/tag_anatomy.png)
@@ -140,7 +169,7 @@
    <p>Saya adalah siswa Belajar Coding</p>  
    ```
 
-   > Penulisan Paired Tag dimulai dengan _**Opening Tag**_ `<>` dan diakhiri dengan _**Closing Tag**_ `</>`.
+   > Penulisan Paired Tag dimulai dengan **Opening Tag** `<>` dan diakhiri dengan **Closing Tag** `</>`.
    
    ![Tag Breakdown](https://github.com/c4ll/curriculum/blob/master/images/html/tag_breakdown.png)
 
@@ -182,6 +211,30 @@
 
    ##### _**Further Reading:**_
    > [Nested Tag-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Nesting_elements) 
+
+   ##### _**ToDo #2:**_
+
+   ```html
+   <!DOCTYPE html>
+   <html>
+      <head>
+         <title>Berilah Nama Website Ini</title>
+      </head>
+      <body>
+         <div>
+            <h1>Berilah Judul dari Website ini</h1>
+            <h2>Tagline</h2>
+         </div>
+         <div>
+            <h2>Judul Artikel</h2>             
+            <p>Tulislah sebuah paragraf yang terdiri dari beberapa 
+            kalimat menceritakan secara singkat isi website ini. <br> 
+            Berikan tag gambar di bawah paragraf ini</p>
+            <img>              
+         </div>
+      </body>
+   </html> 
+   ```
 
 3. **Tag's Attribute**
    > Dalam dokumen HTML, atribut dalam tag adalah **_informasi tambahan yang spesifik_** tentang tag tersebut. 
@@ -227,26 +280,53 @@
    <!DOCTYPE html>
    <html>
       <head>
-          <title>Website Pribadi</title>
+         <title>Website Pribadi</title>
       </head>
       <body>
-          <!-- Ini adalah One Line Comment. -->
-          <!-- Ubahlah Saya dengan nama Anda. -->
-          <h1>Ini adalah Website Saya</h1>
-             <h2>Tentang Saya</h2>
+         <!-- Ini adalah One Line Comment. -->
+         <!-- Ubahlah Saya dengan nama Anda. -->
+         <h1>Ini adalah Website Saya</h1>
+         <h2>Tentang Saya</h2>
 
-             <!-- 
-             Ini adalah Multiple Line Comment. 
-             Ubahlah isi paragraf di bawah ini dengan kalimat
-             yang menceritakan siapa Anda. 
-             -->
-             <p>Saya adalah siswa Belajar Coding</p>              
-             <h2>Materi Belajar Coding</h2>          
+         <!-- 
+         Ini adalah Multiple Line Comment. 
+         Ubahlah isi paragraf di bawah ini dengan kalimat
+         yang menceritakan siapa Anda. 
+         -->
+         <p>Saya adalah siswa Belajar Coding</p>              
+         <h2>Materi Belajar Coding</h2>          
       </body>
    </html> 
    ```
    ##### _**Further Reading:**_
    > [Comment-HTML.com](https://html.com/tags/comment-tag/)
+
+   ##### _**ToDo #3:**_
+
+   ```html
+   <!DOCTYPE html>
+   <html>
+      <head>
+         <title>Berilah Nama Website Ini</title>
+      </head>
+      <body>
+         <!-- Tulislah komen satu baris -->
+         <div>
+            <h1>Berilah Judul dari Website ini</h1>
+            <h2>Tagline</h2>
+         </div>
+         <!-- Tulislah sebuah komen multibaris mengenai isi 
+         <div> yang akan ditulis di bawah ini -->
+         <div>
+            <h2>Judul Artikel</h2>             
+            <p>Tulislah sebuah paragraf yang terdiri dari 
+            beberapa kalimat dan berikan gambar 
+            di bawah ini</p>
+            <img src="" >
+         </div>
+      </body>
+   </html> 
+   ```
 
 ##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
 ---
@@ -296,14 +376,41 @@
    ##### _**Further Reading:**_
    > [Heading-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Headings)
 
+   ##### _**ToDo #4:**_
+
+   ```html
+   <!DOCTYPE html>
+   <html>
+      <head>
+         <title>Berilah Nama Website Ini</title>
+      </head>
+      <body>
+         <!-- Tulislah komen satu baris -->
+         <div>
+            <h1>Berilah Judul dari Website ini</h1>
+            <h2>Tagline</h2>
+         </div>
+
+         <!-- Tulislah sebuah komen multibaris mengenai isi 
+         <div> yang akan ditulis di bawah ini -->
+         <div>
+            <h2>Judul Artikel</h2>             
+            <p>Tulislah sebuah paragraf yang terdiri dari
+            beberapa kalimat dan berikan gambar 
+            di bawah ini</p>
+            <img src="" >
+         </div>
+      </body>
+   </html> 
+   ```
+
 2. **Paragraph** 
    > Tag **` <p> `** dalam dokumen digunakan sebagai pembungkus elemen yang berisi sekumpulan teks atau kalimat.
 
    ##### _**Exercise:**_
    ```html
    <!-- Ini adalah contoh Paragraph -->
-   <p>Saya adalah siswa Belajar Coding. Bagi saya, belajar coding merupakan kesempatan 
-      langka yang berguna. Saya melakukannya demi pekerjaan dan masa depan. </p>
+   <p>Saya adalah siswa Belajar Coding. Bagi saya, belajar coding merupakan kesempatan langka yang berguna. Saya melakukannya demi pekerjaan dan masa depan. </p>
    ```
    ##### _**Output:**_
    > Saya adalah siswa Belajar Coding. Bagi saya, belajar coding merupakan kesempatan langka yang berguna. Saya melakukannya demi pekerjaan dan masa depan saya. <br>
@@ -372,24 +479,24 @@
    ```html
    <!-- Ini adalah contoh Nested List -->
    <ol>
-     <li>
-        Front End Develover
-        <ul>
-           <li>HTML</li>           
-           <li>CSS</li>
-           <li>JavaScript</li>
-        </ul>
-     </li>
-     <li>
-        Back End Developer
-        <ul>
-           <li>Python</li>
-           <li>Ruby</li>
-           <li>JavaScript</li>
-           <li>PHP</li>
-           <li>Go</li>
-        </ul>
-     </li>
+      <li>
+         Front End Develover
+         <ul>
+            <li>HTML</li>           
+            <li>CSS</li>
+            <li>JavaScript</li>
+         </ul>
+      </li>
+      <li>
+         Back End Developer
+         <ul>
+            <li>Python</li>
+            <li>Ruby</li>
+            <li>JavaScript</li>
+            <li>PHP</li>
+            <li>Go</li>
+         </ul>
+      </li>
    </ol> 
    ```
    ##### _**Output:**_
@@ -414,14 +521,14 @@
    > [List-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics#Lists)
 
 4. **Blockquote**
-   > Blockquote digunakan...
+   > Blockquote digunakan untuk mengutip isi penting dari paragraf.
  
    ##### _**Exercise:**_ 
    ```html
    <!-- Ini adalah Blockquote -->
    <blockquote>
-       Education is the most powerful weapon which you can use to change the world.
-       ~Nelson Mandela
+      Education is the most powerful weapon which you can use to change the world.
+      ~Nelson Mandela
    <blockquote> 
    ```
 
@@ -452,7 +559,7 @@
    <!-- Ini adalah Link --> 
    <a href="https://google.com">
       <strong>
-          <em>demi pekerjaan dan masa depan saya</em>
+         <em>demi pekerjaan dan masa depan saya</em>
       </strong>
    </a> 
    ```
@@ -472,6 +579,56 @@
 
    ##### _**Further Reading:**_
    > [Inline Tag-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Inline_elements#Inline_vs._block-level_elements_a_demonstration)
+
+   
+   ##### _**ToDo #5:**_
+
+   > Kembangkanlah bagian di bawah _` Judul Artikel `_ menjadi beberapa paragraf.
+
+   > Buatlah sebuah **` <div> `** baru yang menampilkan List dengan menggunakan berbagai tag List (Ordered, Unordered, Nested) di bawah **` <div> `** dengan heading _` Judul Artikel `_.
+
+   > Gunakan _` Inline Tag `_ untuk memodifikasi atau menekankan bagian tertentu dalam paragraf-paragraf tersebut.
+
+   > Gunakan tag _` Blockquote `_ dalam salah satu paragraf.
+
+
+   ```html
+   <!DOCTYPE html>
+   <html>
+      <head>
+         <title>Berilah Nama Website Ini</title>
+      </head>
+      <body>
+         <!-- Tulislah komen satu baris -->
+         <div>
+            <h1>Berilah Judul dari Website ini</h1>
+            <h2>Tagline</h2>
+         </div>
+
+         <!-- Tulislah sebuah komen multibaris mengenai isi 
+         <div> yang akan ditulis di bawah ini -->
+         <div>
+            <h2>Judul Artikel</h2>             
+            <p>Tulislah sebuah paragraf yang terdiri dari
+            beberapa kalimat dan berikan gambar di bawah ini</p>
+            
+            <p>
+            <!-- Gunakan Inline Tag dalam Paragraf ini -->
+            </p> 
+            
+            <p>
+            <!-- Gunakan Blockquote dalam Paragraf ini -->
+            </p>
+
+            <img src="" >
+         </div>
+
+         <div>
+         <!-- Tampilkan berbagai List -->
+         </div>
+      </body>
+   </html> 
+   ```
 
 ##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
 ---
@@ -505,6 +662,54 @@
 
    ##### _**Further Reading:**_
    > [Link or Anchor-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Creating_hyperlinks#What_is_a_hyperlink)
+
+   ##### _**ToDo #6:**_
+   
+   > Buatlah sebuah **` <div> `** baru yang menampilkan Link kontak dan media sosial pribadi dengan menggunakan berbagai tag _**Link**_ (External dan Internal _**Link**_) di bawah **` <div> `** berisi _**List**_.
+
+
+   ```html
+   <!DOCTYPE html>
+   <html>
+      <head>
+         <title>Berilah Nama Website Ini</title>
+      </head>
+      <body>
+         <!-- Tulislah komen satu baris -->
+         <div>
+            <h1>Berilah Judul dari Website ini</h1>
+            <h2>Tagline</h2>
+         </div>
+
+         <!-- Tulislah sebuah komen multibaris mengenai isi 
+         <div> yang akan ditulis di bawah ini -->
+         <div>
+            <h2>Judul Artikel</h2>             
+            <p>Tulislah sebuah paragraf yang terdiri dari
+            beberapa kalimat dan berikan gambar di bawah ini</p>
+            
+            <p>
+            <!-- Gunakan Inline Tag dalam Paragraf ini -->
+            </p> 
+            
+            <p>
+            <!-- Gunakan Blockquote dalam Paragraf ini -->
+            </p>
+
+            <img src="" >
+         </div>
+
+         <div>
+         <!-- Tampilkan berbagai List -->
+         </div>
+
+         <div>
+         <!-- Tampilkan Link Kontak dan Media Sosial Pribadi 
+         Siswa dengan menggunakan berbagai tag Link -->
+         </div>
+      </body>
+   </html> 
+   ```
 
 ##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
 ---
@@ -553,6 +758,59 @@
 
    ##### _**Further Reading:**_
    > [Video-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Video_and_audio_content#Audio_and_video_on_the_web)
+
+
+   ##### _**ToDo #7:**_
+   
+   > Buatlah sebuah **` <div> `** baru yang menampilkan gambar dan video tentang aktivitas siswa dengan menggunakan tag _**Image**_ (juga _**Image**_ + _**Link**_) dan _**Video**_ di bawah **` <div> `** berisi _Judul Artikel_ dan _paragraf_.
+
+
+   ```html
+   <!DOCTYPE html>
+   <html>
+      <head>
+         <title>Berilah Nama Website Ini</title>
+      </head>
+      <body>
+         <!-- Tulislah komen satu baris -->
+         <div>
+            <h1>Berilah Judul dari Website ini</h1>
+            <h2>Tagline</h2>
+         </div>
+
+         <!-- Tulislah sebuah komen multibaris mengenai isi 
+         <div> yang akan ditulis di bawah ini -->
+         <div>
+            <h2>Judul Artikel</h2>             
+            <p>Tulislah sebuah paragraf yang terdiri dari
+            beberapa kalimat dan berikan gambar di bawah ini</p>
+            
+            <p>
+            <!-- Gunakan Inline Tag dalam Paragraf ini -->
+            </p> 
+            
+            <p>
+            <!-- Gunakan Blockquote dalam Paragraf ini -->
+            </p>
+
+            <img src="" >
+         </div>
+
+         <div>
+         <!-- Tampilkan berbagai Image dan Video -->
+         </div>
+
+         <div>
+         <!-- Tampilkan berbagai List -->
+         </div>
+
+         <div>
+         <!-- Tampilkan Link Kontak dan Media Sosial Pribadi 
+         Siswa dengan menggunakan berbagai tag Link -->
+         </div>
+      </body>
+   </html> 
+   ```
 
 ##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
 ---
@@ -645,6 +903,62 @@
 
    ##### _**Further Reading:**_
    > [Table-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Tables/Basics#What_is_a_table)
+
+   ##### _**ToDo #8:**_
+   
+   > Buatlah sebuah **` <div> `** baru yang menampilkan berbagai tabel tentang aktivitas siswa dengan menggunakan tag dan bagian-bagian _**Table**_  di bawah bagian **` <div> `** berisi _Judul Artikel_ dan _paragraf_.
+
+
+   ```html
+   <!DOCTYPE html>
+   <html>
+      <head>
+         <title>Berilah Nama Website Ini</title>
+      </head>
+      <body>
+         <!-- Tulislah komen satu baris -->
+         <div>
+            <h1>Berilah Judul dari Website ini</h1>
+            <h2>Tagline</h2>
+         </div>
+
+         <!-- Tulislah sebuah komen multibaris mengenai isi 
+         <div> yang akan ditulis di bawah ini -->
+         <div>
+            <h2>Judul Artikel</h2>             
+            <p>Tulislah sebuah paragraf yang terdiri dari
+            beberapa kalimat dan berikan gambar di bawah ini</p>
+            
+            <p>
+            <!-- Gunakan Inline Tag dalam Paragraf ini -->
+            </p> 
+            
+            <p>
+            <!-- Gunakan Blockquote dalam Paragraf ini -->
+            </p>
+
+            <img src="" >
+         </div>
+
+         <div>
+         <!-- Tampilkan berbagai Table -->
+         </div>
+
+         <div>
+         <!-- Tampilkan berbagai Image dan Video -->
+         </div>
+
+         <div>
+         <!-- Tampilkan berbagai List -->
+         </div>
+
+         <div>
+         <!-- Tampilkan Link Kontak dan Media Sosial Pribadi 
+         Siswa dengan menggunakan berbagai tag Link -->
+         </div>
+      </body>
+   </html> 
+   ```
 
 ##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
 ---
@@ -786,6 +1100,67 @@
    ##### _**Further Reading:**_
    > [Form Full-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Your_first_HTML_form#What_are_HTML_forms)
 
+   ##### _**ToDo #9:**_
+   
+   > Buatlah sebuah **` <div> `** baru yang berisi sebuah _**Form Full**_ di bawah bagian **` <div> `** berisi _List_.
+
+   > Gunakan seluruh bagian form seperti **` <label> `**, **` <input> `**, **` <textarea> `**, **` <option> `** dan **` <button> `** kemudian disusun sebagai _**Buku Tamu**_ bagi pengunjung website siswa tersebut.
+
+   ```html
+   <!DOCTYPE html>
+   <html>
+      <head>
+         <title>Berilah Nama Website Ini</title>
+      </head>
+      <body>
+         <!-- Tulislah komen satu baris -->
+         <div>
+            <h1>Berilah Judul dari Website ini</h1>
+            <h2>Tagline</h2>
+         </div>
+
+         <!-- Tulislah sebuah komen multibaris mengenai isi 
+         <div> yang akan ditulis di bawah ini -->
+         <div>
+            <h2>Judul Artikel</h2>             
+            <p>Tulislah sebuah paragraf yang terdiri dari
+            beberapa kalimat dan berikan gambar di bawah ini</p>
+            
+            <p>
+            <!-- Gunakan Inline Tag dalam Paragraf ini -->
+            </p> 
+            
+            <p>
+            <!-- Gunakan Blockquote dalam Paragraf ini -->
+            </p>
+
+            <img src="" >
+         </div>
+
+         <div>
+         <!-- Tampilkan berbagai Table -->
+         </div>
+
+         <div>
+         <!-- Tampilkan berbagai Image dan Video -->
+         </div>
+
+         <div>
+         <!-- Tampilkan berbagai List -->
+         </div>
+
+         <div>
+         <!-- Tampilkan sebuah Form Full sebagai Buku Tamu -->
+         </div>
+
+         <div>
+         <!-- Tampilkan Link Kontak dan Media Sosial Pribadi 
+         Siswa dengan menggunakan berbagai tag Link -->
+         </div>
+      </body>
+   </html> 
+   ```
+
 ##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
 ---
 ## 11. Topography 
@@ -898,7 +1273,68 @@
 
    > Grid dibahas lebih mendalam melalui materi [CSS](https://github.com/c4ll/curriculum/wiki/CSS).
 
+   
+   ##### _**ToDo #10:**_
+   
+   > Berikan atribut pada setiap **` <div> `** dengan menggunakan Tag's Attribute _**id**_. Berikan _**value**_ sesuai bagian-bagian _topography_ HTML yang diinginkan oleh siswa.
+
+   ```html
+   <!DOCTYPE html>
+   <html>
+      <head>
+         <title>Berilah Nama Website Ini</title>
+      </head>
+      <body>
+         <!-- Tulislah komen satu baris -->
+         <div id="header">
+            <h1>Berilah Judul dari Website ini</h1>
+            <h2>Tagline</h2>
+         </div>
+
+         <!-- Tulislah sebuah komen multibaris mengenai isi 
+         <div> yang akan ditulis di bawah ini -->
+         <div id="article">
+            <h2>Judul Artikel</h2>             
+            <p>Tulislah sebuah paragraf yang terdiri dari
+            beberapa kalimat dan berikan gambar di bawah ini</p>
+            
+            <p>
+            <!-- Gunakan Inline Tag dalam Paragraf ini -->
+            </p> 
+            
+            <p>
+            <!-- Gunakan Blockquote dalam Paragraf ini -->
+            </p>
+
+            <img src="" >
+         </div>
+
+         <div id="table">
+         <!-- Tampilkan berbagai Table -->
+         </div>
+
+         <div id="image">
+         <!-- Tampilkan berbagai Image dan Video -->
+         </div>
+
+         <div id="list">
+         <!-- Tampilkan berbagai List -->
+         </div>
+
+         <div id="form">
+         <!-- Tampilkan sebuah Form Full sebagai Buku Tamu -->
+         </div>
+
+         <div id="footer">
+         <!-- Tampilkan Link Kontak dan Media Sosial Pribadi 
+         Siswa dengan menggunakan berbagai tag Link -->
+         </div>
+      </body>
+   </html> 
+   ```
+
 ##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
+
 ---
 ## 12. HTML5
 
@@ -912,9 +1348,7 @@
    ##### _**Example:**_
 
    ![Topography of HTML5](https://github.com/c4ll/curriculum/blob/master/images/html/topography_html5.png)
-
-   ##### _**Further Reading:**_
-   > [HTML 5-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5)
+   
 
 2. **Header**
 
@@ -989,9 +1423,9 @@
 
 6. **Section**
 
-   > Tag **` <article> `** menggabungkan beberapa tag bagian konten yang saling berkaitan secara bersama-sama dengan tujuan tertentu.
+   > Tag **` <section> `** menggabungkan beberapa tag bagian konten yang saling berkaitan secara bersama-sama dengan tujuan tertentu.
 
-   > Penggunakan tag **` <article> `** dapat ditemukan dalam bagian _Latest News_, _Top Products_, katalog dan sebagainya.
+   > Penggunakan tag **` <section> `** dapat ditemukan dalam bagian _Latest News_, _Top Products_, katalog dan sebagainya.
 
    ##### _**Exercise:**_
    ```html
@@ -1033,6 +1467,88 @@
    </footer>
    ```
 
+   ##### _**ToDo #11:**_ 
+
+
+   > Hapuslah setiap **` <div> `** dengan atribut _**id**_ berisi _**value**_ dan gantikan dengan berbagai tag HTML5 seperti _header_, _footer_, _article_ dan sebagainya.
+
+   > Buatlah sebuah Nav Menu di bawah bagian _header_ dengan menggunakan tag **` <nav> `** dan menampilkan _list_ menu dengan menggunakan tag _unordered list_ **` <ul> `**.
+
+   > Buat dan kembangkanlah bagian web yang lain dengan menggunakan tag **` <section> `** dan **` <aside> `**.
+
+   ```html
+   <!DOCTYPE html>
+   <html>
+      <head>
+         <title>Berilah Nama Website Ini</title>
+      </head>
+      <body>
+         <!-- Tulislah komen satu baris -->
+         <header>
+            <h1>Berilah Judul dari Website ini</h1>
+            <h2>Tagline</h2>
+         </header>
+
+         <nav>
+            <!-- Buatlah sebuah Nav Menu berisi List Menu -->
+            <ul>
+            <!-- Tampilkan list menu -->
+            </ul>
+         </nav>
+
+         <!-- Tulislah sebuah komen multibaris mengenai isi 
+         artikel yang akan ditulis di bawah ini -->
+         <article>
+            <h2>Judul Artikel</h2>             
+            <p>Tulislah sebuah paragraf yang terdiri dari
+            beberapa kalimat dan berikan gambar di bawah ini</p>
+            
+            <p>
+            <!-- Gunakan Inline Tag dalam Paragraf ini -->
+            </p> 
+            
+            <p>
+            <!-- Gunakan Blockquote dalam Paragraf ini -->
+            </p>
+
+            <img src="" >
+         </article>
+
+         <section>
+         <!-- Tampilkan bagian Section ini -->
+         </section>
+
+         <table>
+         <!-- Tampilkan berbagai Table -->
+         </table>
+
+         <div id="image">
+         <!-- Tampilkan berbagai Image dan Video -->
+         </div>
+
+         <div id="list">
+         <!-- Tampilkan berbagai List -->
+         </div>
+
+         <form>
+         <!-- Tampilkan sebuah Form Full sebagai Buku Tamu -->
+         </form>
+
+         <aside>
+         <!-- Tampilkan bagian Aside ini -->
+         </aside>
+
+         <footer>
+         <!-- Tampilkan Link Kontak dan Media Sosial Pribadi 
+         Siswa dengan menggunakan berbagai tag Link -->
+         </footer>
+      </body>
+   </html> 
+   ```
+
+   ##### _**Further Reading:**_
+   > [HTML 5-MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5)
+
 ##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
 ---
 ## 13. Accessibility
@@ -1042,6 +1558,80 @@
 ---
 ## 14. Project
    ####  Personal Website
+
+   > Kembangkanlah seluruh bagian _**ToDo**_ dari #1 sampai #11
+
+   ##### _**ToDo #Final:**_    
+
+   ```html
+   <!DOCTYPE html>
+   <html>
+      <head>
+         <title>Berilah Nama Website Ini</title>
+      </head>
+      <body>
+         <!-- Tulislah komen satu baris -->
+         <header>
+            <h1>Berilah Judul dari Website ini</h1>
+            <h2>Tagline</h2>
+         </header>
+
+         <nav>
+            <!-- Buatlah sebuah Nav Menu berisi List Menu -->
+            <ul>
+            <!-- Tampilkan list menu -->
+            </ul>
+         </nav>
+
+         <!-- Tulislah sebuah komen multibaris mengenai isi 
+         artikel yang akan ditulis di bawah ini -->
+         <article>
+            <h2>Judul Artikel</h2>             
+            <p>Tulislah sebuah paragraf yang terdiri dari
+            beberapa kalimat dan berikan gambar di bawah ini</p>
+            
+            <p>
+            <!-- Gunakan Inline Tag dalam Paragraf ini -->
+            </p> 
+            
+            <p>
+            <!-- Gunakan Blockquote dalam Paragraf ini -->
+            </p>
+
+            <img src="" >
+         </article>
+
+         <section>
+         <!-- Tampilkan bagian Section ini -->
+         </section>
+
+         <table>
+         <!-- Tampilkan berbagai Table -->
+         </table>
+
+         <div id="image">
+         <!-- Tampilkan berbagai Image dan Video -->
+         </div>
+
+         <div id="list">
+         <!-- Tampilkan berbagai List -->
+         </div>
+
+         <form>
+         <!-- Tampilkan sebuah Form Full sebagai Buku Tamu -->
+         </form>
+
+         <aside>
+         <!-- Tampilkan bagian Aside ini -->
+         </aside>
+
+         <footer>
+         <!-- Tampilkan Link Kontak dan Media Sosial Pribadi 
+         Siswa dengan menggunakan berbagai tag Link -->
+         </footer>
+      </body>
+   </html> 
+   ```
 
 ##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
 ---
@@ -1056,6 +1646,7 @@
 
 ##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
 ---
+
 ## 16. Reference
 
 * [Glossary-Quackit](https://www.quackit.com/html/)
