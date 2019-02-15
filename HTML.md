@@ -1647,10 +1647,9 @@
 ##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
 ---
 
-## 16. Reference
+## 16. References
 
-* [Glossary-Quackit](https://www.quackit.com/html/)
-* [Mozilla Developer Network](https://developer.mozilla.org/en-US/)
+* [HTML elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
 
 ##### [^ Top](https://github.com/c4ll/c4ll.github.io/wiki/HTML#table-of-content)
 
