@@ -63,4 +63,4 @@
 
 ## 13. Website Planning
 	a. UI/ UX
-	b. Wireframing
+	b. Wireframing (paper & pen)
