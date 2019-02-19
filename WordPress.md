@@ -60,3 +60,7 @@
 ## 12. Developer
 	a. Theme
 	b. Plugin
+
+## 13. Website Planning
+	a. UI/ UX
+	b. Wireframing
