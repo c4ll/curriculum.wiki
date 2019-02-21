@@ -116,3 +116,10 @@ Definition
 ---
 
 ## 14. Reference
+### 1. https://google.github.io/styleguide/htmlcssguide.html
+### 2. https://smacss.com/
+### 3. https://github.com/airbnb/css
+### 4. https://styleguide.github.com/primer/
+### 5. http://getbem.com/naming/
+### 6. http://www.bbc.co.uk/gel/guidelines/
+### 7. https://github.com/necolas/idiomatic-css#example
