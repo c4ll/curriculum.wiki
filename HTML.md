@@ -77,6 +77,7 @@
   * [JSFiddle](https://jsfiddle.net/)
   * [LiveWeave](https://liveweave.com/)
   * [StackBlitz](https://stackblitz.com/)
+  * [Thimble](https://thimble.mozilla.org/)
 4. **IDE**
   * [WebStorm](http://www.jetbrains.com/webstorm/)
 
